@@ -212,7 +212,7 @@ A **linear resistor** is an [electronic component](../Electronic%20Circuits.md) 
 
 >[!EXAMPLE] Example: Concave Resistor via Ideal Diode
 >
->A [concave resistor](#Piecewise%20Linear%20Resistors#Concave%20Resistors) can be realized using a [series circuit](../Network%20Analysis/One-Ports/One-Port%20Interconnections.md) of an [ideal diode](./Diodes/Ideal%20Diodes.md), a [voltage source](./Sources.md) with constant [voltage](TODO) $V$ and an [Ohmic resistor](#Linear%20Resistors) with [conductance](../Network%20Analysis/One-Ports/One-Ports.md#Resistance%20and%20Conductance) $G$:
+>A [concave resistor](#Piecewise%20Linear%20Resistors#Concave%20Resistors) can be realized using a [series circuit](../Network%20Analysis/One-Ports/One-Port%20Interconnections.md) of an [ideal diode](./Diodes/Ideal%20Diodes.md), a [voltage source](../Network%20Analysis/Sources.md) with constant [voltage](TODO) $V$ and an [Ohmic resistor](#Linear%20Resistors) with [conductance](../Network%20Analysis/One-Ports/One-Ports.md#Resistance%20and%20Conductance) $G$:
 >
 >![Concave Resistor Implementation](./res/Resistors/Concave%20Resistor%20Implementation.svg)
 >
@@ -243,7 +243,7 @@ A **linear resistor** is an [electronic component](../Electronic%20Circuits.md) 
 
 >[!EXAMPLE] Example: Convex Resistor via Ideal Diode
 >
->A [convex resistor](#Piecewise%20Linear%20Resistors#Concave%20Resistors) can be realized using a [parallel circuit](../Network%20Analysis/One-Ports/One-Port%20Interconnections.md) of an [ideal diode](./Diodes/Ideal%20Diodes.md), a [current source](./Sources.md) with constant [current](../Current.md) $I$ and an [Ohmic resistor](#Linear%20Resistors) with [resistance](../Network%20Analysis/One-Ports/One-Ports.md#Resistance%20and%20Conductance) $R$:
+>A [convex resistor](#Piecewise%20Linear%20Resistors#Concave%20Resistors) can be realized using a [parallel circuit](../Network%20Analysis/One-Ports/One-Port%20Interconnections.md) of an [ideal diode](./Diodes/Ideal%20Diodes.md), a [current source](../Network%20Analysis/Sources.md) with constant [current](../Current.md) $I$ and an [Ohmic resistor](#Linear%20Resistors) with [resistance](../Network%20Analysis/One-Ports/One-Ports.md#Resistance%20and%20Conductance) $R$:
 >
 >![Convex Resistor Implementation](./res/Resistors/Convex%20Resistor%20Implementation.svg)
 >

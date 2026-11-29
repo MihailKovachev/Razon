@@ -88,7 +88,7 @@ where $\boldsymbol{G}_k = -\boldsymbol{A}\boldsymbol{N}^{-1}\boldsymbol{M}\bolds
 
 >[!THEOREM] Theorem: Node Current Source Vector
 >
->The $k$-th component of the [node current source vector](#Reduced%20Node%20Voltage%20Analysis) $\boldsymbol{i}_{\text{q}}$ (skipping reference) is the algebraic sum of all [currents](../../Current.md) which are flowing into or out of the corresponding [node](./Node%20Voltage%20Analysis.md) and are caused by [ideal current sources](../../Analog%20Circuits/Sources.md#Ideal%20Current%20Sources), where in-flowing [currents](../../Current.md) are positive and out-flowing [currents](../../Current.md) are negative.
+>The $k$-th component of the [node current source vector](#Reduced%20Node%20Voltage%20Analysis) $\boldsymbol{i}_{\text{q}}$ (skipping reference) is the algebraic sum of all [currents](../../Current.md) which are flowing into or out of the corresponding [node](./Node%20Voltage%20Analysis.md) and are caused by [ideal current sources](../Sources.md#Ideal%20Current%20Sources), where in-flowing [currents](../../Current.md) are positive and out-flowing [currents](../../Current.md) are negative.
 >
 >>[!EXAMPLE]-
 >>

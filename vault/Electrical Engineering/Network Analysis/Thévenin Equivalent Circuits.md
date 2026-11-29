@@ -8,7 +8,7 @@ tags:
 
 >[!THEOREM] Thévenin's Theorem
 >
->Every [circuit](./Lumped%20Circuits.md) comprised of only [time-invariant](./Ports.md#I-V%20Characteristic) [linear resistors](../Analog%20Circuits/Resistors.md), [time-invariant](./Ports.md#I-V%20Characteristic) [voltage sources](../Analog%20Circuits/Sources.md#Voltage%20Sources) and [direct current sources](../Analog%20Circuits/Sources.md#Current%20Sources) is equivalent to one [time-invariant](./Ports.md#I-V%20Characteristic) [ideal voltage source](../Analog%20Circuits/Sources.md#Voltage%20Sources) and one [time-invariant](./Ports.md#I-V%20Characteristic) [linear resistor](../Analog%20Circuits/Resistors.md) connected in [series](./Series%20Circuits.md).
+>Every [circuit](./Lumped%20Circuits.md) comprised of only [time-invariant](./Ports.md#I-V%20Characteristic) [linear resistors](../Analog%20Circuits/Resistors.md), [time-invariant](./Ports.md#I-V%20Characteristic) [voltage sources](./Sources.md#Voltage%20Sources) and [direct current sources](./Sources.md#Current%20Sources) is equivalent to one [time-invariant](./Ports.md#I-V%20Characteristic) [ideal voltage source](./Sources.md#Voltage%20Sources) and one [time-invariant](./Ports.md#I-V%20Characteristic) [linear resistor](../Analog%20Circuits/Resistors.md) connected in [series](./Series%20Circuits.md).
 >
 >![Thévenin Equivalent](./res/Thévenin%20Equivalent.svg)
 >

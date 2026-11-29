@@ -1,6 +1,5 @@
 ---
 tags:
-    - analog-circuits
     - electrical-engineering
 ---
 

@@ -31,7 +31,7 @@ Graphically, the [I-V characteristic](./One-Ports.md#V-I%20Characteristic) of a 
 
 >[!THEOREM] Theorem: Thévenin Equivalent
 >
->The [Thévenin equivalent](../Thévenin%20and%20Norton%20Equivalents.md) of a [linear one-port](./Linear%20Resistive%20One-Ports.md) with [I-V characteristic](./One-Ports.md#V-I%20Characteristic) $v = Ri + V$ is a [series circuit](./One-Port%20Interconnections.md) of an [ideal voltage source](../../Analog%20Circuits/Sources.md#Ideal%20Voltage%20Source) and a [linear resistor](../../Analog%20Circuits/Resistors.md#Linear%20Resistors) with [resistance](../../Analog%20Circuits/Resistors.md#Linear%20Resistors) $R$:
+>The [Thévenin equivalent](../Thévenin%20and%20Norton%20Equivalents.md) of a [linear one-port](./Linear%20Resistive%20One-Ports.md) with [I-V characteristic](./One-Ports.md#V-I%20Characteristic) $v = Ri + V$ is a [series circuit](./One-Port%20Interconnections.md) of an [ideal voltage source](../Sources.md#Ideal%20Voltage%20Source) and a [linear resistor](../../Analog%20Circuits/Resistors.md#Linear%20Resistors) with [resistance](../../Analog%20Circuits/Resistors.md#Linear%20Resistors) $R$:
 >
 >![Thévenin Equivalent of Linear One-Port](./res/Thévenin%20Equivalent%20of%20Linear%20One-Port.svg)
 >
@@ -43,7 +43,7 @@ Graphically, the [I-V characteristic](./One-Ports.md#V-I%20Characteristic) of a 
 
 >[!THEOREM] Theorem: Norton Equivalent
 >
->The [Norton equivalent](../Thévenin%20and%20Norton%20Equivalents.md) of a [linear one-port](./Linear%20Resistive%20One-Ports.md) with [I-V characteristic](./One-Ports.md#V-I%20Characteristic) $i = Gv + I$ is a [parallel circuit](./One-Port%20Interconnections.md) of an [ideal current source](../../Analog%20Circuits/Sources.md#Ideal%20Voltage%20Source) and a [linear resistor](../../Analog%20Circuits/Resistors.md#Linear%20Resistors) with [conductance](../../Analog%20Circuits/Resistors.md#Linear%20Resistors) $G$:
+>The [Norton equivalent](../Thévenin%20and%20Norton%20Equivalents.md) of a [linear one-port](./Linear%20Resistive%20One-Ports.md) with [I-V characteristic](./One-Ports.md#V-I%20Characteristic) $i = Gv + I$ is a [parallel circuit](./One-Port%20Interconnections.md) of an [ideal current source](../Sources.md#Ideal%20Voltage%20Source) and a [linear resistor](../../Analog%20Circuits/Resistors.md#Linear%20Resistors) with [conductance](../../Analog%20Circuits/Resistors.md#Linear%20Resistors) $G$:
 >
 >![Norton Equivalent of Linear One-Port](./res/Norton%20Equivalent%20of%20Linear%20One-Port.svg)
 >

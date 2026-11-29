@@ -14,6 +14,18 @@ Every [verb](./Verbs%20(Spanish).md) in [Spanish](./Spanish.md) has an [infiniti
 - *-er* conjugation;
 - *-ir* conjugation.
 
+The **infinitive stem** is formed by dropping the *-ar* / *-er* / *-ir* ending from the [infinitive](#Infinitives).
+
+During [conjugation](../../Linguistics/Conjugation.md), the [infinitive stem](#Infinitives) of some [verbs](./Verbs%20(Spanish).md) experiences a vowel alteration when [stressed](./Phonology%20(Spanish).md#Stress):
+
+- /e/ ~ /ie/
+- /e/ ~ /i/
+- /i/ ~ /ie/
+- /o/ ~ /ue/
+- /u/ ~ /ue/
+
+These [verbs](./Verbs%20(Spanish).md) constitute a very small number of all [verbs](./Verbs%20(Spanish).md), but most of them are extremely common in use.
+
 ## Present Indicative Forms
 
 The **present indicative forms** are constructed by attaching an appropriate ending to the [present stem](#Present%20Forms).
@@ -90,627 +102,624 @@ The **present indicative forms** are constructed by attaching an appropriate end
 </tr>
 </table>
 
-A few [verbs](./Verbs%20(Spanish).md) experience a [vowel](../../Linguistics/Vowel.md) [alternation](TODO) in the forms with [stress](./Phonology%20(Spanish).md#Stress) on the [present stem](#Present%20Forms):
-
-- ⟨e⟩ ~ ⟨ie⟩
-- ⟨e⟩ ~ ⟨i⟩
-- ⟨i⟩ ~ ⟨ie⟩
-- ⟨o⟩ ~ ⟨ue⟩
-- ⟨u⟩ ~ ⟨ue⟩ 
-
->[!EXAMPLE]- Example: Present Indicative Stem Vowel Alternation ⟨e⟩ ~ ⟨ie⟩
+>[!IMPORTANT] Important: Vowel Alterations
 >
-><table>
-><caption>acrecentar ('to increase')</caption>
-><tr>
-><th style="text-align:center;vertical-align:middle"></th>
-><th style="text-align:center;vertical-align:middle">Singular</th>
-><th style="text-align:center;vertical-align:middle">Plural</th>
-></tr>
-><tr>
-><th style="text-align:center;vertical-align:middle">First Person</th>
-><td style="text-align:center;vertical-align:middle">acreciento</td>
-><td style="text-align:center;vertical-align:middle">acrecentamos</td>
-></tr>
-><tr>
-><th style="text-align:center;vertical-align:middle">Second Person</th>
-><td style="text-align:center;vertical-align:middle">acrecientas</td>
-><td style="text-align:center;vertical-align:middle">acrecentáis</td>
-></tr>
-><tr>
-><th style="text-align:center;vertical-align:middle">Third Person</th>
-><td style="text-align:center;vertical-align:middle">acrecienta</td>
-><td style="text-align:center;vertical-align:middle">disciernen</td>
-></tr>
-></table>
+>From the [present indicative endings](#Present%20Indicative%20Endings), only those for the first- and second-person plural carry [stress](./Phonology%20(Spanish).md#Stress). Since the [infinitive stem](#Infinitives) carries the [stress](../../Linguistics/Stress.md) in the other forms, for some [verbs](./Verbs%20(Spanish).md), the [stressed](../../Linguistics/Stress.md) [syllable](../../Linguistics/Syllable.md) is subject to vowel alternations in those forms.
 >
-><table>
-><caption>apacentar ('to graze')</caption>
-><tr>
-><th style="text-align:center;vertical-align:middle"></th>
-><th style="text-align:center;vertical-align:middle">Singular</th>
-><th style="text-align:center;vertical-align:middle">Plural</th>
-></tr>
-><tr>
-><th style="text-align:center;vertical-align:middle">First Person</th>
-><td style="text-align:center;vertical-align:middle">apaciento</td>
-><td style="text-align:center;vertical-align:middle">apacentamos</td>
-></tr>
-><tr>
-><th style="text-align:center;vertical-align:middle">Second Person</th>
-><td style="text-align:center;vertical-align:middle">apacientas</td>
-><td style="text-align:center;vertical-align:middle">apacentáis</td>
-></tr>
-><tr>
-><th style="text-align:center;vertical-align:middle">Third Person</th>
-><td style="text-align:center;vertical-align:middle">apaciente</td>
-><td style="text-align:center;vertical-align:middle">apacientan</td>
-></tr>
-></table>
 >
-><table>
-><caption>cegar ('to blind')</caption>
-><tr>
-><th style="text-align:center;vertical-align:middle"></th>
-><th style="text-align:center;vertical-align:middle">Singular</th>
-><th style="text-align:center;vertical-align:middle">Plural</th>
-></tr>
-><tr>
-><th style="text-align:center;vertical-align:middle">First Person</th>
-><td style="text-align:center;vertical-align:middle">ciego</td>
-><td style="text-align:center;vertical-align:middle">cegamos</td>
-></tr>
-><tr>
-><th style="text-align:center;vertical-align:middle">Second Person</th>
-><td style="text-align:center;vertical-align:middle">ciegas</td>
-><td style="text-align:center;vertical-align:middle">cegáis</td>
-></tr>
-><tr>
-><th style="text-align:center;vertical-align:middle">Third Person</th>
-><td style="text-align:center;vertical-align:middle">ciega</td>
-><td style="text-align:center;vertical-align:middle">ciegan</td>
-></tr>
-></table>
+>>[!EXAMPLE]- Example: Present Stem Alternation ⟨e⟩ ~ ⟨ie⟩
+>>
+>><table>
+>><caption>acrecentar ('to increase')</caption>
+>><tr>
+>><th style="text-align:center;vertical-align:middle"></th>
+>><th style="text-align:center;vertical-align:middle">Singular</th>
+>><th style="text-align:center;vertical-align:middle">Plural</th>
+>></tr>
+>><tr>
+>><th style="text-align:center;vertical-align:middle">First Person</th>
+>><td style="text-align:center;vertical-align:middle">acreciento</td>
+>><td style="text-align:center;vertical-align:middle">acrecentamos</td>
+>></tr>
+>><tr>
+>><th style="text-align:center;vertical-align:middle">Second Person</th>
+>><td style="text-align:center;vertical-align:middle">acrecientas</td>
+>><td style="text-align:center;vertical-align:middle">acrecentáis</td>
+>></tr>
+>><tr>
+>><th style="text-align:center;vertical-align:middle">Third Person</th>
+>><td style="text-align:center;vertical-align:middle">acrecienta</td>
+>><td style="text-align:center;vertical-align:middle">disciernen</td>
+>></tr>
+>></table>
+>>
+>><table>
+>><caption>apacentar ('to graze')</caption>
+>><tr>
+>><th style="text-align:center;vertical-align:middle"></th>
+>><th style="text-align:center;vertical-align:middle">Singular</th>
+>><th style="text-align:center;vertical-align:middle">Plural</th>
+>></tr>
+>><tr>
+>><th style="text-align:center;vertical-align:middle">First Person</th>
+>><td style="text-align:center;vertical-align:middle">apaciento</td>
+>><td style="text-align:center;vertical-align:middle">apacentamos</td>
+>></tr>
+>><tr>
+>><th style="text-align:center;vertical-align:middle">Second Person</th>
+>><td style="text-align:center;vertical-align:middle">apacientas</td>
+>><td style="text-align:center;vertical-align:middle">apacentáis</td>
+>></tr>
+>><tr>
+>><th style="text-align:center;vertical-align:middle">Third Person</th>
+>><td style="text-align:center;vertical-align:middle">apaciente</td>
+>><td style="text-align:center;vertical-align:middle">apacientan</td>
+>></tr>
+>></table>
+>>
+>><table>
+>><caption>cegar ('to blind')</caption>
+>><tr>
+>><th style="text-align:center;vertical-align:middle"></th>
+>><th style="text-align:center;vertical-align:middle">Singular</th>
+>><th style="text-align:center;vertical-align:middle">Plural</th>
+>></tr>
+>><tr>
+>><th style="text-align:center;vertical-align:middle">First Person</th>
+>><td style="text-align:center;vertical-align:middle">ciego</td>
+>><td style="text-align:center;vertical-align:middle">cegamos</td>
+>></tr>
+>><tr>
+>><th style="text-align:center;vertical-align:middle">Second Person</th>
+>><td style="text-align:center;vertical-align:middle">ciegas</td>
+>><td style="text-align:center;vertical-align:middle">cegáis</td>
+>></tr>
+>><tr>
+>><th style="text-align:center;vertical-align:middle">Third Person</th>
+>><td style="text-align:center;vertical-align:middle">ciega</td>
+>><td style="text-align:center;vertical-align:middle">ciegan</td>
+>></tr>
+>></table>
+>>
+>><table>
+>><caption>despertar ('to wake up')</caption>
+>><tr>
+>><th style="text-align:center;vertical-align:middle"></th>
+>><th style="text-align:center;vertical-align:middle">Singular</th>
+>><th style="text-align:center;vertical-align:middle">Plural</th>
+>></tr>
+>><tr>
+>><th style="text-align:center;vertical-align:middle">First Person</th>
+>><td style="text-align:center;vertical-align:middle">despierto</td>
+>><td style="text-align:center;vertical-align:middle">despertamos</td>
+>></tr>
+>><tr>
+>><th style="text-align:center;vertical-align:middle">Second Person</th>
+>><td style="text-align:center;vertical-align:middle">despiertas</td>
+>><td style="text-align:center;vertical-align:middle">despertáis</td>
+>></tr>
+>><tr>
+>><th style="text-align:center;vertical-align:middle">Third Person</th>
+>><td style="text-align:center;vertical-align:middle">despierta</td>
+>><td style="text-align:center;vertical-align:middle">despiertan</td>
+>></tr>
+>></table>
+>>
+>><table>
+>><caption>discernir ('to distinguish')</caption>
+>><tr>
+>><th style="text-align:center;vertical-align:middle"></th>
+>><th style="text-align:center;vertical-align:middle">Singular</th>
+>><th style="text-align:center;vertical-align:middle">Plural</th>
+>></tr>
+>><tr>
+>><th style="text-align:center;vertical-align:middle">First Person</th>
+>><td style="text-align:center;vertical-align:middle">discierno</td>
+>><td style="text-align:center;vertical-align:middle">discernimos</td>
+>></tr>
+>><tr>
+>><th style="text-align:center;vertical-align:middle">Second Person</th>
+>><td style="text-align:center;vertical-align:middle">disciernes</td>
+>><td style="text-align:center;vertical-align:middle">discernís</td>
+>></tr>
+>><tr>
+>><th style="text-align:center;vertical-align:middle">Third Person</th>
+>><td style="text-align:center;vertical-align:middle">discierne</td>
+>><td style="text-align:center;vertical-align:middle">disciernen</td>
+>></tr>
+>></table>
+>>
+>><table>
+>><caption>empezar ('to start')</caption>
+>><tr>
+>><th style="text-align:center;vertical-align:middle"></th>
+>><th style="text-align:center;vertical-align:middle">Singular</th>
+>><th style="text-align:center;vertical-align:middle">Plural</th>
+>></tr>
+>><tr>
+>><th style="text-align:center;vertical-align:middle">First Person</th>
+>><td style="text-align:center;vertical-align:middle">empiezo</td>
+>><td style="text-align:center;vertical-align:middle">empezamos</td>
+>></tr>
+>><tr>
+>><th style="text-align:center;vertical-align:middle">Second Person</th>
+>><td style="text-align:center;vertical-align:middle">empiezas</td>
+>><td style="text-align:center;vertical-align:middle">empezáis</td>
+>></tr>
+>><tr>
+>><th style="text-align:center;vertical-align:middle">Third Person</th>
+>><td style="text-align:center;vertical-align:middle">empieza</td>
+>><td style="text-align:center;vertical-align:middle">empiezan</td>
+>></tr>
+>></table>
+>>
+>><table>
+>><caption>encomendar ('to entrust')</caption>
+>><tr>
+>><th style="text-align:center;vertical-align:middle"></th>
+>><th style="text-align:center;vertical-align:middle">Singular</th>
+>><th style="text-align:center;vertical-align:middle">Plural</th>
+>></tr>
+>><tr>
+>><th style="text-align:center;vertical-align:middle">First Person</th>
+>><td style="text-align:center;vertical-align:middle">encomiendo</td>
+>><td style="text-align:center;vertical-align:middle">encomendamos</td>
+>></tr>
+>><tr>
+>><th style="text-align:center;vertical-align:middle">Second Person</th>
+>><td style="text-align:center;vertical-align:middle">encomiendas</td>
+>><td style="text-align:center;vertical-align:middle">encomendáis</td>
+>></tr>
+>><tr>
+>><th style="text-align:center;vertical-align:middle">Third Person</th>
+>><td style="text-align:center;vertical-align:middle">encomienda</td>
+>><td style="text-align:center;vertical-align:middle">encomiendan</td>
+>></tr>
+>></table>
+>>
+>><table>
+>><caption>ensangrentar ('to cover with blood')</caption>
+>><tr>
+>><th style="text-align:center;vertical-align:middle"></th>
+>><th style="text-align:center;vertical-align:middle">Singular</th>
+>><th style="text-align:center;vertical-align:middle">Plural</th>
+>></tr>
+>><tr>
+>><th style="text-align:center;vertical-align:middle">First Person</th>
+>><td style="text-align:center;vertical-align:middle">ensangriento</td>
+>><td style="text-align:center;vertical-align:middle">ensangrentamos/td>
+>></tr>
+>><tr>
+>><th style="text-align:center;vertical-align:middle">Second Person</th>
+>><td style="text-align:center;vertical-align:middle">ensangrientas</td>
+>><td style="text-align:center;vertical-align:middle">ensangrentáis</td>
+>></tr>
+>><tr>
+>><th style="text-align:center;vertical-align:middle">Third Person</th>
+>><td style="text-align:center;vertical-align:middle">ensangrienta</td>
+>><td style="text-align:center;vertical-align:middle">ensangrientan</td>
+>></tr>
+>></table>
+>>
+>><table>
+>><caption>entender ('to understand')</caption>
+>><tr>
+>><th style="text-align:center;vertical-align:middle"></th>
+>><th style="text-align:center;vertical-align:middle">Singular</th>
+>><th style="text-align:center;vertical-align:middle">Plural</th>
+>></tr>
+>><tr>
+>><th style="text-align:center;vertical-align:middle">First Person</th>
+>><td style="text-align:center;vertical-align:middle">entiendo</td>
+>><td style="text-align:center;vertical-align:middle">entendemos</td>
+>></tr>
+>><tr>
+>><th style="text-align:center;vertical-align:middle">Second Person</th>
+>><td style="text-align:center;vertical-align:middle">entiendes</td>
+>><td style="text-align:center;vertical-align:middle">entendéis</td>
+>></tr>
+>><tr>
+>><th style="text-align:center;vertical-align:middle">Third Person</th>
+>><td style="text-align:center;vertical-align:middle">entiende</td>
+>><td style="text-align:center;vertical-align:middle">entienden</td>
+>></tr>
+>></table>
+>>
+>><table>
+>><caption>escarmentar ('to punish severely')</caption>
+>><tr>
+>><th style="text-align:center;vertical-align:middle"></th>
+>><th style="text-align:center;vertical-align:middle">Singular</th>
+>><th style="text-align:center;vertical-align:middle">Plural</th>
+>></tr>
+>><tr>
+>><th style="text-align:center;vertical-align:middle">First Person</th>
+>><td style="text-align:center;vertical-align:middle">escarmiento</td>
+>><td style="text-align:center;vertical-align:middle">escarmentamos</td>
+>></tr>
+>><tr>
+>><th style="text-align:center;vertical-align:middle">Second Person</th>
+>><td style="text-align:center;vertical-align:middle">escarmientas</td>
+>><td style="text-align:center;vertical-align:middle">escarmentáis</td>
+>></tr>
+>><tr>
+>><th style="text-align:center;vertical-align:middle">Third Person</th>
+>><td style="text-align:center;vertical-align:middle">escarmienta</td>
+>><td style="text-align:center;vertical-align:middle">escarmientan</td>
+>></tr>
+>></table>
+>>
+>><table>
+>><caption>incensar ('to incense')</caption>
+>><tr>
+>><th style="text-align:center;vertical-align:middle"></th>
+>><th style="text-align:center;vertical-align:middle">Singular</th>
+>><th style="text-align:center;vertical-align:middle">Plural</th>
+>></tr>
+>><tr>
+>><th style="text-align:center;vertical-align:middle">First Person</th>
+>><td style="text-align:center;vertical-align:middle">incienso</td>
+>><td style="text-align:center;vertical-align:middle">incensamos</td>
+>></tr>
+>><tr>
+>><th style="text-align:center;vertical-align:middle">Second Person</th>
+>><td style="text-align:center;vertical-align:middle">inciensas</td>
+>><td style="text-align:center;vertical-align:middle">incensáis</td>
+>></tr>
+>><tr>
+>><th style="text-align:center;vertical-align:middle">Third Person</th>
+>><td style="text-align:center;vertical-align:middle">inciensa</td>
+>><td style="text-align:center;vertical-align:middle">inciensan</td>
+>></tr>
+>></table>
+>>
+>><table>
+>><caption>manifestar ('to manifest')</caption>
+>><tr>
+>><th style="text-align:center;vertical-align:middle"></th>
+>><th style="text-align:center;vertical-align:middle">Singular</th>
+>><th style="text-align:center;vertical-align:middle">Plural</th>
+>></tr>
+>><tr>
+>><th style="text-align:center;vertical-align:middle">First Person</th>
+>><td style="text-align:center;vertical-align:middle">manifiesto</td>
+>><td style="text-align:center;vertical-align:middle">manifestamos</td>
+>></tr>
+>><tr>
+>><th style="text-align:center;vertical-align:middle">Second Person</th>
+>><td style="text-align:center;vertical-align:middle">manifiestas</td>
+>><td style="text-align:center;vertical-align:middle">manifestáis</td>
+>></tr>
+>><tr>
+>><th style="text-align:center;vertical-align:middle">Third Person</th>
+>><td style="text-align:center;vertical-align:middle">manifiesta</td>
+>><td style="text-align:center;vertical-align:middle">manifiestan</td>
+>></tr>
+>></table>
+>>
+>><table>
+>><caption>mentar ('to mention')</caption>
+>><tr>
+>><th style="text-align:center;vertical-align:middle"></th>
+>><th style="text-align:center;vertical-align:middle">Singular</th>
+>><th style="text-align:center;vertical-align:middle">Plural</th>
+>></tr>
+>><tr>
+>><th style="text-align:center;vertical-align:middle">First Person</th>
+>><td style="text-align:center;vertical-align:middle">miento</td>
+>><td style="text-align:center;vertical-align:middle">mentamos</td>
+>></tr>
+>><tr>
+>><th style="text-align:center;vertical-align:middle">Second Person</th>
+>><td style="text-align:center;vertical-align:middle">mientas</td>
+>><td style="text-align:center;vertical-align:middle">mentáis</td>
+>></tr>
+>><tr>
+>><th style="text-align:center;vertical-align:middle">Third Person</th>
+>><td style="text-align:center;vertical-align:middle">mienta</td>
+>><td style="text-align:center;vertical-align:middle">mientan</td>
+>></tr>
+>></table>
+>>
+>><table>
+>><caption>merendar ('to have a snack between lunch and dinner')</caption>
+>><tr>
+>><th style="text-align:center;vertical-align:middle"></th>
+>><th style="text-align:center;vertical-align:middle">Singular</th>
+>><th style="text-align:center;vertical-align:middle">Plural</th>
+>></tr>
+>><tr>
+>><th style="text-align:center;vertical-align:middle">First Person</th>
+>><td style="text-align:center;vertical-align:middle">meriendo</td>
+>><td style="text-align:center;vertical-align:middle">merendamos</td>
+>></tr>
+>><tr>
+>><th style="text-align:center;vertical-align:middle">Second Person</th>
+>><td style="text-align:center;vertical-align:middle">meriendas</td>
+>><td style="text-align:center;vertical-align:middle">merendáis</td>
+>></tr>
+>><tr>
+>><th style="text-align:center;vertical-align:middle">Third Person</th>
+>><td style="text-align:center;vertical-align:middle">merienda</td>
+>><td style="text-align:center;vertical-align:middle">meriendan</td>
+>></tr>
+>></table>
+>>
+>><table>
+>><caption>recomendar ('to recommend')</caption>
+>><tr>
+>><th style="text-align:center;vertical-align:middle"></th>
+>><th style="text-align:center;vertical-align:middle">Singular</th>
+>><th style="text-align:center;vertical-align:middle">Plural</th>
+>></tr>
+>><tr>
+>><th style="text-align:center;vertical-align:middle">First Person</th>
+>><td style="text-align:center;vertical-align:middle">recomiendo</td>
+>><td style="text-align:center;vertical-align:middle">recomendamos</td>
+>></tr>
+>><tr>
+>><th style="text-align:center;vertical-align:middle">Second Person</th>
+>><td style="text-align:center;vertical-align:middle">recomiendas</td>
+>><td style="text-align:center;vertical-align:middle">recomendáis</td>
+>></tr>
+>><tr>
+>><th style="text-align:center;vertical-align:middle">Third Person</th>
+>><td style="text-align:center;vertical-align:middle">recomienda</td>
+>><td style="text-align:center;vertical-align:middle">recomiendan</td>
+>></tr>
+>></table>
+>>
+>><table>
+>><caption>regar ('to irrigate')</caption>
+>><tr>
+>><th style="text-align:center;vertical-align:middle"></th>
+>><th style="text-align:center;vertical-align:middle">Singular</th>
+>><th style="text-align:center;vertical-align:middle">Plural</th>
+>></tr>
+>><tr>
+>><th style="text-align:center;vertical-align:middle">First Person</th>
+>><td style="text-align:center;vertical-align:middle">riego</td>
+>><td style="text-align:center;vertical-align:middle">regamos</td>
+>></tr>
+>><tr>
+>><th style="text-align:center;vertical-align:middle">Second Person</th>
+>><td style="text-align:center;vertical-align:middle">riegas</td>
+>><td style="text-align:center;vertical-align:middle">regáis</td>
+>></tr>
+>><tr>
+>><th style="text-align:center;vertical-align:middle">Third Person</th>
+>><td style="text-align:center;vertical-align:middle">riega</td>
+>><td style="text-align:center;vertical-align:middle">riegan</td>
+>></tr>
+>></table>
+>>
+>><table>
+>><caption>restregar ('to rub hard')</caption>
+>><tr>
+>><th style="text-align:center;vertical-align:middle"></th>
+>><th style="text-align:center;vertical-align:middle">Singular</th>
+>><th style="text-align:center;vertical-align:middle">Plural</th>
+>></tr>
+>><tr>
+>><th style="text-align:center;vertical-align:middle">First Person</th>
+>><td style="text-align:center;vertical-align:middle">restriego</td>
+>><td style="text-align:center;vertical-align:middle">restregamos</td>
+>></tr>
+>><tr>
+>><th style="text-align:center;vertical-align:middle">Second Person</th>
+>><td style="text-align:center;vertical-align:middle">restriegas</td>
+>><td style="text-align:center;vertical-align:middle">restregáis</td>
+>></tr>
+>><tr>
+>><th style="text-align:center;vertical-align:middle">Third Person</th>
+>><td style="text-align:center;vertical-align:middle">restriega</td>
+>><td style="text-align:center;vertical-align:middle">restriegan</td>
+>></tr>
+>></table>
+>>
+>><table>
+>><caption>reventar ('to burst')</caption>
+>><tr>
+>><th style="text-align:center;vertical-align:middle"></th>
+>><th style="text-align:center;vertical-align:middle">Singular</th>
+>><th style="text-align:center;vertical-align:middle">Plural</th>
+>></tr>
+>><tr>
+>><th style="text-align:center;vertical-align:middle">First Person</th>
+>><td style="text-align:center;vertical-align:middle">reviento</td>
+>><td style="text-align:center;vertical-align:middle">reventamos</td>
+>></tr>
+>><tr>
+>><th style="text-align:center;vertical-align:middle">Second Person</th>
+>><td style="text-align:center;vertical-align:middle">revientas</td>
+>><td style="text-align:center;vertical-align:middle">reventáis</td>
+>></tr>
+>><tr>
+>><th style="text-align:center;vertical-align:middle">Third Person</th>
+>><td style="text-align:center;vertical-align:middle">revienta</td>
+>><td style="text-align:center;vertical-align:middle">revientan</td>
+>></tr>
+>></table>
+>>
+>><table>
+>><caption>salpimentar ('to season with salt and pepper')</caption>
+>><tr>
+>><th style="text-align:center;vertical-align:middle"></th>
+>><th style="text-align:center;vertical-align:middle">Singular</th>
+>><th style="text-align:center;vertical-align:middle">Plural</th>
+>></tr>
+>><tr>
+>><th style="text-align:center;vertical-align:middle">First Person</th>
+>><td style="text-align:center;vertical-align:middle">salpimiento</td>
+>><td style="text-align:center;vertical-align:middle">salpimentamos</td>
+>></tr>
+>><tr>
+>><th style="text-align:center;vertical-align:middle">Second Person</th>
+>><td style="text-align:center;vertical-align:middle">salpimientas</td>
+>><td style="text-align:center;vertical-align:middle">salpimentáis</td>
+>></tr>
+>><tr>
+>><th style="text-align:center;vertical-align:middle">Third Person</th>
+>><td style="text-align:center;vertical-align:middle">salpimienta</td>
+>><td style="text-align:center;vertical-align:middle">salpimientan</td>
+>></tr>
+>></table>
+>>
+>><table>
+>><caption>tropezar ('to trip')</caption>
+>><tr>
+>><th style="text-align:center;vertical-align:middle"></th>
+>><th style="text-align:center;vertical-align:middle">Singular</th>
+>><th style="text-align:center;vertical-align:middle">Plural</th>
+>></tr>
+>><tr>
+>><th style="text-align:center;vertical-align:middle">First Person</th>
+>><td style="text-align:center;vertical-align:middle">tropiezo</td>
+>><td style="text-align:center;vertical-align:middle">tropezamos</td>
+>></tr>
+>><tr>
+>><th style="text-align:center;vertical-align:middle">Second Person</th>
+>><td style="text-align:center;vertical-align:middle">tropiezas</td>
+>><td style="text-align:center;vertical-align:middle">tropezáis</td>
+>></tr>
+>><tr>
+>><th style="text-align:center;vertical-align:middle">Third Person</th>
+>><td style="text-align:center;vertical-align:middle">tropieza</td>
+>><td style="text-align:center;vertical-align:middle">tropiezan</td>
+>></tr>
+>></table>
+>>
 >
-><table>
-><caption>despertar ('to wake up')</caption>
-><tr>
-><th style="text-align:center;vertical-align:middle"></th>
-><th style="text-align:center;vertical-align:middle">Singular</th>
-><th style="text-align:center;vertical-align:middle">Plural</th>
-></tr>
-><tr>
-><th style="text-align:center;vertical-align:middle">First Person</th>
-><td style="text-align:center;vertical-align:middle">despierto</td>
-><td style="text-align:center;vertical-align:middle">despertamos</td>
-></tr>
-><tr>
-><th style="text-align:center;vertical-align:middle">Second Person</th>
-><td style="text-align:center;vertical-align:middle">despiertas</td>
-><td style="text-align:center;vertical-align:middle">despertáis</td>
-></tr>
-><tr>
-><th style="text-align:center;vertical-align:middle">Third Person</th>
-><td style="text-align:center;vertical-align:middle">despierta</td>
-><td style="text-align:center;vertical-align:middle">despiertan</td>
-></tr>
-></table>
+>>[!EXAMPLE]- Example: Present Stem Alternation ⟨e⟩ ~ ⟨i⟩
+>>
+>><table>
+>><caption>pedir ('to order')</caption>
+>><tr>
+>><th style="text-align:center;vertical-align:middle"></th>
+>><th style="text-align:center;vertical-align:middle">Singular</th>
+>><th style="text-align:center;vertical-align:middle">Plural</th>
+>></tr>
+>><tr>
+>><th style="text-align:center;vertical-align:middle">First Person</th>
+>><td style="text-align:center;vertical-align:middle">pido</td>
+>><td style="text-align:center;vertical-align:middle">pedimos</td>
+>></tr>
+>><tr>
+>><th style="text-align:center;vertical-align:middle">Second Person</th>
+>><td style="text-align:center;vertical-align:middle">pides</td>
+>><td style="text-align:center;vertical-align:middle">pedís</td>
+>></tr>
+>><tr>
+>><th style="text-align:center;vertical-align:middle">Third Person</th>
+>><td style="text-align:center;vertical-align:middle">pide</td>
+>><td style="text-align:center;vertical-align:middle">piden</td>
+>></tr>
+>></table>
+>>
 >
-><table>
-><caption>discernir ('to distinguish')</caption>
-><tr>
-><th style="text-align:center;vertical-align:middle"></th>
-><th style="text-align:center;vertical-align:middle">Singular</th>
-><th style="text-align:center;vertical-align:middle">Plural</th>
-></tr>
-><tr>
-><th style="text-align:center;vertical-align:middle">First Person</th>
-><td style="text-align:center;vertical-align:middle">discierno</td>
-><td style="text-align:center;vertical-align:middle">discernimos</td>
-></tr>
-><tr>
-><th style="text-align:center;vertical-align:middle">Second Person</th>
-><td style="text-align:center;vertical-align:middle">disciernes</td>
-><td style="text-align:center;vertical-align:middle">discernís</td>
-></tr>
-><tr>
-><th style="text-align:center;vertical-align:middle">Third Person</th>
-><td style="text-align:center;vertical-align:middle">discierne</td>
-><td style="text-align:center;vertical-align:middle">disciernen</td>
-></tr>
-></table>
+>>[!EXAMPLE]- Example: Present Indicative Stem Vowel Alternation ⟨i⟩ ~ ⟨ie⟩
+>>
+>><table>
+>><caption>adquirir ('to acquire')</caption>
+>><tr>
+>><th style="text-align:center;vertical-align:middle"></th>
+>><th style="text-align:center;vertical-align:middle">Singular</th>
+>><th style="text-align:center;vertical-align:middle">Plural</th>
+>></tr>
+>><tr>
+>><th style="text-align:center;vertical-align:middle">First Person</th>
+>><td style="text-align:center;vertical-align:middle">adquiero</td>
+>><td style="text-align:center;vertical-align:middle">adquirimos</td>
+>></tr>
+>><tr>
+>><th style="text-align:center;vertical-align:middle">Second Person</th>
+>><td style="text-align:center;vertical-align:middle">adquieres</td>
+>><td style="text-align:center;vertical-align:middle">adquirís</td>
+>></tr>
+>><tr>
+>><th style="text-align:center;vertical-align:middle">Third Person</th>
+>><td style="text-align:center;vertical-align:middle">adquiere</td>
+>><td style="text-align:center;vertical-align:middle">adquieren</td>
+>></tr>
+>></table>
+>>
 >
-><table>
-><caption>empezar ('to start')</caption>
-><tr>
-><th style="text-align:center;vertical-align:middle"></th>
-><th style="text-align:center;vertical-align:middle">Singular</th>
-><th style="text-align:center;vertical-align:middle">Plural</th>
-></tr>
-><tr>
-><th style="text-align:center;vertical-align:middle">First Person</th>
-><td style="text-align:center;vertical-align:middle">empiezo</td>
-><td style="text-align:center;vertical-align:middle">empezamos</td>
-></tr>
-><tr>
-><th style="text-align:center;vertical-align:middle">Second Person</th>
-><td style="text-align:center;vertical-align:middle">empiezas</td>
-><td style="text-align:center;vertical-align:middle">empezáis</td>
-></tr>
-><tr>
-><th style="text-align:center;vertical-align:middle">Third Person</th>
-><td style="text-align:center;vertical-align:middle">empieza</td>
-><td style="text-align:center;vertical-align:middle">empiezan</td>
-></tr>
-></table>
+>>[!EXAMPLE]- Example: Present Indicative Stem Vowel Alternation ⟨o⟩ ~ ⟨ue⟩
+>>
+>><table>
+>><caption>contar ('to count')</caption>
+>><tr>
+>><th style="text-align:center;vertical-align:middle"></th>
+>><th style="text-align:center;vertical-align:middle">Singular</th>
+>><th style="text-align:center;vertical-align:middle">Plural</th>
+>></tr>
+>><tr>
+>><th style="text-align:center;vertical-align:middle">First Person</th>
+>><td style="text-align:center;vertical-align:middle">cuento</td>
+>><td style="text-align:center;vertical-align:middle">contamos</td>
+>></tr>
+>><tr>
+>><th style="text-align:center;vertical-align:middle">Second Person</th>
+>><td style="text-align:center;vertical-align:middle">cuentas</td>
+>><td style="text-align:center;vertical-align:middle">contáis</td>
+>></tr>
+>><tr>
+>><th style="text-align:center;vertical-align:middle">Third Person</th>
+>><td style="text-align:center;vertical-align:middle">cuenta</td>
+>><td style="text-align:center;vertical-align:middle">cuentan</td>
+>></tr>
+>></table>
+>>
+>><table>
+>><caption>mover ('to move')</caption>
+>><tr>
+>><th style="text-align:center;vertical-align:middle"></th>
+>><th style="text-align:center;vertical-align:middle">Singular</th>
+>><th style="text-align:center;vertical-align:middle">Plural</th>
+>></tr>
+>><tr>
+>><th style="text-align:center;vertical-align:middle">First Person</th>
+>><td style="text-align:center;vertical-align:middle">muevo</td>
+>><td style="text-align:center;vertical-align:middle">movemos</td>
+>></tr>
+>><tr>
+>><th style="text-align:center;vertical-align:middle">Second Person</th>
+>><td style="text-align:center;vertical-align:middle">mueves</td>
+>><td style="text-align:center;vertical-align:middle">movéis</td>
+>></tr>
+>><tr>
+>><th style="text-align:center;vertical-align:middle">Third Person</th>
+>><td style="text-align:center;vertical-align:middle">mueve</td>
+>><td style="text-align:center;vertical-align:middle">muevan</td>
+>></tr>
+>></table>
+>>
 >
-><table>
-><caption>encomendar ('to entrust')</caption>
-><tr>
-><th style="text-align:center;vertical-align:middle"></th>
-><th style="text-align:center;vertical-align:middle">Singular</th>
-><th style="text-align:center;vertical-align:middle">Plural</th>
-></tr>
-><tr>
-><th style="text-align:center;vertical-align:middle">First Person</th>
-><td style="text-align:center;vertical-align:middle">encomiendo</td>
-><td style="text-align:center;vertical-align:middle">encomendamos</td>
-></tr>
-><tr>
-><th style="text-align:center;vertical-align:middle">Second Person</th>
-><td style="text-align:center;vertical-align:middle">encomiendas</td>
-><td style="text-align:center;vertical-align:middle">encomendáis</td>
-></tr>
-><tr>
-><th style="text-align:center;vertical-align:middle">Third Person</th>
-><td style="text-align:center;vertical-align:middle">encomienda</td>
-><td style="text-align:center;vertical-align:middle">encomiendan</td>
-></tr>
-></table>
->
-><table>
-><caption>ensangrentar ('to cover with blood')</caption>
-><tr>
-><th style="text-align:center;vertical-align:middle"></th>
-><th style="text-align:center;vertical-align:middle">Singular</th>
-><th style="text-align:center;vertical-align:middle">Plural</th>
-></tr>
-><tr>
-><th style="text-align:center;vertical-align:middle">First Person</th>
-><td style="text-align:center;vertical-align:middle">ensangriento</td>
-><td style="text-align:center;vertical-align:middle">ensangrentamos/td>
-></tr>
-><tr>
-><th style="text-align:center;vertical-align:middle">Second Person</th>
-><td style="text-align:center;vertical-align:middle">ensangrientas</td>
-><td style="text-align:center;vertical-align:middle">ensangrentáis</td>
-></tr>
-><tr>
-><th style="text-align:center;vertical-align:middle">Third Person</th>
-><td style="text-align:center;vertical-align:middle">ensangrienta</td>
-><td style="text-align:center;vertical-align:middle">ensangrientan</td>
-></tr>
-></table>
->
-><table>
-><caption>entender ('to understand')</caption>
-><tr>
-><th style="text-align:center;vertical-align:middle"></th>
-><th style="text-align:center;vertical-align:middle">Singular</th>
-><th style="text-align:center;vertical-align:middle">Plural</th>
-></tr>
-><tr>
-><th style="text-align:center;vertical-align:middle">First Person</th>
-><td style="text-align:center;vertical-align:middle">entiendo</td>
-><td style="text-align:center;vertical-align:middle">entendemos</td>
-></tr>
-><tr>
-><th style="text-align:center;vertical-align:middle">Second Person</th>
-><td style="text-align:center;vertical-align:middle">entiendes</td>
-><td style="text-align:center;vertical-align:middle">entendéis</td>
-></tr>
-><tr>
-><th style="text-align:center;vertical-align:middle">Third Person</th>
-><td style="text-align:center;vertical-align:middle">entiende</td>
-><td style="text-align:center;vertical-align:middle">entienden</td>
-></tr>
-></table>
->
-><table>
-><caption>escarmentar ('to punish severely')</caption>
-><tr>
-><th style="text-align:center;vertical-align:middle"></th>
-><th style="text-align:center;vertical-align:middle">Singular</th>
-><th style="text-align:center;vertical-align:middle">Plural</th>
-></tr>
-><tr>
-><th style="text-align:center;vertical-align:middle">First Person</th>
-><td style="text-align:center;vertical-align:middle">escarmiento</td>
-><td style="text-align:center;vertical-align:middle">escarmentamos</td>
-></tr>
-><tr>
-><th style="text-align:center;vertical-align:middle">Second Person</th>
-><td style="text-align:center;vertical-align:middle">escarmientas</td>
-><td style="text-align:center;vertical-align:middle">escarmentáis</td>
-></tr>
-><tr>
-><th style="text-align:center;vertical-align:middle">Third Person</th>
-><td style="text-align:center;vertical-align:middle">escarmienta</td>
-><td style="text-align:center;vertical-align:middle">escarmientan</td>
-></tr>
-></table>
->
-><table>
-><caption>incensar ('to incense')</caption>
-><tr>
-><th style="text-align:center;vertical-align:middle"></th>
-><th style="text-align:center;vertical-align:middle">Singular</th>
-><th style="text-align:center;vertical-align:middle">Plural</th>
-></tr>
-><tr>
-><th style="text-align:center;vertical-align:middle">First Person</th>
-><td style="text-align:center;vertical-align:middle">incienso</td>
-><td style="text-align:center;vertical-align:middle">incensamos</td>
-></tr>
-><tr>
-><th style="text-align:center;vertical-align:middle">Second Person</th>
-><td style="text-align:center;vertical-align:middle">inciensas</td>
-><td style="text-align:center;vertical-align:middle">incensáis</td>
-></tr>
-><tr>
-><th style="text-align:center;vertical-align:middle">Third Person</th>
-><td style="text-align:center;vertical-align:middle">inciensa</td>
-><td style="text-align:center;vertical-align:middle">inciensan</td>
-></tr>
-></table>
->
-><table>
-><caption>manifestar ('to manifest')</caption>
-><tr>
-><th style="text-align:center;vertical-align:middle"></th>
-><th style="text-align:center;vertical-align:middle">Singular</th>
-><th style="text-align:center;vertical-align:middle">Plural</th>
-></tr>
-><tr>
-><th style="text-align:center;vertical-align:middle">First Person</th>
-><td style="text-align:center;vertical-align:middle">manifiesto</td>
-><td style="text-align:center;vertical-align:middle">manifestamos</td>
-></tr>
-><tr>
-><th style="text-align:center;vertical-align:middle">Second Person</th>
-><td style="text-align:center;vertical-align:middle">manifiestas</td>
-><td style="text-align:center;vertical-align:middle">manifestáis</td>
-></tr>
-><tr>
-><th style="text-align:center;vertical-align:middle">Third Person</th>
-><td style="text-align:center;vertical-align:middle">manifiesta</td>
-><td style="text-align:center;vertical-align:middle">manifiestan</td>
-></tr>
-></table>
->
-><table>
-><caption>mentar ('to mention')</caption>
-><tr>
-><th style="text-align:center;vertical-align:middle"></th>
-><th style="text-align:center;vertical-align:middle">Singular</th>
-><th style="text-align:center;vertical-align:middle">Plural</th>
-></tr>
-><tr>
-><th style="text-align:center;vertical-align:middle">First Person</th>
-><td style="text-align:center;vertical-align:middle">miento</td>
-><td style="text-align:center;vertical-align:middle">mentamos</td>
-></tr>
-><tr>
-><th style="text-align:center;vertical-align:middle">Second Person</th>
-><td style="text-align:center;vertical-align:middle">mientas</td>
-><td style="text-align:center;vertical-align:middle">mentáis</td>
-></tr>
-><tr>
-><th style="text-align:center;vertical-align:middle">Third Person</th>
-><td style="text-align:center;vertical-align:middle">mienta</td>
-><td style="text-align:center;vertical-align:middle">mientan</td>
-></tr>
-></table>
->
-><table>
-><caption>merendar ('to have a snack between lunch and dinner')</caption>
-><tr>
-><th style="text-align:center;vertical-align:middle"></th>
-><th style="text-align:center;vertical-align:middle">Singular</th>
-><th style="text-align:center;vertical-align:middle">Plural</th>
-></tr>
-><tr>
-><th style="text-align:center;vertical-align:middle">First Person</th>
-><td style="text-align:center;vertical-align:middle">meriendo</td>
-><td style="text-align:center;vertical-align:middle">merendamos</td>
-></tr>
-><tr>
-><th style="text-align:center;vertical-align:middle">Second Person</th>
-><td style="text-align:center;vertical-align:middle">meriendas</td>
-><td style="text-align:center;vertical-align:middle">merendáis</td>
-></tr>
-><tr>
-><th style="text-align:center;vertical-align:middle">Third Person</th>
-><td style="text-align:center;vertical-align:middle">merienda</td>
-><td style="text-align:center;vertical-align:middle">meriendan</td>
-></tr>
-></table>
->
-><table>
-><caption>recomendar ('to recommend')</caption>
-><tr>
-><th style="text-align:center;vertical-align:middle"></th>
-><th style="text-align:center;vertical-align:middle">Singular</th>
-><th style="text-align:center;vertical-align:middle">Plural</th>
-></tr>
-><tr>
-><th style="text-align:center;vertical-align:middle">First Person</th>
-><td style="text-align:center;vertical-align:middle">recomiendo</td>
-><td style="text-align:center;vertical-align:middle">recomendamos</td>
-></tr>
-><tr>
-><th style="text-align:center;vertical-align:middle">Second Person</th>
-><td style="text-align:center;vertical-align:middle">recomiendas</td>
-><td style="text-align:center;vertical-align:middle">recomendáis</td>
-></tr>
-><tr>
-><th style="text-align:center;vertical-align:middle">Third Person</th>
-><td style="text-align:center;vertical-align:middle">recomienda</td>
-><td style="text-align:center;vertical-align:middle">recomiendan</td>
-></tr>
-></table>
->
-><table>
-><caption>regar ('to irrigate')</caption>
-><tr>
-><th style="text-align:center;vertical-align:middle"></th>
-><th style="text-align:center;vertical-align:middle">Singular</th>
-><th style="text-align:center;vertical-align:middle">Plural</th>
-></tr>
-><tr>
-><th style="text-align:center;vertical-align:middle">First Person</th>
-><td style="text-align:center;vertical-align:middle">riego</td>
-><td style="text-align:center;vertical-align:middle">regamos</td>
-></tr>
-><tr>
-><th style="text-align:center;vertical-align:middle">Second Person</th>
-><td style="text-align:center;vertical-align:middle">riegas</td>
-><td style="text-align:center;vertical-align:middle">regáis</td>
-></tr>
-><tr>
-><th style="text-align:center;vertical-align:middle">Third Person</th>
-><td style="text-align:center;vertical-align:middle">riega</td>
-><td style="text-align:center;vertical-align:middle">riegan</td>
-></tr>
-></table>
->
-><table>
-><caption>restregar ('to rub hard')</caption>
-><tr>
-><th style="text-align:center;vertical-align:middle"></th>
-><th style="text-align:center;vertical-align:middle">Singular</th>
-><th style="text-align:center;vertical-align:middle">Plural</th>
-></tr>
-><tr>
-><th style="text-align:center;vertical-align:middle">First Person</th>
-><td style="text-align:center;vertical-align:middle">restriego</td>
-><td style="text-align:center;vertical-align:middle">restregamos</td>
-></tr>
-><tr>
-><th style="text-align:center;vertical-align:middle">Second Person</th>
-><td style="text-align:center;vertical-align:middle">restriegas</td>
-><td style="text-align:center;vertical-align:middle">restregáis</td>
-></tr>
-><tr>
-><th style="text-align:center;vertical-align:middle">Third Person</th>
-><td style="text-align:center;vertical-align:middle">restriega</td>
-><td style="text-align:center;vertical-align:middle">restriegan</td>
-></tr>
-></table>
->
-><table>
-><caption>reventar ('to burst')</caption>
-><tr>
-><th style="text-align:center;vertical-align:middle"></th>
-><th style="text-align:center;vertical-align:middle">Singular</th>
-><th style="text-align:center;vertical-align:middle">Plural</th>
-></tr>
-><tr>
-><th style="text-align:center;vertical-align:middle">First Person</th>
-><td style="text-align:center;vertical-align:middle">reviento</td>
-><td style="text-align:center;vertical-align:middle">reventamos</td>
-></tr>
-><tr>
-><th style="text-align:center;vertical-align:middle">Second Person</th>
-><td style="text-align:center;vertical-align:middle">revientas</td>
-><td style="text-align:center;vertical-align:middle">reventáis</td>
-></tr>
-><tr>
-><th style="text-align:center;vertical-align:middle">Third Person</th>
-><td style="text-align:center;vertical-align:middle">revienta</td>
-><td style="text-align:center;vertical-align:middle">revientan</td>
-></tr>
-></table>
->
-><table>
-><caption>salpimentar ('to season with salt and pepper')</caption>
-><tr>
-><th style="text-align:center;vertical-align:middle"></th>
-><th style="text-align:center;vertical-align:middle">Singular</th>
-><th style="text-align:center;vertical-align:middle">Plural</th>
-></tr>
-><tr>
-><th style="text-align:center;vertical-align:middle">First Person</th>
-><td style="text-align:center;vertical-align:middle">salpimiento</td>
-><td style="text-align:center;vertical-align:middle">salpimentamos</td>
-></tr>
-><tr>
-><th style="text-align:center;vertical-align:middle">Second Person</th>
-><td style="text-align:center;vertical-align:middle">salpimientas</td>
-><td style="text-align:center;vertical-align:middle">salpimentáis</td>
-></tr>
-><tr>
-><th style="text-align:center;vertical-align:middle">Third Person</th>
-><td style="text-align:center;vertical-align:middle">salpimienta</td>
-><td style="text-align:center;vertical-align:middle">salpimientan</td>
-></tr>
-></table>
->
-><table>
-><caption>tropezar ('to trip')</caption>
-><tr>
-><th style="text-align:center;vertical-align:middle"></th>
-><th style="text-align:center;vertical-align:middle">Singular</th>
-><th style="text-align:center;vertical-align:middle">Plural</th>
-></tr>
-><tr>
-><th style="text-align:center;vertical-align:middle">First Person</th>
-><td style="text-align:center;vertical-align:middle">tropiezo</td>
-><td style="text-align:center;vertical-align:middle">tropezamos</td>
-></tr>
-><tr>
-><th style="text-align:center;vertical-align:middle">Second Person</th>
-><td style="text-align:center;vertical-align:middle">tropiezas</td>
-><td style="text-align:center;vertical-align:middle">tropezáis</td>
-></tr>
-><tr>
-><th style="text-align:center;vertical-align:middle">Third Person</th>
-><td style="text-align:center;vertical-align:middle">tropieza</td>
-><td style="text-align:center;vertical-align:middle">tropiezan</td>
-></tr>
-></table>
->
-
->[!EXAMPLE]- Example: Present Indicative Stem Vowel Alternation ⟨e⟩ ~ ⟨i⟩
->
-><table>
-><caption>pedir ('to order')</caption>
-><tr>
-><th style="text-align:center;vertical-align:middle"></th>
-><th style="text-align:center;vertical-align:middle">Singular</th>
-><th style="text-align:center;vertical-align:middle">Plural</th>
-></tr>
-><tr>
-><th style="text-align:center;vertical-align:middle">First Person</th>
-><td style="text-align:center;vertical-align:middle">pido</td>
-><td style="text-align:center;vertical-align:middle">pedimos</td>
-></tr>
-><tr>
-><th style="text-align:center;vertical-align:middle">Second Person</th>
-><td style="text-align:center;vertical-align:middle">pides</td>
-><td style="text-align:center;vertical-align:middle">pedís</td>
-></tr>
-><tr>
-><th style="text-align:center;vertical-align:middle">Third Person</th>
-><td style="text-align:center;vertical-align:middle">pide</td>
-><td style="text-align:center;vertical-align:middle">piden</td>
-></tr>
-></table>
->
-
->[!EXAMPLE]- Example: Present Indicative Stem Vowel Alternation ⟨i⟩ ~ ⟨ie⟩
->
-><table>
-><caption>adquirir ('to acquire')</caption>
-><tr>
-><th style="text-align:center;vertical-align:middle"></th>
-><th style="text-align:center;vertical-align:middle">Singular</th>
-><th style="text-align:center;vertical-align:middle">Plural</th>
-></tr>
-><tr>
-><th style="text-align:center;vertical-align:middle">First Person</th>
-><td style="text-align:center;vertical-align:middle">adquiero</td>
-><td style="text-align:center;vertical-align:middle">adquirimos</td>
-></tr>
-><tr>
-><th style="text-align:center;vertical-align:middle">Second Person</th>
-><td style="text-align:center;vertical-align:middle">adquieres</td>
-><td style="text-align:center;vertical-align:middle">adquirís</td>
-></tr>
-><tr>
-><th style="text-align:center;vertical-align:middle">Third Person</th>
-><td style="text-align:center;vertical-align:middle">adquiere</td>
-><td style="text-align:center;vertical-align:middle">adquieren</td>
-></tr>
-></table>
->
-
->[!EXAMPLE]- Example: Present Indicative Stem Vowel Alternation ⟨o⟩ ~ ⟨ue⟩
->
-><table>
-><caption>contar ('to count')</caption>
-><tr>
-><th style="text-align:center;vertical-align:middle"></th>
-><th style="text-align:center;vertical-align:middle">Singular</th>
-><th style="text-align:center;vertical-align:middle">Plural</th>
-></tr>
-><tr>
-><th style="text-align:center;vertical-align:middle">First Person</th>
-><td style="text-align:center;vertical-align:middle">cuento</td>
-><td style="text-align:center;vertical-align:middle">contamos</td>
-></tr>
-><tr>
-><th style="text-align:center;vertical-align:middle">Second Person</th>
-><td style="text-align:center;vertical-align:middle">cuentas</td>
-><td style="text-align:center;vertical-align:middle">contáis</td>
-></tr>
-><tr>
-><th style="text-align:center;vertical-align:middle">Third Person</th>
-><td style="text-align:center;vertical-align:middle">cuenta</td>
-><td style="text-align:center;vertical-align:middle">cuentan</td>
-></tr>
-></table>
->
-><table>
-><caption>mover ('to move')</caption>
-><tr>
-><th style="text-align:center;vertical-align:middle"></th>
-><th style="text-align:center;vertical-align:middle">Singular</th>
-><th style="text-align:center;vertical-align:middle">Plural</th>
-></tr>
-><tr>
-><th style="text-align:center;vertical-align:middle">First Person</th>
-><td style="text-align:center;vertical-align:middle">muevo</td>
-><td style="text-align:center;vertical-align:middle">movemos</td>
-></tr>
-><tr>
-><th style="text-align:center;vertical-align:middle">Second Person</th>
-><td style="text-align:center;vertical-align:middle">mueves</td>
-><td style="text-align:center;vertical-align:middle">movéis</td>
-></tr>
-><tr>
-><th style="text-align:center;vertical-align:middle">Third Person</th>
-><td style="text-align:center;vertical-align:middle">mueve</td>
-><td style="text-align:center;vertical-align:middle">muevan</td>
-></tr>
-></table>
->
-
->[!EXAMPLE]- Example: Present Indicative Stem Vowel Alternation ⟨u⟩ ~ ⟨ue⟩
->
-><table>
-><caption>jugar ('to play')</caption>
-><tr>
-><th style="text-align:center;vertical-align:middle"></th>
-><th style="text-align:center;vertical-align:middle">Singular</th>
-><th style="text-align:center;vertical-align:middle">Plural</th>
-></tr>
-><tr>
-><th style="text-align:center;vertical-align:middle">First Person</th>
-><td style="text-align:center;vertical-align:middle">juego</td>
-><td style="text-align:center;vertical-align:middle">jugamos</td>
-></tr>
-><tr>
-><th style="text-align:center;vertical-align:middle">Second Person</th>
-><td style="text-align:center;vertical-align:middle">juegas</td>
-><td style="text-align:center;vertical-align:middle">jugáis</td>
-></tr>
-><tr>
-><th style="text-align:center;vertical-align:middle">Third Person</th>
-><td style="text-align:center;vertical-align:middle">juega</td>
-><td style="text-align:center;vertical-align:middle">juegan</td>
-></tr>
-></table>
+>>[!EXAMPLE]- Example: Present Indicative Stem Vowel Alternation ⟨u⟩ ~ ⟨ue⟩
+>>
+>><table>
+>><caption>jugar ('to play')</caption>
+>><tr>
+>><th style="text-align:center;vertical-align:middle"></th>
+>><th style="text-align:center;vertical-align:middle">Singular</th>
+>><th style="text-align:center;vertical-align:middle">Plural</th>
+>></tr>
+>><tr>
+>><th style="text-align:center;vertical-align:middle">First Person</th>
+>><td style="text-align:center;vertical-align:middle">juego</td>
+>><td style="text-align:center;vertical-align:middle">jugamos</td>
+>></tr>
+>><tr>
+>><th style="text-align:center;vertical-align:middle">Second Person</th>
+>><td style="text-align:center;vertical-align:middle">juegas</td>
+>><td style="text-align:center;vertical-align:middle">jugáis</td>
+>></tr>
+>><tr>
+>><th style="text-align:center;vertical-align:middle">Third Person</th>
+>><td style="text-align:center;vertical-align:middle">juega</td>
+>><td style="text-align:center;vertical-align:middle">juegan</td>
+>></tr>
+>></table>
 >
 
 [Verbs](./Verbs%20(Spanish).md) undergo regular spelling changes in the first-person singular, mostly to preserve pronunciation:
@@ -1186,7 +1195,7 @@ A few [verbs](./Verbs%20(Spanish).md) have highly irregular [present indicative 
 </tr>
 <tr>
 <th style="text-align:center;vertical-align:middle">First Person</th>
-<td style="text-align:center;vertical-align:middle">ha</td>
+<td style="text-align:center;vertical-align:middle">he</td>
 <td style="text-align:center;vertical-align:middle">hemos</td>
 </tr>
 <tr>
@@ -1230,7 +1239,7 @@ The **present subjunctive forms** are constructed by appending an appropriate en
 </table>
 
 <table>
-<caption>Present Indicative Endings (<i>-er</i> and <i>-ir</i> Conjugation)</caption>
+<caption>Present Subjunctive Endings (<i>-er</i> and <i>-ir</i> Conjugation)</caption>
 <tr>
 <th style="text-align:center;vertical-align:middle"></th>
 <th style="text-align:center;vertical-align:middle">Singular</th>
@@ -1255,7 +1264,9 @@ The **present subjunctive forms** are constructed by appending an appropriate en
 
 If a [verb](./Verbs%20(Spanish).md) has an irregular first-person singular [present indicative](#Present%20Indicative%20Forms) with an insertion of ⟨g⟩ or ⟨z⟩, then the [present subjunctive stem](#Present%20Subjunctive%20Forms) is derived from this form by dropping the *-o* ending and undergoes no further changes during conjugation.
 
-For all other [verbs](./Verbs%20(Spanish).md), the [present subjunctive stem](#Present%20Subjunctive%20Forms) is identical to the [present indicative stem](#Present%20Indicative%20Stem) and inherits all patterns of stem vowel alterations. Furthermore, *-ir* [verbs](./Verbs%20(Spanish).md) are subject to the additional alterations ⟨e⟩ ~ ⟨i⟩ or ⟨o⟩ ~ ⟨u⟩ in the first- and second-person plural.
+For all other [verbs](./Verbs%20(Spanish).md), the [present subjunctive stem](#Present%20Subjunctive%20Forms) is simply the [infinitive stem](#Infinitives).
+
+For *-ir* [verbs](./Verbs%20(Spanish).md), if the [infinitive stem](#Infinitives) undergoes a [stress](./Phonology%20(Spanish).md#Stress)-induced [alternation](#TODO), then it is also subject to the additional alterations /e/ ~ /i/ or /o/ ~ /u/ in the first- and second-person plural, even though these are [stressed](../../Linguistics/Stress.md) on the ending.
 
 [First-conjugation](#Infinitives) [verbs](./Verbs%20(Spanish).md) undergo regular orthographic changes in the last letter of the [present subjunctive stem](#Present%20Subjunctive%20Forms) to preserve pronunciation.
 
@@ -1621,6 +1632,508 @@ The following [verbs](./Verbs%20(Spanish).md) have highly irregular [present sub
 </tr>
 </table>
 
+## Preterite Forms
+
+Regular [verbs](./Verbs%20(Spanish).md) construct the **preterite forms** by appending an appropriate ending to the [infinitive stem](#Infinitive%20Forms).
+
+<table>
+<caption>Preterite Endings (<i>-ar</i> Conjugation)</caption>
+<tr>
+<th style="text-align:center;vertical-align:middle"></th>
+<th style="text-align:center;vertical-align:middle">Singular</th>
+<th style="text-align:center;vertical-align:middle">Plural</th>
+</tr>
+<tr>
+<th style="text-align:center;vertical-align:middle">First Person</th>
+<td style="text-align:center;vertical-align:middle"><i>-é</i></td>
+<td style="text-align:center;vertical-align:middle"><i>-amos</i></td>
+</tr>
+<tr>
+<th style="text-align:center;vertical-align:middle">Second Person</th>
+<td style="text-align:center;vertical-align:middle"><i>-aste</i></td>
+<td style="text-align:center;vertical-align:middle"><i>-asteis</i></td>
+</tr>
+<tr>
+<th style="text-align:center;vertical-align:middle">Third Person</th>
+<td style="text-align:center;vertical-align:middle"><i>-ó</i></td>
+<td style="text-align:center;vertical-align:middle"><i>-aron</i></td>
+</tr>
+</table>
+
+<table>
+<caption>Preterite Endings (<i>-er</i> and <i>-ir</i> Conjugation)</caption>
+<tr>
+<th style="text-align:center;vertical-align:middle"></th>
+<th style="text-align:center;vertical-align:middle">Singular</th>
+<th style="text-align:center;vertical-align:middle">Plural</th>
+</tr>
+<tr>
+<th style="text-align:center;vertical-align:middle">First Person</th>
+<td style="text-align:center;vertical-align:middle"><i>-í</i></td>
+<td style="text-align:center;vertical-align:middle"><i>-imos</i></td>
+</tr>
+<tr>
+<th style="text-align:center;vertical-align:middle">Second Person</th>
+<td style="text-align:center;vertical-align:middle"><i>-iste</i></td>
+<td style="text-align:center;vertical-align:middle"><i>-isteis</i></td>
+</tr>
+<tr>
+<th style="text-align:center;vertical-align:middle">Third Person</th>
+<td style="text-align:center;vertical-align:middle"><i>-ió</i></td>
+<td style="text-align:center;vertical-align:middle"><i>-ieron</i></td>
+</tr>
+</table>
+
+To preserve pronunciation, [verbs](./Verbs%20(Spanish).md) experience alternations in the first-person singular form:
+
+- In [verbs](./Verbs%20(Spanish).md) with an [infinitive](#Infinitve%20Forms) in *-car*, the ⟨c⟩ alternates with ⟨qu⟩.
+- In [verbs](./Verbs%20(Spanish).md) with an [infinitive](#Infinitve%20Forms) in *-gar*, the ⟨g⟩ alternates with ⟨gu⟩.
+- In [verbs](./Verbs%20(Spanish).md) with an [infinitive](#Infinitve%20Forms) in *-zar*, the ⟨z⟩ alternates with ⟨c⟩.
+
+If the last syllable of a regular *-ir* [verb](./Verbs%20(Spanish).md) contains ⟨e⟩ or ⟨o⟩ which experiences an alternation, then the [preterite forms](#Preterite%20Forms) in the third-person undergo the alternations ⟨e⟩ ~ ⟨i⟩ and ⟨o⟩ ~ ⟨u⟩, respectively.
+
+>[!EXAMPLE]- Example: Vowel Alternations in Preterite Forms of *-ir* Verbs
+>
+><table>
+><caption>servir ('to serve')</caption>
+><tr>
+><th style="text-align:center;vertical-align:middle"></th>
+><th style="text-align:center;vertical-align:middle">Singular</th>
+><th style="text-align:center;vertical-align:middle">Plural</th>
+></tr>
+><tr>
+><th style="text-align:center;vertical-align:middle">First Person</th>
+><td style="text-align:center;vertical-align:middle">serví</td>
+><td style="text-align:center;vertical-align:middle">servimos</td>
+></tr>
+><tr>
+><th style="text-align:center;vertical-align:middle">Second Person</th>
+><td style="text-align:center;vertical-align:middle">servíste</td>
+><td style="text-align:center;vertical-align:middle">servisteis</td>
+></tr>
+><tr>
+><th style="text-align:center;vertical-align:middle">Third Person</th>
+><td style="text-align:center;vertical-align:middle">sirvió</td>
+><td style="text-align:center;vertical-align:middle">sirvieron</td>
+></tr>
+></table>
+>
+
+The following [verbs](./Verbs%20(Spanish).md) and their derivatives have irregular [preterite forms](#Preterite%20Forms).
+
+<table>
+<caption>andar ('to walk')</caption>
+<tr>
+<th style="text-align:center;vertical-align:middle">Preterite Forms</th>
+<th style="text-align:center;vertical-align:middle">Singular</th>
+<th style="text-align:center;vertical-align:middle">Plural</th>
+</tr>
+<tr>
+<th style="text-align:center;vertical-align:middle">First Person</th>
+<td style="text-align:center;vertical-align:middle">anduve</td>
+<td style="text-align:center;vertical-align:middle">anduvimos</td>
+</tr>
+<tr>
+<th style="text-align:center;vertical-align:middle">Second Person</th>
+<td style="text-align:center;vertical-align:middle">anduviste</td>
+<td style="text-align:center;vertical-align:middle">anduvisteis</td>
+</tr>
+<tr>
+<th style="text-align:center;vertical-align:middle">Third Person</th>
+<td style="text-align:center;vertical-align:middle">anduvo</td>
+<td style="text-align:center;vertical-align:middle">anduvieron</td>
+</tr>
+</table>
+
+<table>
+<caption>caber ('to fit')</caption>
+<tr>
+<th style="text-align:center;vertical-align:middle">Preterite Forms</th>
+<th style="text-align:center;vertical-align:middle">Singular</th>
+<th style="text-align:center;vertical-align:middle">Plural</th>
+</tr>
+<tr>
+<th style="text-align:center;vertical-align:middle">First Person</th>
+<td style="text-align:center;vertical-align:middle">cupe</td>
+<td style="text-align:center;vertical-align:middle">cupimos</td>
+</tr>
+<tr>
+<th style="text-align:center;vertical-align:middle">Second Person</th>
+<td style="text-align:center;vertical-align:middle">cupiste</td>
+<td style="text-align:center;vertical-align:middle">cupisteis</td>
+</tr>
+<tr>
+<th style="text-align:center;vertical-align:middle">Third Person</th>
+<td style="text-align:center;vertical-align:middle">cupo</td>
+<td style="text-align:center;vertical-align:middle">cupieron</td>
+</tr>
+</table>
+
+<table>
+<caption>decir ('to say')</caption>
+<tr>
+<th style="text-align:center;vertical-align:middle">Preterite Forms</th>
+<th style="text-align:center;vertical-align:middle">Singular</th>
+<th style="text-align:center;vertical-align:middle">Plural</th>
+</tr>
+<tr>
+<th style="text-align:center;vertical-align:middle">First Person</th>
+<td style="text-align:center;vertical-align:middle">dije</td>
+<td style="text-align:center;vertical-align:middle">dijimos</td>
+</tr>
+<tr>
+<th style="text-align:center;vertical-align:middle">Second Person</th>
+<td style="text-align:center;vertical-align:middle">dijiste</td>
+<td style="text-align:center;vertical-align:middle">dijisteis</td>
+</tr>
+<tr>
+<th style="text-align:center;vertical-align:middle">Third Person</th>
+<td style="text-align:center;vertical-align:middle">dijo</td>
+<td style="text-align:center;vertical-align:middle">dijeron</td>
+</tr>
+</table>
+
+<table>
+<caption>estar ('to be')</caption>
+<tr>
+<th style="text-align:center;vertical-align:middle">Preterite Forms</th>
+<th style="text-align:center;vertical-align:middle">Singular</th>
+<th style="text-align:center;vertical-align:middle">Plural</th>
+</tr>
+<tr>
+<th style="text-align:center;vertical-align:middle">First Person</th>
+<td style="text-align:center;vertical-align:middle">estuve</td>
+<td style="text-align:center;vertical-align:middle">estuvimos</td>
+</tr>
+<tr>
+<th style="text-align:center;vertical-align:middle">Second Person</th>
+<td style="text-align:center;vertical-align:middle">estuviste</td>
+<td style="text-align:center;vertical-align:middle">estuvisteis</td>
+</tr>
+<tr>
+<th style="text-align:center;vertical-align:middle">Third Person</th>
+<td style="text-align:center;vertical-align:middle">estuvo</td>
+<td style="text-align:center;vertical-align:middle">estuvieron</td>
+</tr>
+</table>
+
+<table>
+<caption>haber ('to have')</caption>
+<tr>
+<th style="text-align:center;vertical-align:middle">Preterite Forms</th>
+<th style="text-align:center;vertical-align:middle">Singular</th>
+<th style="text-align:center;vertical-align:middle">Plural</th>
+</tr>
+<tr>
+<th style="text-align:center;vertical-align:middle">First Person</th>
+<td style="text-align:center;vertical-align:middle">hube</td>
+<td style="text-align:center;vertical-align:middle">hubimos</td>
+</tr>
+<tr>
+<th style="text-align:center;vertical-align:middle">Second Person</th>
+<td style="text-align:center;vertical-align:middle">hubiste</td>
+<td style="text-align:center;vertical-align:middle">hubisteis</td>
+</tr>
+<tr>
+<th style="text-align:center;vertical-align:middle">Third Person</th>
+<td style="text-align:center;vertical-align:middle">hubo</td>
+<td style="text-align:center;vertical-align:middle">hubieron</td>
+</tr>
+</table>
+
+<table>
+<caption>hacer ('to do')</caption>
+<tr>
+<th style="text-align:center;vertical-align:middle">Preterite Forms</th>
+<th style="text-align:center;vertical-align:middle">Singular</th>
+<th style="text-align:center;vertical-align:middle">Plural</th>
+</tr>
+<tr>
+<th style="text-align:center;vertical-align:middle">First Person</th>
+<td style="text-align:center;vertical-align:middle">hice</td>
+<td style="text-align:center;vertical-align:middle">hicimos</td>
+</tr>
+<tr>
+<th style="text-align:center;vertical-align:middle">Second Person</th>
+<td style="text-align:center;vertical-align:middle">hiciste</td>
+<td style="text-align:center;vertical-align:middle">hicisteis</td>
+</tr>
+<tr>
+<th style="text-align:center;vertical-align:middle">Third Person</th>
+<td style="text-align:center;vertical-align:middle">hizo</td>
+<td style="text-align:center;vertical-align:middle">hicieron</td>
+</tr>
+</table>
+
+<table>
+<caption>ir ('to go')</caption>
+<tr>
+<th style="text-align:center;vertical-align:middle">Preterite Forms</th>
+<th style="text-align:center;vertical-align:middle">Singular</th>
+<th style="text-align:center;vertical-align:middle">Plural</th>
+</tr>
+<tr>
+<th style="text-align:center;vertical-align:middle">First Person</th>
+<td style="text-align:center;vertical-align:middle">fui</td>
+<td style="text-align:center;vertical-align:middle">fuimos</td>
+</tr>
+<tr>
+<th style="text-align:center;vertical-align:middle">Second Person</th>
+<td style="text-align:center;vertical-align:middle">fuiste</td>
+<td style="text-align:center;vertical-align:middle">fuisteis</td>
+</tr>
+<tr>
+<th style="text-align:center;vertical-align:middle">Third Person</th>
+<td style="text-align:center;vertical-align:middle">fue</td>
+<td style="text-align:center;vertical-align:middle">fueron</td>
+</tr>
+</table>
+
+<table>
+<caption>poder ('to can')</caption>
+<tr>
+<th style="text-align:center;vertical-align:middle">Preterite Forms</th>
+<th style="text-align:center;vertical-align:middle">Singular</th>
+<th style="text-align:center;vertical-align:middle">Plural</th>
+</tr>
+<tr>
+<th style="text-align:center;vertical-align:middle">First Person</th>
+<td style="text-align:center;vertical-align:middle">pude</td>
+<td style="text-align:center;vertical-align:middle">pudimos</td>
+</tr>
+<tr>
+<th style="text-align:center;vertical-align:middle">Second Person</th>
+<td style="text-align:center;vertical-align:middle">pudiste</td>
+<td style="text-align:center;vertical-align:middle">pudisteis</td>
+</tr>
+<tr>
+<th style="text-align:center;vertical-align:middle">Third Person</th>
+<td style="text-align:center;vertical-align:middle">pudo</td>
+<td style="text-align:center;vertical-align:middle">pudieron</td>
+</tr>
+</table>
+
+<table>
+<caption>poner ('to place')</caption>
+<tr>
+<th style="text-align:center;vertical-align:middle">Preterite Forms</th>
+<th style="text-align:center;vertical-align:middle">Singular</th>
+<th style="text-align:center;vertical-align:middle">Plural</th>
+</tr>
+<tr>
+<th style="text-align:center;vertical-align:middle">First Person</th>
+<td style="text-align:center;vertical-align:middle">puse</td>
+<td style="text-align:center;vertical-align:middle">pusimos</td>
+</tr>
+<tr>
+<th style="text-align:center;vertical-align:middle">Second Person</th>
+<td style="text-align:center;vertical-align:middle">pusiste</td>
+<td style="text-align:center;vertical-align:middle">pusisteis</td>
+</tr>
+<tr>
+<th style="text-align:center;vertical-align:middle">Third Person</th>
+<td style="text-align:center;vertical-align:middle">puso</td>
+<td style="text-align:center;vertical-align:middle">pusieron</td>
+</tr>
+</table>
+
+<table>
+<caption>querer ('to want')</caption>
+<tr>
+<th style="text-align:center;vertical-align:middle">Preterite Forms</th>
+<th style="text-align:center;vertical-align:middle">Singular</th>
+<th style="text-align:center;vertical-align:middle">Plural</th>
+</tr>
+<tr>
+<th style="text-align:center;vertical-align:middle">First Person</th>
+<td style="text-align:center;vertical-align:middle">quise</td>
+<td style="text-align:center;vertical-align:middle">quisimos</td>
+</tr>
+<tr>
+<th style="text-align:center;vertical-align:middle">Second Person</th>
+<td style="text-align:center;vertical-align:middle">quisiste</td>
+<td style="text-align:center;vertical-align:middle">quisisteis</td>
+</tr>
+<tr>
+<th style="text-align:center;vertical-align:middle">Third Person</th>
+<td style="text-align:center;vertical-align:middle">quiso</td>
+<td style="text-align:center;vertical-align:middle">quisieron</td>
+</tr>
+</table>
+
+<table>
+<caption>saber ('to know')</caption>
+<tr>
+<th style="text-align:center;vertical-align:middle">Preterite Forms</th>
+<th style="text-align:center;vertical-align:middle">Singular</th>
+<th style="text-align:center;vertical-align:middle">Plural</th>
+</tr>
+<tr>
+<th style="text-align:center;vertical-align:middle">First Person</th>
+<td style="text-align:center;vertical-align:middle">supe</td>
+<td style="text-align:center;vertical-align:middle">supimos</td>
+</tr>
+<tr>
+<th style="text-align:center;vertical-align:middle">Second Person</th>
+<td style="text-align:center;vertical-align:middle">supiste</td>
+<td style="text-align:center;vertical-align:middle">supisteis</td>
+</tr>
+<tr>
+<th style="text-align:center;vertical-align:middle">Third Person</th>
+<td style="text-align:center;vertical-align:middle">supo</td>
+<td style="text-align:center;vertical-align:middle">supieron</td>
+</tr>
+</table>
+
+<table>
+<caption>ser ('to be')</caption>
+<tr>
+<th style="text-align:center;vertical-align:middle">Preterite Forms</th>
+<th style="text-align:center;vertical-align:middle">Singular</th>
+<th style="text-align:center;vertical-align:middle">Plural</th>
+</tr>
+<tr>
+<th style="text-align:center;vertical-align:middle">First Person</th>
+<td style="text-align:center;vertical-align:middle">fui</td>
+<td style="text-align:center;vertical-align:middle">fuimos</td>
+</tr>
+<tr>
+<th style="text-align:center;vertical-align:middle">Second Person</th>
+<td style="text-align:center;vertical-align:middle">fuiste</td>
+<td style="text-align:center;vertical-align:middle">fuisteis</td>
+</tr>
+<tr>
+<th style="text-align:center;vertical-align:middle">Third Person</th>
+<td style="text-align:center;vertical-align:middle">fue</td>
+<td style="text-align:center;vertical-align:middle">fueron</td>
+</tr>
+</table>
+
+<table>
+<caption>tener ('to walk')</caption>
+<tr>
+<th style="text-align:center;vertical-align:middle">Preterite Forms</th>
+<th style="text-align:center;vertical-align:middle">Singular</th>
+<th style="text-align:center;vertical-align:middle">Plural</th>
+</tr>
+<tr>
+<th style="text-align:center;vertical-align:middle">First Person</th>
+<td style="text-align:center;vertical-align:middle">tuve</td>
+<td style="text-align:center;vertical-align:middle">tuvimos</td>
+</tr>
+<tr>
+<th style="text-align:center;vertical-align:middle">Second Person</th>
+<td style="text-align:center;vertical-align:middle">tuviste</td>
+<td style="text-align:center;vertical-align:middle">tuvisteis</td>
+</tr>
+<tr>
+<th style="text-align:center;vertical-align:middle">Third Person</th>
+<td style="text-align:center;vertical-align:middle">tuvo</td>
+<td style="text-align:center;vertical-align:middle">tuvieron</td>
+</tr>
+</table>
+
+<table>
+<caption>traer ('to bring')</caption>
+<tr>
+<th style="text-align:center;vertical-align:middle">Preterite Forms</th>
+<th style="text-align:center;vertical-align:middle">Singular</th>
+<th style="text-align:center;vertical-align:middle">Plural</th>
+</tr>
+<tr>
+<th style="text-align:center;vertical-align:middle">First Person</th>
+<td style="text-align:center;vertical-align:middle">traje</td>
+<td style="text-align:center;vertical-align:middle">trajimos</td>
+</tr>
+<tr>
+<th style="text-align:center;vertical-align:middle">Second Person</th>
+<td style="text-align:center;vertical-align:middle">trajiste</td>
+<td style="text-align:center;vertical-align:middle">trajisteis</td>
+</tr>
+<tr>
+<th style="text-align:center;vertical-align:middle">Third Person</th>
+<td style="text-align:center;vertical-align:middle">trajo</td>
+<td style="text-align:center;vertical-align:middle">trajeron</td>
+</tr>
+</table>
+
+<table>
+<caption>venir ('to come')</caption>
+<tr>
+<th style="text-align:center;vertical-align:middle">Preterite Forms</th>
+<th style="text-align:center;vertical-align:middle">Singular</th>
+<th style="text-align:center;vertical-align:middle">Plural</th>
+</tr>
+<tr>
+<th style="text-align:center;vertical-align:middle">First Person</th>
+<td style="text-align:center;vertical-align:middle">vine</td>
+<td style="text-align:center;vertical-align:middle">vinimos</td>
+</tr>
+<tr>
+<th style="text-align:center;vertical-align:middle">Second Person</th>
+<td style="text-align:center;vertical-align:middle">viniste</td>
+<td style="text-align:center;vertical-align:middle">vinisteis</td>
+</tr>
+<tr>
+<th style="text-align:center;vertical-align:middle">Third Person</th>
+<td style="text-align:center;vertical-align:middle">vino</td>
+<td style="text-align:center;vertical-align:middle">vinieron</td>
+</tr>
+</table>
+
+[Verbs](./Verbs%20(Spanish).md) in *-ducir* follow the following paradigm:
+
+<table>
+<caption>-ducir</caption>
+<tr>
+<th style="text-align:center;vertical-align:middle">Preterite Forms</th>
+<th style="text-align:center;vertical-align:middle">Singular</th>
+<th style="text-align:center;vertical-align:middle">Plural</th>
+</tr>
+<tr>
+<th style="text-align:center;vertical-align:middle">First Person</th>
+<td style="text-align:center;vertical-align:middle">-duje</td>
+<td style="text-align:center;vertical-align:middle">-dujimos</td>
+</tr>
+<tr>
+<th style="text-align:center;vertical-align:middle">Second Person</th>
+<td style="text-align:center;vertical-align:middle">-dujiste</td>
+<td style="text-align:center;vertical-align:middle">-dujisteis</td>
+</tr>
+<tr>
+<th style="text-align:center;vertical-align:middle">Third Person</th>
+<td style="text-align:center;vertical-align:middle">-dujo</td>
+<td style="text-align:center;vertical-align:middle">-dujeron</td>
+</tr>
+</table>
+
+>[!EXAMPLE]- Example: Prererite Forms of Verbs in *-ducir*
+>
+><table>
+><caption>producir ('to produce')</caption>
+><tr>
+><th style="text-align:center;vertical-align:middle">Preterite Forms</th>
+><th style="text-align:center;vertical-align:middle">Singular</th>
+><th style="text-align:center;vertical-align:middle">Plural</th>
+></tr>
+><tr>
+><th style="text-align:center;vertical-align:middle">First Person</th>
+><td style="text-align:center;vertical-align:middle">produje</td>
+><td style="text-align:center;vertical-align:middle">produjimos</td>
+></tr>
+><tr>
+><th style="text-align:center;vertical-align:middle">Second Person</th>
+><td style="text-align:center;vertical-align:middle">produjiste</td>
+><td style="text-align:center;vertical-align:middle">produjisteis</td>
+></tr>
+><tr>
+><th style="text-align:center;vertical-align:middle">Third Person</th>
+><td style="text-align:center;vertical-align:middle">produjo</td>
+><td style="text-align:center;vertical-align:middle">produjeron</td>
+></tr>
+></table>
+>
+
 ## Imperfect Indicative Forms
 
 The **imperfect indicative forms** are constructed by appending an appropriate ending to the [infinitive stem](#Infinitives):
@@ -1672,6 +2185,11 @@ The **imperfect indicative forms** are constructed by appending an appropriate e
 <td style="text-align:center;vertical-align:middle"><i>-ían</i></td>
 </tr>
 </table>
+
+>[!TIP] Tip: No Alternations
+>
+>Since the [imperfect indicative endings](#Imperfect%20Indicative%20Forms) always carry the [stress](../../Linguistics/Stress.md), the [infinitive stem](#Infinitives) never undergoes [alternations](TODO).
+>
 
 >[!EXAMPLE]- Example: Imperfect Indicative Forms 
 >
@@ -1854,7 +2372,7 @@ The ⟨r⟩ and ⟨s⟩ endings are equivalent.
 
 The [imperfect subjunctive stem](#Imperfect%20Subjunctive%20Forms) is obtained by dropping the *-ron* ending of the third-person plural [preterite](#Preterite%20Forms).
 
-Thd [stress](./Phonology%20(Spanish).md#Stress) always falls on the syllable before the ending, which introduces an accent in the third-person plural form.
+The [stress](./Phonology%20(Spanish).md#Stress) always falls on the syllable before the ending, which introduces an accent in the third-person plural form.
 
 >[!EXAMPLE]- Example: Imperfect Subjunctive Forms
 >
@@ -2219,487 +2737,9 @@ Thd [stress](./Phonology%20(Spanish).md#Stress) always falls on the syllable bef
 ></table>
 >
 
-## Preterite Forms
-
-Regular [verbs](./Verbs%20(Spanish).md) construct the **preterite forms** by appending an appropriate ending to the [infinitive stem](#Infinitive%20Forms).
-
-<table>
-<caption>Preterite Endings (<i>-ar</i> Conjugation)</caption>
-<tr>
-<th style="text-align:center;vertical-align:middle"></th>
-<th style="text-align:center;vertical-align:middle">Singular</th>
-<th style="text-align:center;vertical-align:middle">Plural</th>
-</tr>
-<tr>
-<th style="text-align:center;vertical-align:middle">First Person</th>
-<td style="text-align:center;vertical-align:middle"><i>-é</i></td>
-<td style="text-align:center;vertical-align:middle"><i>-amos</i></td>
-</tr>
-<tr>
-<th style="text-align:center;vertical-align:middle">Second Person</th>
-<td style="text-align:center;vertical-align:middle"><i>-aste</i></td>
-<td style="text-align:center;vertical-align:middle"><i>-asteis</i></td>
-</tr>
-<tr>
-<th style="text-align:center;vertical-align:middle">Third Person</th>
-<td style="text-align:center;vertical-align:middle"><i>-ó</i></td>
-<td style="text-align:center;vertical-align:middle"><i>-aron</i></td>
-</tr>
-</table>
-
-<table>
-<caption>Preterite Endings (<i>-er</i> and <i>-ir</i> Conjugation)</caption>
-<tr>
-<th style="text-align:center;vertical-align:middle"></th>
-<th style="text-align:center;vertical-align:middle">Singular</th>
-<th style="text-align:center;vertical-align:middle">Plural</th>
-</tr>
-<tr>
-<th style="text-align:center;vertical-align:middle">First Person</th>
-<td style="text-align:center;vertical-align:middle"><i>-í</i></td>
-<td style="text-align:center;vertical-align:middle"><i>-imos</i></td>
-</tr>
-<tr>
-<th style="text-align:center;vertical-align:middle">Second Person</th>
-<td style="text-align:center;vertical-align:middle"><i>-iste</i></td>
-<td style="text-align:center;vertical-align:middle"><i>-isteis</i></td>
-</tr>
-<tr>
-<th style="text-align:center;vertical-align:middle">Third Person</th>
-<td style="text-align:center;vertical-align:middle"><i>-ió</i></td>
-<td style="text-align:center;vertical-align:middle"><i>-ieron</i></td>
-</tr>
-</table>
-
-To preserve pronunciation, [verbs](./Verbs%20(Spanish).md) experience alternations in the first-person singular form:
-
-- In [verbs](./Verbs%20(Spanish).md) with an [infinitive](#Infinitve%20Forms) in *-car*, the ⟨c⟩ alternates with ⟨qu⟩.
-- In [verbs](./Verbs%20(Spanish).md) with an [infinitive](#Infinitve%20Forms) in *-gar*, the ⟨g⟩ alternates with ⟨gu⟩.
-- In [verbs](./Verbs%20(Spanish).md) with an [infinitive](#Infinitve%20Forms) in *-zar*, the ⟨z⟩ alternates with ⟨c⟩.
-
-If the last syllable of a regular *-ir* [verb](./Verbs%20(Spanish).md) contains ⟨e⟩ or ⟨o⟩ which experiences an alternation, then the [preterite forms](#Preterite%20Forms) in the third-person undergo the alternations ⟨e⟩ ~ ⟨i⟩ and ⟨o⟩ ~ ⟨u⟩, respectively.
-
->[!EXAMPLE]- Example: Vowel Alternations in Preterite Forms of *-ir* Verbs
->
-><table>
-><caption>servir ('to serve')</caption>
-><tr>
-><th style="text-align:center;vertical-align:middle"></th>
-><th style="text-align:center;vertical-align:middle">Singular</th>
-><th style="text-align:center;vertical-align:middle">Plural</th>
-></tr>
-><tr>
-><th style="text-align:center;vertical-align:middle">First Person</th>
-><td style="text-align:center;vertical-align:middle">serví</td>
-><td style="text-align:center;vertical-align:middle">servimos</td>
-></tr>
-><tr>
-><th style="text-align:center;vertical-align:middle">Second Person</th>
-><td style="text-align:center;vertical-align:middle">servíste</td>
-><td style="text-align:center;vertical-align:middle">servisteis</td>
-></tr>
-><tr>
-><th style="text-align:center;vertical-align:middle">Third Person</th>
-><td style="text-align:center;vertical-align:middle">sirvió</td>
-><td style="text-align:center;vertical-align:middle">sirvieron</td>
-></tr>
-></table>
->
-
-The following [verbs](./Verbs%20(Spanish).md) and their derivatives have irregular [preterite forms](#Preterite%20Forms).
-
-<table>
-<caption>andar ('to walk')</caption>
-<tr>
-<th style="text-align:center;vertical-align:middle">Preterite Forms</th>
-<th style="text-align:center;vertical-align:middle">Singular</th>
-<th style="text-align:center;vertical-align:middle">Plural</th>
-</tr>
-<tr>
-<th style="text-align:center;vertical-align:middle">First Person</th>
-<td style="text-align:center;vertical-align:middle">anduve</td>
-<td style="text-align:center;vertical-align:middle">anduvimos</td>
-</tr>
-<tr>
-<th style="text-align:center;vertical-align:middle">Second Person</th>
-<td style="text-align:center;vertical-align:middle">anduviste</td>
-<td style="text-align:center;vertical-align:middle">anduvisteis</td>
-</tr>
-<tr>
-<th style="text-align:center;vertical-align:middle">Third Person</th>
-<td style="text-align:center;vertical-align:middle">anduvo</td>
-<td style="text-align:center;vertical-align:middle">anduvieron</td>
-</tr>
-</table>
-
-<table>
-<caption>caber ('to fit')</caption>
-<tr>
-<th style="text-align:center;vertical-align:middle">Preterite Forms</th>
-<th style="text-align:center;vertical-align:middle">Singular</th>
-<th style="text-align:center;vertical-align:middle">Plural</th>
-</tr>
-<tr>
-<th style="text-align:center;vertical-align:middle">First Person</th>
-<td style="text-align:center;vertical-align:middle">cupe</td>
-<td style="text-align:center;vertical-align:middle">cupimos</td>
-</tr>
-<tr>
-<th style="text-align:center;vertical-align:middle">Second Person</th>
-<td style="text-align:center;vertical-align:middle">cupiste</td>
-<td style="text-align:center;vertical-align:middle">cupisteis</td>
-</tr>
-<tr>
-<th style="text-align:center;vertical-align:middle">Third Person</th>
-<td style="text-align:center;vertical-align:middle">cupo</td>
-<td style="text-align:center;vertical-align:middle">cupieron</td>
-</tr>
-</table>
-
-<table>
-<caption>decir ('to say')</caption>
-<tr>
-<th style="text-align:center;vertical-align:middle">Preterite Forms</th>
-<th style="text-align:center;vertical-align:middle">Singular</th>
-<th style="text-align:center;vertical-align:middle">Plural</th>
-</tr>
-<tr>
-<th style="text-align:center;vertical-align:middle">First Person</th>
-<td style="text-align:center;vertical-align:middle">dije</td>
-<td style="text-align:center;vertical-align:middle">dijimos</td>
-</tr>
-<tr>
-<th style="text-align:center;vertical-align:middle">Second Person</th>
-<td style="text-align:center;vertical-align:middle">dijiste</td>
-<td style="text-align:center;vertical-align:middle">dijisteis</td>
-</tr>
-<tr>
-<th style="text-align:center;vertical-align:middle">Third Person</th>
-<td style="text-align:center;vertical-align:middle">dijo</td>
-<td style="text-align:center;vertical-align:middle">dijeron</td>
-</tr>
-</table>
-
-<table>
-<caption>estar ('to be')</caption>
-<tr>
-<th style="text-align:center;vertical-align:middle">Preterite Forms</th>
-<th style="text-align:center;vertical-align:middle">Singular</th>
-<th style="text-align:center;vertical-align:middle">Plural</th>
-</tr>
-<tr>
-<th style="text-align:center;vertical-align:middle">First Person</th>
-<td style="text-align:center;vertical-align:middle">estuve</td>
-<td style="text-align:center;vertical-align:middle">estuvimos</td>
-</tr>
-<tr>
-<th style="text-align:center;vertical-align:middle">Second Person</th>
-<td style="text-align:center;vertical-align:middle">estuviste</td>
-<td style="text-align:center;vertical-align:middle">estuvisteis</td>
-</tr>
-<tr>
-<th style="text-align:center;vertical-align:middle">Third Person</th>
-<td style="text-align:center;vertical-align:middle">estuvo</td>
-<td style="text-align:center;vertical-align:middle">estuvieron</td>
-</tr>
-</table>
-
-<table>
-<caption>haber ('to have')</caption>
-<tr>
-<th style="text-align:center;vertical-align:middle">Preterite Forms</th>
-<th style="text-align:center;vertical-align:middle">Singular</th>
-<th style="text-align:center;vertical-align:middle">Plural</th>
-</tr>
-<tr>
-<th style="text-align:center;vertical-align:middle">First Person</th>
-<td style="text-align:center;vertical-align:middle">hube</td>
-<td style="text-align:center;vertical-align:middle">hubimos</td>
-</tr>
-<tr>
-<th style="text-align:center;vertical-align:middle">Second Person</th>
-<td style="text-align:center;vertical-align:middle">hubiste</td>
-<td style="text-align:center;vertical-align:middle">hubisteis</td>
-</tr>
-<tr>
-<th style="text-align:center;vertical-align:middle">Third Person</th>
-<td style="text-align:center;vertical-align:middle">hubo</td>
-<td style="text-align:center;vertical-align:middle">hubieron</td>
-</tr>
-</table>
-
-<table>
-<caption>hacer ('to do')</caption>
-<tr>
-<th style="text-align:center;vertical-align:middle">Preterite Forms</th>
-<th style="text-align:center;vertical-align:middle">Singular</th>
-<th style="text-align:center;vertical-align:middle">Plural</th>
-</tr>
-<tr>
-<th style="text-align:center;vertical-align:middle">First Person</th>
-<td style="text-align:center;vertical-align:middle">hice</td>
-<td style="text-align:center;vertical-align:middle">hicimos</td>
-</tr>
-<tr>
-<th style="text-align:center;vertical-align:middle">Second Person</th>
-<td style="text-align:center;vertical-align:middle">hiciste</td>
-<td style="text-align:center;vertical-align:middle">hicisteis</td>
-</tr>
-<tr>
-<th style="text-align:center;vertical-align:middle">Third Person</th>
-<td style="text-align:center;vertical-align:middle">hizo</td>
-<td style="text-align:center;vertical-align:middle">hicieron</td>
-</tr>
-</table>
-
-<table>
-<caption>ir ('to go')</caption>
-<tr>
-<th style="text-align:center;vertical-align:middle">Preterite Forms</th>
-<th style="text-align:center;vertical-align:middle">Singular</th>
-<th style="text-align:center;vertical-align:middle">Plural</th>
-</tr>
-<tr>
-<th style="text-align:center;vertical-align:middle">First Person</th>
-<td style="text-align:center;vertical-align:middle">fui</td>
-<td style="text-align:center;vertical-align:middle">fuimos</td>
-</tr>
-<tr>
-<th style="text-align:center;vertical-align:middle">Second Person</th>
-<td style="text-align:center;vertical-align:middle">fuiste</td>
-<td style="text-align:center;vertical-align:middle">fuisteis</td>
-</tr>
-<tr>
-<th style="text-align:center;vertical-align:middle">Third Person</th>
-<td style="text-align:center;vertical-align:middle">fue</td>
-<td style="text-align:center;vertical-align:middle">fueron</td>
-</tr>
-</table>
-
-<table>
-<caption>poder ('to can')</caption>
-<tr>
-<th style="text-align:center;vertical-align:middle">Preterite Forms</th>
-<th style="text-align:center;vertical-align:middle">Singular</th>
-<th style="text-align:center;vertical-align:middle">Plural</th>
-</tr>
-<tr>
-<th style="text-align:center;vertical-align:middle">First Person</th>
-<td style="text-align:center;vertical-align:middle">pude</td>
-<td style="text-align:center;vertical-align:middle">pudimos</td>
-</tr>
-<tr>
-<th style="text-align:center;vertical-align:middle">Second Person</th>
-<td style="text-align:center;vertical-align:middle">pudiste</td>
-<td style="text-align:center;vertical-align:middle">pudisteis</td>
-</tr>
-<tr>
-<th style="text-align:center;vertical-align:middle">Third Person</th>
-<td style="text-align:center;vertical-align:middle">pudo</td>
-<td style="text-align:center;vertical-align:middle">pudieron</td>
-</tr>
-</table>
-
-<table>
-<caption>poner ('to place')</caption>
-<tr>
-<th style="text-align:center;vertical-align:middle">Preterite Forms</th>
-<th style="text-align:center;vertical-align:middle">Singular</th>
-<th style="text-align:center;vertical-align:middle">Plural</th>
-</tr>
-<tr>
-<th style="text-align:center;vertical-align:middle">First Person</th>
-<td style="text-align:center;vertical-align:middle">puse</td>
-<td style="text-align:center;vertical-align:middle">pusimos</td>
-</tr>
-<tr>
-<th style="text-align:center;vertical-align:middle">Second Person</th>
-<td style="text-align:center;vertical-align:middle">pusiste</td>
-<td style="text-align:center;vertical-align:middle">pusisteis</td>
-</tr>
-<tr>
-<th style="text-align:center;vertical-align:middle">Third Person</th>
-<td style="text-align:center;vertical-align:middle">puso</td>
-<td style="text-align:center;vertical-align:middle">pusieron</td>
-</tr>
-</table>
-
-<table>
-<caption>querer ('to want')</caption>
-<tr>
-<th style="text-align:center;vertical-align:middle">Preterite Forms</th>
-<th style="text-align:center;vertical-align:middle">Singular</th>
-<th style="text-align:center;vertical-align:middle">Plural</th>
-</tr>
-<tr>
-<th style="text-align:center;vertical-align:middle">First Person</th>
-<td style="text-align:center;vertical-align:middle">quise</td>
-<td style="text-align:center;vertical-align:middle">quisimos</td>
-</tr>
-<tr>
-<th style="text-align:center;vertical-align:middle">Second Person</th>
-<td style="text-align:center;vertical-align:middle">quisiste</td>
-<td style="text-align:center;vertical-align:middle">quisisteis</td>
-</tr>
-<tr>
-<th style="text-align:center;vertical-align:middle">Third Person</th>
-<td style="text-align:center;vertical-align:middle">quiso</td>
-<td style="text-align:center;vertical-align:middle">quisieron</td>
-</tr>
-</table>
-
-<table>
-<caption>saber ('to know')</caption>
-<tr>
-<th style="text-align:center;vertical-align:middle">Preterite Forms</th>
-<th style="text-align:center;vertical-align:middle">Singular</th>
-<th style="text-align:center;vertical-align:middle">Plural</th>
-</tr>
-<tr>
-<th style="text-align:center;vertical-align:middle">First Person</th>
-<td style="text-align:center;vertical-align:middle">supe</td>
-<td style="text-align:center;vertical-align:middle">supimos</td>
-</tr>
-<tr>
-<th style="text-align:center;vertical-align:middle">Second Person</th>
-<td style="text-align:center;vertical-align:middle">supiste</td>
-<td style="text-align:center;vertical-align:middle">supisteis</td>
-</tr>
-<tr>
-<th style="text-align:center;vertical-align:middle">Third Person</th>
-<td style="text-align:center;vertical-align:middle">supo</td>
-<td style="text-align:center;vertical-align:middle">supieron</td>
-</tr>
-</table>
-
-<table>
-<caption>tener ('to walk')</caption>
-<tr>
-<th style="text-align:center;vertical-align:middle">Preterite Forms</th>
-<th style="text-align:center;vertical-align:middle">Singular</th>
-<th style="text-align:center;vertical-align:middle">Plural</th>
-</tr>
-<tr>
-<th style="text-align:center;vertical-align:middle">First Person</th>
-<td style="text-align:center;vertical-align:middle">tuve</td>
-<td style="text-align:center;vertical-align:middle">tuvimos</td>
-</tr>
-<tr>
-<th style="text-align:center;vertical-align:middle">Second Person</th>
-<td style="text-align:center;vertical-align:middle">tuviste</td>
-<td style="text-align:center;vertical-align:middle">tuvisteis</td>
-</tr>
-<tr>
-<th style="text-align:center;vertical-align:middle">Third Person</th>
-<td style="text-align:center;vertical-align:middle">tuvo</td>
-<td style="text-align:center;vertical-align:middle">tuvieron</td>
-</tr>
-</table>
-
-<table>
-<caption>traer ('to bring')</caption>
-<tr>
-<th style="text-align:center;vertical-align:middle">Preterite Forms</th>
-<th style="text-align:center;vertical-align:middle">Singular</th>
-<th style="text-align:center;vertical-align:middle">Plural</th>
-</tr>
-<tr>
-<th style="text-align:center;vertical-align:middle">First Person</th>
-<td style="text-align:center;vertical-align:middle">traje</td>
-<td style="text-align:center;vertical-align:middle">trajimos</td>
-</tr>
-<tr>
-<th style="text-align:center;vertical-align:middle">Second Person</th>
-<td style="text-align:center;vertical-align:middle">trajiste</td>
-<td style="text-align:center;vertical-align:middle">trajisteis</td>
-</tr>
-<tr>
-<th style="text-align:center;vertical-align:middle">Third Person</th>
-<td style="text-align:center;vertical-align:middle">trajo</td>
-<td style="text-align:center;vertical-align:middle">trajeron</td>
-</tr>
-</table>
-
-<table>
-<caption>venir ('to come')</caption>
-<tr>
-<th style="text-align:center;vertical-align:middle">Preterite Forms</th>
-<th style="text-align:center;vertical-align:middle">Singular</th>
-<th style="text-align:center;vertical-align:middle">Plural</th>
-</tr>
-<tr>
-<th style="text-align:center;vertical-align:middle">First Person</th>
-<td style="text-align:center;vertical-align:middle">vine</td>
-<td style="text-align:center;vertical-align:middle">vinimos</td>
-</tr>
-<tr>
-<th style="text-align:center;vertical-align:middle">Second Person</th>
-<td style="text-align:center;vertical-align:middle">viniste</td>
-<td style="text-align:center;vertical-align:middle">vinisteis</td>
-</tr>
-<tr>
-<th style="text-align:center;vertical-align:middle">Third Person</th>
-<td style="text-align:center;vertical-align:middle">vino</td>
-<td style="text-align:center;vertical-align:middle">vinieron</td>
-</tr>
-</table>
-
-[Verbs](./Verbs%20(Spanish).md) in *-ducir* follow the following paradigm:
-
-<table>
-<caption>-ducir</caption>
-<tr>
-<th style="text-align:center;vertical-align:middle">Preterite Forms</th>
-<th style="text-align:center;vertical-align:middle">Singular</th>
-<th style="text-align:center;vertical-align:middle">Plural</th>
-</tr>
-<tr>
-<th style="text-align:center;vertical-align:middle">First Person</th>
-<td style="text-align:center;vertical-align:middle">-duje</td>
-<td style="text-align:center;vertical-align:middle">-dujimos</td>
-</tr>
-<tr>
-<th style="text-align:center;vertical-align:middle">Second Person</th>
-<td style="text-align:center;vertical-align:middle">-dujiste</td>
-<td style="text-align:center;vertical-align:middle">-dujisteis</td>
-</tr>
-<tr>
-<th style="text-align:center;vertical-align:middle">Third Person</th>
-<td style="text-align:center;vertical-align:middle">-dujo</td>
-<td style="text-align:center;vertical-align:middle">-dujeron</td>
-</tr>
-</table>
-
->[!EXAMPLE]- Example: Prererite Forms of Verbs in *-ducir*
->
-><table>
-><caption>producir ('to produce')</caption>
-><tr>
-><th style="text-align:center;vertical-align:middle">Preterite Forms</th>
-><th style="text-align:center;vertical-align:middle">Singular</th>
-><th style="text-align:center;vertical-align:middle">Plural</th>
-></tr>
-><tr>
-><th style="text-align:center;vertical-align:middle">First Person</th>
-><td style="text-align:center;vertical-align:middle">produje</td>
-><td style="text-align:center;vertical-align:middle">produjimos</td>
-></tr>
-><tr>
-><th style="text-align:center;vertical-align:middle">Second Person</th>
-><td style="text-align:center;vertical-align:middle">produjiste</td>
-><td style="text-align:center;vertical-align:middle">produjisteis</td>
-></tr>
-><tr>
-><th style="text-align:center;vertical-align:middle">Third Person</th>
-><td style="text-align:center;vertical-align:middle">produjo</td>
-><td style="text-align:center;vertical-align:middle">produjeron</td>
-></tr>
-></table>
->
-
 ## Future Indicative Forms
 
-The **future indicative forms** are constructed by appending an appropriate ending to the **future indicative stem**. The [future indicative stem](#Future%20Indicative%20Forms) is identical to the [infinitive](#Infinitive%20Forms).
+The **future indicative forms** are constructed by appending an appropriate ending to the **future indicative stem**.
 
 <table>
 <caption>Future Indicative Endings</caption>
@@ -2724,6 +2764,8 @@ The **future indicative forms** are constructed by appending an appropriate endi
 <td style="text-align:center;vertical-align:middle"><i>-án</i></td>
 </tr>
 </table>
+
+The [future indicative stem](#Future%20Indicative%20Forms) is the [infinitive](#Infinitive%20Forms) itself, with the few exceptions listed below.
 
 >[!EXAMPLE]- Example: Future Indicative Forms of Regular Verbs
 >
@@ -2799,6 +2841,8 @@ The **future indicative forms** are constructed by appending an appropriate endi
 ></tr>
 ></table>
 >
+
+
 
 The [verbs](./Verbs%20(Spanish).md) *caber*, *haber*, *poder*, *querer*, *saber* and their derivatives drop the ⟨e⟩ in *-er* for the [future indicative stem](#Future%20Indicative%20Forms).
 

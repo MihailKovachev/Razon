@@ -7,7 +7,7 @@ tags:
 
 # Load Line Analysis
 
-**Load line analysis** is a technique for analyzing [circuits](../../Electronic%20Circuits.md) which are reducible to a [time-invariant](../Ports.md#I-V%20Characteristic) [linear source](../../Analog%20Circuits/Sources.md) and a [time-invariant](../Ports.md#I-V%20Characteristic) non-linear [one-port](../One-Ports/One-Ports.md) connected in [parallel](../One-Ports/One-Port%20Interconnections.md):
+**Load line analysis** is a technique for analyzing [circuits](../../Electronic%20Circuits.md) which are reducible to a [time-invariant](../Ports.md#I-V%20Characteristic) [linear source](../Sources.md) and a [time-invariant](../Ports.md#I-V%20Characteristic) non-linear [one-port](../One-Ports/One-Ports.md) connected in [parallel](../One-Ports/One-Port%20Interconnections.md):
 
 ![Load Line Circuit](./res/Load%20Line%20Circuit.svg)
 
@@ -17,7 +17,7 @@ We begin by choosing the  a [reference direction](../Network%20Analysis.md) for 
 
 ![Load Line Analysis Voltage](./res/Load%20Line%20Analysis%20Voltage.svg)
 
-Since we have a [source](../../Analog%20Circuits/Sources.md), the standard is to use the [active sign convention](../One-Ports/One-Ports.md) for it, but we keep the [passive sign convention](../One-Ports/One-Ports.md) for the non-linear [one-port](../One-Ports/One-Ports.md):
+Since we have a [source](../Sources.md), the standard is to use the [active sign convention](../One-Ports/One-Ports.md) for it, but we keep the [passive sign convention](../One-Ports/One-Ports.md) for the non-linear [one-port](../One-Ports/One-Ports.md):
 
 ![Load Line Analysis Current](./res/Load%20Line%20Analysis%20Current.svg)
 
@@ -30,11 +30,11 @@ Since we have a [source](../../Analog%20Circuits/Sources.md), the standard is to
 >$$
 >
 
-An [operating point](./Load%20Line%20Analysis.md) is essentially any configuration of [voltage](TODO) and [current](../../Current.md) at which both the [source](../../Analog%20Circuits/Sources.md) and the non-linear [one-port](../One-Ports/One-Ports.md) can operate.
+An [operating point](./Load%20Line%20Analysis.md) is essentially any configuration of [voltage](TODO) and [current](../../Current.md) at which both the [source](../Sources.md) and the non-linear [one-port](../One-Ports/One-Ports.md) can operate.
 
 >[!INFO] Info: Why the Minus?
 >
->The negative sign for the [source](../../Analog%20Circuits/Sources.md) is there because [I-V characteristics](../Ports.md#I-V%20Characteristic) are always given in terms of the [passive sign convention](../One-Ports/One-Ports.md). However, the standard for [sources](../../Analog%20Circuits/Sources.md) is to use the [active sign convention](../One-Ports/One-Ports.md) when analyzing them in the context of a particular [circuit](../../Electronic%20Circuits.md), which is why we chose the [current](../../Current.md) $I$ to flow *out of* the [positive terminal](../One-Ports/One-Ports.md) of the [source](../../Analog%20Circuits/Sources.md). The [I-V characteristic](../Ports.md#I-V%20Characteristic) $\mathcal{F}_{\text{source}}$ is thus given in terms of the *negative* of $I$.
+>The negative sign for the [source](../Sources.md) is there because [I-V characteristics](../Ports.md#I-V%20Characteristic) are always given in terms of the [passive sign convention](../One-Ports/One-Ports.md). However, the standard for [sources](../Sources.md) is to use the [active sign convention](../One-Ports/One-Ports.md) when analyzing them in the context of a particular [circuit](../../Electronic%20Circuits.md), which is why we chose the [current](../../Current.md) $I$ to flow *out of* the [positive terminal](../One-Ports/One-Ports.md) of the [source](../Sources.md). The [I-V characteristic](../Ports.md#I-V%20Characteristic) $\mathcal{F}_{\text{source}}$ is thus given in terms of the *negative* of $I$.
 >
 >If we define $I' \overset{\text{def}}{=} -I$, we would get the following equivalent description:
 >
