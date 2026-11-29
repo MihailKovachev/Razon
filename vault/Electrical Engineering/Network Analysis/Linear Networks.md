@@ -22,15 +22,15 @@ tags:
 >>
 >
 
-The [superposition principle](#Superposition%20Principle) is powerful because it allows us to look at all [ideal sources](../Analog%20Circuits/Sources.md) one by one and ignore the rest. The overall result is the sum of these partial results.
+The [superposition principle](#Superposition%20Principle) is powerful because it allows us to look at all [ideal sources](./Sources.md) one by one and ignore the rest. The overall result is the sum of these partial results.
 
 >[!ALGORITHM] Algorithm: The Superposition Principle
 >
->1. For each [ideal source](../Analog%20Circuits/Sources.md) $j$, calculate the [branch voltage vector](./Lumped%20Networks.md) $\boldsymbol{v}^{(j)}$ and the [branch current vector](./Lumped%20Networks.md) $\boldsymbol{i}^{(j)}$ by assuming that all other [ideal sources](../Analog%20Circuits/Sources.md) are zero.
+>1. For each [ideal source](./Sources.md) $j$, calculate the [branch voltage vector](./Lumped%20Networks.md) $\boldsymbol{v}^{(j)}$ and the [branch current vector](./Lumped%20Networks.md) $\boldsymbol{i}^{(j)}$ by assuming that all other [ideal sources](./Sources.md) are zero.
 >
->    - [Ideal voltage sources](../Analog%20Circuits/Sources.md#Ideal%20Voltage%20Sources) become [short circuits](./One-Ports/Short%20Circuits.md).
->    - [Ideal current sources](../Analog%20Circuits/Sources.md#Ideal%20Current%20Sources) become [open circuits](./One-Ports/Open%20Circuits.md).
->    - [Controlled sources](../Analog%20Circuits/Sources.md) remain unaffected!
+>    - [Ideal voltage sources](./Sources.md#Ideal%20Voltage%20Sources) become [short circuits](./One-Ports/Short%20Circuits.md).
+>    - [Ideal current sources](./Sources.md#Ideal%20Current%20Sources) become [open circuits](./One-Ports/Open%20Circuits.md).
+>    - [Controlled sources](./Sources.md) remain unaffected!
 >
 >2. The real [branch voltage vector](./Lumped%20Networks.md) $\boldsymbol{v}$ is the sum of the [branch voltage vectors](./Lumped%20Networks.md) $\boldsymbol{v}^{(j)}$ and the real [branch current vector](./Lumped%20Networks.md) $\boldsymbol{i}$ is the sum of the [branch current vectors](./Lumped%20Networks.md)  $\boldsymbol{i}^{(j)}$.
 >
@@ -41,7 +41,7 @@ The [superposition principle](#Superposition%20Principle) is powerful because it
 
 >[!THEOREM] Theorem: Hemholtz-Thévenin Equivalent
 >
->Every [linear](./Linear%20Networks.md) [resistive](./Linear%20Networks.md) [network](./Linear%20Networks.md) with only two accessible [terminals](./Linear%20Networks.md) which form a [port](./Ports.md) is equivalent to an [ideal voltage source](../Analog%20Circuits/Sources.md#Ideal%20Voltage%20Sources) and a [linear resistor](../Analog%20Circuits/Resistors.md) [in series](./One-Ports/One-Port%20Interconnections.md#One-Ports%20in%20Series).
+>Every [linear](./Linear%20Networks.md) [resistive](./Linear%20Networks.md) [network](./Linear%20Networks.md) with only two accessible [terminals](./Linear%20Networks.md) which form a [port](./Ports.md) is equivalent to an [ideal voltage source](./Sources.md#Ideal%20Voltage%20Sources) and a [linear resistor](../Analog%20Circuits/Resistors.md) [in series](./One-Ports/One-Port%20Interconnections.md#One-Ports%20in%20Series).
 >
 >![Hemholtz-Thévenin Equivalent](./res/Hemholtz-Thévenin%20Equivalent.svg)
 >
@@ -58,7 +58,7 @@ The [superposition principle](#Superposition%20Principle) is powerful because it
 
 >[!THEOREM] Theorem: Mayer-Norton Equivalent
 >
->Every [linear](./Linear%20Networks.md) [resistive](./Linear%20Networks.md) [network](./Linear%20Networks.md) with only two accessible [terminals](./Linear%20Networks.md) which form a [port](./Ports.md) is equivalent to an [ideal current source](../Analog%20Circuits/Sources.md#Ideal%20Current%20Sources) and a [linear resistor](../Analog%20Circuits/Resistors.md) [in parallel](./One-Ports/One-Port%20Interconnections.md#One-Ports%20in%20Series).
+>Every [linear](./Linear%20Networks.md) [resistive](./Linear%20Networks.md) [network](./Linear%20Networks.md) with only two accessible [terminals](./Linear%20Networks.md) which form a [port](./Ports.md) is equivalent to an [ideal current source](./Sources.md#Ideal%20Current%20Sources) and a [linear resistor](../Analog%20Circuits/Resistors.md) [in parallel](./One-Ports/One-Port%20Interconnections.md#One-Ports%20in%20Series).
 >
 >![Mayer-Norton Equivalent](./res/Mayer-Norton%20Equivalent.svg)
 >

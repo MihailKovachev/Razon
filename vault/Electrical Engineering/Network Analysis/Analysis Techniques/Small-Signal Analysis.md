@@ -69,13 +69,13 @@ When we perform [small-signal analysis](./Small-Signal%20Analysis.md) on a [circ
 >
 >![Small-Signal Analysis Example Bias Point](./res/Small-Signal%20Analysis%20Example%20Bias%20Point.svg)
 >
->The [series circuit](../One-Ports/One-Port%20Interconnections.md) of the [Ohmic resistor](../../Analog%20Circuits/Resistors.md) and the [ideal voltage source](../../Analog%20Circuits/Sources.md) is equivalent to a [linear source](../../Analog%20Circuits/Sources.md#Linear%20Sources) whose [I-V characteristic](../One-Ports/One-Ports.md) is
+>The [series circuit](../One-Ports/One-Port%20Interconnections.md) of the [Ohmic resistor](../../Analog%20Circuits/Resistors.md) and the [ideal voltage source](../Sources.md) is equivalent to a [linear source](../Sources.md#Linear%20Sources) whose [I-V characteristic](../One-Ports/One-Ports.md) is
 >
 >$$
 >V' = RI_Q' + V_Q,
 >$$
 >
->where $I_Q' = -I_Q$ because of the [sign convention](../One-Ports/One-Ports.md). This equivalent [linear source](../../Analog%20Circuits/Sources.md#Linear%20Sources) and the [diode](../../Analog%20Circuits/Diodes/Diodes.md) are connected in [parallel](../One-Ports/One-Port%20Interconnections.md), so we know that $V' = V_{D,Q}$. Then, the [operating points](./Load%20Line%20Analysis.md) must obey the following system of equations:
+>where $I_Q' = -I_Q$ because of the [sign convention](../One-Ports/One-Ports.md). This equivalent [linear source](../Sources.md#Linear%20Sources) and the [diode](../../Analog%20Circuits/Diodes/Diodes.md) are connected in [parallel](../One-Ports/One-Port%20Interconnections.md), so we know that $V' = V_{D,Q}$. Then, the [operating points](./Load%20Line%20Analysis.md) must obey the following system of equations:
 >
 >$$
 >\begin{aligned}

@@ -9,7 +9,7 @@ tags:
 ## Personal Pronouns
 
 <table>
-<caption>Subject Personal Pronouns</caption>
+<caption>Nominative Personal Pronouns</caption>
 <tr>
 <th style="text-align:center; vertical-align:middle" colspan=2></th>
 <th style="text-align:center; vertical-align:middle">Singular</th>
@@ -59,7 +59,7 @@ tags:
 </table>
 
 <table>
-<caption>Direct Object Personal Pronouns</caption>
+<caption>Accusative Personal Pronouns</caption>
 <tr>
 <th style="text-align:center; vertical-align:middle" colspan=3></th>
 <th style="text-align:center; vertical-align:middle">Singular</th>
@@ -109,7 +109,7 @@ tags:
 </table>
 
 <table>
-<caption>Indirect Object Personal Pronouns</caption>
+<caption>Dative Personal Pronouns</caption>
 <tr>
 <th style="text-align:center; vertical-align:middle" colspan=3></th>
 <th style="text-align:center; vertical-align:middle">Singular</th>
@@ -147,6 +147,56 @@ tags:
 </tr>
 <tr>
 <th style="text-align:center; vertical-align:middle">Neuter</th>
+<td style="text-align:center; vertical-align:middle">-</td>
+</tr>
+</table>
+
+<table>
+<caption>Prepositional Personal Pronouns</caption>
+<tr>
+<th style="text-align:center; vertical-align:middle" colspan=2></th>
+<th style="text-align:center; vertical-align:middle">Singular</th>
+<th style="text-align:center; vertical-align:middle">Plural</th>
+</tr>
+<tr>
+<th style="text-align:center; vertical-align:middle" rowspan=2>First Person</th>
+<th style="text-align:center; vertical-align:middle">Masculine</th>
+<td style="text-align:center; vertical-align:middle" rowspan=2>mí</td>
+<td style="text-align:center; vertical-align:middle">nosotros</td>
+</tr>
+<tr>
+<th style="text-align:center; vertical-align:middle">Feminine</th>
+<td style="text-align:center; vertical-align:middle">nosotras</td>
+</tr>
+<tr>
+<th style="text-align:center; vertical-align:middle" rowspan=3>Second Person</th>
+<th style="text-align:center; vertical-align:middle">Masculine</th>
+<td style="text-align:center; vertical-align:middle" rowspan=2>tí</td>
+<td style="text-align:center; vertical-align:middle">vosotros</td>
+</tr>
+<tr>
+<th style="text-align:center; vertical-align:middle">Feminine</th>
+<td style="text-align:center; vertical-align:middle">vosotras</td>
+</tr>
+<tr>
+<th style="text-align:center; vertical-align:middle">Formal</th>
+<td style="text-align:center; vertical-align:middle">usted</td>
+<td style="text-align:center; vertical-align:middle">ustedes</td>
+</tr>
+<tr>
+<th style="text-align:center; vertical-align:middle" rowspan=3>Third Person</th>
+<th style="text-align:center; vertical-align:middle">Masculine</th>
+<td style="text-align:center; vertical-align:middle">él</td>
+<td style="text-align:center; vertical-align:middle">ellos</td>
+</tr>
+<tr>
+<th style="text-align:center; vertical-align:middle">Feminine</th>
+<td style="text-align:center; vertical-align:middle">ella</td>
+<td style="text-align:center; vertical-align:middle">ellas</td>
+</tr>
+<tr>
+<th style="text-align:center; vertical-align:middle">Neuter</th>
+<td style="text-align:center; vertical-align:middle">ello</td>
 <td style="text-align:center; vertical-align:middle">-</td>
 </tr>
 </table>
