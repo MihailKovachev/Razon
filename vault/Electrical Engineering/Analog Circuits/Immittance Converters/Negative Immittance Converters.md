@@ -117,11 +117,11 @@ A [negative immittance converter](#Negative%20Immittance%20Converters) is:
 >
 >![INIC from Nullor](./res/INIC%20from%20Nullor.svg)
 >
->The [voltage](TODO) across the [nullator](../Nullators.md) is zero and so [Kirchhoff's voltage law](../../Network%20Analysis/Lumped%20Circuits.md) gives us the following:
+>The [voltage](TODO) across the [nullator](../../Network%20Analysis/Nullators.md) is zero and so [Kirchhoff's voltage law](../../Network%20Analysis/Lumped%20Circuits.md) gives us the following:
 >
 >$$v_1 = v_2$$
 >
->Similarly, applying [Kirchhoff's voltage law](../../Network%20Analysis/Lumped%20Circuits.md) to the [nullator](../Nullators.md) and the two [Ohmic resistors](../Resistors.md), we get that $R i_1 = R i_2$. We therefore have:
+>Similarly, applying [Kirchhoff's voltage law](../../Network%20Analysis/Lumped%20Circuits.md) to the [nullator](../../Network%20Analysis/Nullators.md) and the two [Ohmic resistors](../Resistors.md), we get that $R i_1 = R i_2$. We therefore have:
 >
 >$$i_1 = i_2$$
 >
@@ -140,11 +140,11 @@ A [negative immittance converter](#Negative%20Immittance%20Converters) is:
 >
 >![VNIC from Nullor](./res/VNIC%20from%20Nullor.svg)
 >
->The [voltage](TODO) across the [nullator](../Nullators.md) is zero and so [Kirchhoff's voltage law](../../Network%20Analysis/Lumped%20Circuits.md) gives us the following:
+>The [voltage](TODO) across the [nullator](../../Network%20Analysis/Nullators.md) is zero and so [Kirchhoff's voltage law](../../Network%20Analysis/Lumped%20Circuits.md) gives us the following:
 >
 >$$v_1 = -v_2$$
 >
->Similarly, there is no [current](../../Current.md) flowing through the [nullator](../Nullators.md) and so the two [Ohmic resistors](../Resistors.md) and the [norator](../Norators.md) form a [parallel circuit](../../Network%20Analysis/One-Ports/One-Port%20Interconnections.md). This immediately makes them a [one-port](../../Network%20Analysis/One-Ports/One-Ports.md) and we get the following:
+>Similarly, there is no [current](../../Current.md) flowing through the [nullator](../../Network%20Analysis/Nullators.md) and so the two [Ohmic resistors](../Resistors.md) and the [norator](../../Network%20Analysis/Norators.md) form a [parallel circuit](../../Network%20Analysis/One-Ports/One-Port%20Interconnections.md). This immediately makes them a [one-port](../../Network%20Analysis/One-Ports/One-Ports.md) and we get the following:
 >
 >$$i_2 = -i_1$$
 >

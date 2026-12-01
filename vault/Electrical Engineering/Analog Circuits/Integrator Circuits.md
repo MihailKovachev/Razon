@@ -8,6 +8,8 @@ tags:
 
 ## Op-Amp Capacitor Integrator
 
+![Op_Amp_Capacitor_Integrator](./res/Op_Amp_Capacitor_Integrator.svg)
+
 >[!THEOREM] Theorem: Op-Amp Capacitor Integrator
 >
 >Under the [ideal op-amp model](./Amplifiers/Operational%20Amplifiers.md#Ideal%20Op-Amp%20Model), the output of the [op-amp capacitor integrator](#Op-Amp%20Capacitor%20Integrator) is the following:
@@ -29,3 +31,17 @@ tags:
 >
 
 ## Op-Amp Inductor Integrator
+
+![Op_Amp_Inductor_Integrator](./res/Op_Amp_Inductor_Integrator.svg)
+
+>[!THEOREM] Theorem: Op-Amp Inductor Integrator
+>
+>Under the [ideal op-amp model](./Amplifiers/Operational%20Amplifiers.md#Ideal%20Op-Amp%20Model), the output of the [op-amp inductor integrator](#Op-Amp%20inductor%20Integrator) is the following:
+>
+>$$v_{\text{out}}(t) = -\frac{i_L(t_0)}{G} -\frac{1}{GL}\int_{t_0}^t v_{\text{in}}(\tilde{t})\,\mathrm{d}\tilde{t}$$
+>
+>>[!PROOF]-
+>>
+>>TODO
+>>
+>

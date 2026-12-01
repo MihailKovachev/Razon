@@ -46,7 +46,7 @@ When we perform [small-signal analysis](./Small-Signal%20Analysis.md) on a [circ
 >
 >![Small-Signal Analysis Example](./res/Small-Signal%20Analysis%20Example.svg)
 >
->We are given that $R = 100 \mathop{\mathrm{\Omega}}$ and that the [I-V characteristic](../One-Ports/One-Ports.md#I-V%20Characteristic) of the [p-n diode](../../Analog%20Circuits/Diodes/Diodes.md) is
+>We are given that $R = 100 \mathop{\mathrm{\Omega}}$ and that the [I-V characteristic](../One-Ports/One-Ports.md#I-V%20Characteristic) of the [p-n diode](../../Diodes/Diodes.md) is
 >
 >$$
 >I(t) = I_S \cdot \exp \left({\frac{V_D(t)}{V_T}}\right) - I_S,
@@ -75,7 +75,7 @@ When we perform [small-signal analysis](./Small-Signal%20Analysis.md) on a [circ
 >V' = RI_Q' + V_Q,
 >$$
 >
->where $I_Q' = -I_Q$ because of the [sign convention](../One-Ports/One-Ports.md). This equivalent [linear source](../Sources.md#Linear%20Sources) and the [diode](../../Analog%20Circuits/Diodes/Diodes.md) are connected in [parallel](../One-Ports/One-Port%20Interconnections.md), so we know that $V' = V_{D,Q}$. Then, the [operating points](./Load%20Line%20Analysis.md) must obey the following system of equations:
+>where $I_Q' = -I_Q$ because of the [sign convention](../One-Ports/One-Ports.md). This equivalent [linear source](../Sources.md#Linear%20Sources) and the [diode](../../Diodes/Diodes.md) are connected in [parallel](../One-Ports/One-Port%20Interconnections.md), so we know that $V' = V_{D,Q}$. Then, the [operating points](./Load%20Line%20Analysis.md) must obey the following system of equations:
 >
 >$$
 >\begin{aligned}

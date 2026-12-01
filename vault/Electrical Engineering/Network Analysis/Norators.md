@@ -15,13 +15,13 @@ tags:
 >\mathcal{F} = \mathbb{R}^2
 >$$
 >
->![Norator V-I Characteristic](../Network%20Analysis/One-Ports/res/Norator%20V-I%20Characteristic.svg)
+>![Norator V-I Characteristic](./One-Ports/res/Norator%20V-I%20Characteristic.svg)
 >
 >>[!NOTATION]
 >>
->>[Norators](./Norators.md) are denoted in [circuit diagrams](../Network%20Analysis/Network%20Analysis.md#Circuit%20Diagrams) using the following symbols:
+>>[Norators](./Norators.md) are denoted in [circuit diagrams](./Network%20Analysis.md#Circuit%20Diagrams) using the following symbols:
 >>
->>![Norator Symbols](../Network%20Analysis/One-Ports/res/Norator%20Symbols.svg)
+>>![Norator Symbols](./One-Ports/res/Norator%20Symbols.svg)
 >>
 >
 
@@ -29,7 +29,7 @@ The [norator](./Norators.md) is a theoretical [one-port](../../index.md) which c
 
 >[!THEOREM] Theorem: Linearity of Norators
 >
->The [norator](./Norators.md) is [strictly linear](../Network%20Analysis/One-Ports/Linear%20Resistive%20One-Ports.md).
+>The [norator](./Norators.md) is [strictly linear](./One-Ports/Linear%20Resistive%20One-Ports.md).
 >
 >>[!PROOF]-
 >>
