@@ -97,7 +97,7 @@ $$
 >
 >We get the following from the [elements](../Lumped%20Elements.md):
 >- $v_1 = v_0$ from the [voltage source](../Sources.md#Ideal%20Voltage%20Sources);
->- $i_5 = 0$ and $v_5 = 0$ from the [nullator](../../Analog%20Circuits/Nullators.md);
+>- $i_5 = 0$ and $v_5 = 0$ from the [nullator](../Nullators.md);
 >- $v_2 - R_{\text{e}}i_2 = 0$ from the [resistor](../../Analog%20Circuits/Resistors.md#Linear%20Resistors) $R_{\text{e}}$;
 >- $v_3 - Nv_4 = 0$ and $Ni_3 + i_4 = 0$ from the [transformer](../../Analog%20Circuits/Immittance%20Converters/Transformers.md);
 >- $v_7 - R_{\text{L}}i_7 = 0$ from the [resistor](../../Analog%20Circuits/Resistors.md#Linear%20Resistors) $R_{\text{L}}$.

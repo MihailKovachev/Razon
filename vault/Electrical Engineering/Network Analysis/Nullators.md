@@ -15,13 +15,13 @@ tags:
 >\mathcal{F} = \{(0,0)\}
 >$$
 >
->![Nullator V-I Characteristic](../Network%20Analysis/One-Ports/res/Nullator%20V-I%20Characteristic.svg)
+>![Nullator V-I Characteristic](./One-Ports/res/Nullator%20V-I%20Characteristic.svg)
 >
 >>[!NOTATION]
 >>
->>[Nullators](./Nullators.md) are denoted in [circuit diagrams](../Network%20Analysis/Network%20Analysis.md#Circuit%20Diagrams) using the following symbol:
+>>[Nullators](./Nullators.md) are denoted in [circuit diagrams](./Network%20Analysis.md#Circuit%20Diagrams) using the following symbol:
 >>
->>![Nullator Symbol](../Network%20Analysis/One-Ports/res/Nullator%20Symbol.svg)
+>>![Nullator Symbol](./One-Ports/res/Nullator%20Symbol.svg)
 >>
 >
 
@@ -29,7 +29,7 @@ The [nullator](./Nullators.md) is a theoretical [one-port](../../index.md) which
 
 >[!THEOREM] Theorem: Linearity of the Nullator
 >
->The [nullator](./Nullators.md) is [strictly linear](../Network%20Analysis/One-Ports/Linear%20Resistive%20One-Ports.md).
+>The [nullator](./Nullators.md) is [strictly linear](./One-Ports/Linear%20Resistive%20One-Ports.md).
 >
 >>[!PROOF]-
 >>

@@ -4,5 +4,5 @@ tags:
     - physics
 ---
 
-# Minority Charge Carrier Injection
+# Charge Carriers
 

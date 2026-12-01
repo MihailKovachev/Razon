@@ -5,7 +5,7 @@ tags:
 
 # P-N Diodes
 
-A **P-N diode** is a [diode](./Diodes.md) whose internal structure is essentially just a [P-N junction](../../../Chemistry/P-N%20Junctions.md):
+A **P-N diode** is a [diode](./Diodes.md) whose internal structure is essentially just a [P-N junction](../../Chemistry/P-N%20Junctions.md):
 
 ![P_N_Diode](./res/P_N_Diode.svg)
 

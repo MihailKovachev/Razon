@@ -21,7 +21,7 @@ tags:
 >>
 >>![Nullor Symbol](./res/Nullor%20Symbol.svg)
 >>
->>It looks like this because a [nullor](./Nullors.md) is equivalent to a [nullator](../../Analog%20Circuits/Nullators.md) and a [norator](../../Analog%20Circuits/Norators.md), since $v_1 = 0$ and $i_1 = 0$, but we don't know anything about $v_2$ and $i_2$.
+>>It looks like this because a [nullor](./Nullors.md) is equivalent to a [nullator](../Nullators.md) and a [norator](../Norators.md), since $v_1 = 0$ and $i_1 = 0$, but we don't know anything about $v_2$ and $i_2$.
 >
 
 >[!INFO] Info: Transmission Representation
