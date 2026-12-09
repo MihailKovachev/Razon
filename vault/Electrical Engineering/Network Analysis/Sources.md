@@ -265,13 +265,13 @@ The [voltage](TODO) of an [ideal voltage source](#Ideal%20Voltage%20Sources) is 
 >
 >>[!EXAMPLE]- Example: Implementation with $r \lt 0$
 >>
->>The simplest implementation of a [CCVS](#Controlled%20Voltage%20Sources) with $r \lt 0$ is just an [inverting](./Amplifiers/Differential%20Voltage%20Amplifiers.md) [finite-gain op-amp](../Analog%20Circuits/Amplifiers/Operational%20Amplifiers.md). In this case, $r$ is just equal to the [voltage gain](./Amplifiers/Differential%20Voltage%20Amplifiers.md) $A$:
+>>The simplest implementation of a [CCVS](#Controlled%20Voltage%20Sources) with $r \lt 0$ is just an [inverting](./Amplifiers/Differential%20Voltage%20Amplifiers.md) [finite-gain op-amp](../Analog%20Circuits/Operational%20Amplifiers.md). In this case, $r$ is just equal to the [voltage gain](./Amplifiers/Differential%20Voltage%20Amplifiers.md) $A$:
 >>
 >>$$
 >>r = A
 >>$$
 >>
->>If this is implemented via an [ideal op-amp](../Analog%20Circuits/Amplifiers/Operational%20Amplifiers.md) in the following way, then we have:
+>>If this is implemented via an [ideal op-amp](../Analog%20Circuits/Operational%20Amplifiers.md) in the following way, then we have:
 >>
 >>$$
 >>r = -\frac{R_0}{R_1}
@@ -327,26 +327,26 @@ The [voltage](TODO) of an [ideal voltage source](#Ideal%20Voltage%20Sources) is 
 >
 >>[!EXAMPLE]- Example: Amplifier Implementation for $\mu \lt 0$
 >>
->>A [VCVS](#Controlled%20Voltage%20Sources) can be implemented by connecting an [inverting DVA](./Amplifiers/Differential%20Voltage%20Amplifiers.md#Inverting%20Differential%20Voltage%20Amplifier) to an [op-amp](../Analog%20Circuits/Amplifiers/Operational%20Amplifiers.md) [voltage follower](../Analog%20Circuits/Amplifiers/Voltage%20Followers.md). In this case, $\mu$ is equal to the [voltage gain](./Amplifiers/Differential%20Voltage%20Amplifiers.md) $A$ of the [inverting DVA](./Amplifiers/Differential%20Voltage%20Amplifiers.md#Inverting%20Differential%20Voltage%20Amplifier):
+>>A [VCVS](#Controlled%20Voltage%20Sources) can be implemented by connecting an [inverting DVA](./Amplifiers/Differential%20Voltage%20Amplifiers.md#Inverting%20Differential%20Voltage%20Amplifier) to an [op-amp](../Analog%20Circuits/Operational%20Amplifiers.md) [voltage follower](../Analog%20Circuits/Amplifiers/Voltage%20Followers.md). In this case, $\mu$ is equal to the [voltage gain](./Amplifiers/Differential%20Voltage%20Amplifiers.md) $A$ of the [inverting DVA](./Amplifiers/Differential%20Voltage%20Amplifiers.md#Inverting%20Differential%20Voltage%20Amplifier):
 >>
 >>$$
 >>\mu = A
 >>$$
 >>
->>This can be realized using [ideal op-amps](../Analog%20Circuits/Amplifiers/Operational%20Amplifiers.md) in the following way:
+>>This can be realized using [ideal op-amps](../Analog%20Circuits/Operational%20Amplifiers.md) in the following way:
 >>
 >>![VCVS via Voltage Follower and Inverting DVA](../Analog%20Circuits/res/VCVS%20via%20Voltage%20Follower%20and%20Inverting%20DVA.svg)
 >>
 >
 >>[!EXAMPLE]- Example: Amplifier Implementation for $\mu \gt 0$
 >>
->>The simplest implementation of a [VCVS](#Controlled%20Voltage%20Sources) with $\mu \gt 0$ is a [non-inverting](./Amplifiers/Differential%20Voltage%20Amplifiers.md#Non-Inverting%20Differential%20Voltage%20Amplifier) [finite-gain op-amp](../Analog%20Circuits/Amplifiers/Operational%20Amplifiers.md). In this case, $\mu$ is equal to the [voltage gain](./Amplifiers/Differential%20Voltage%20Amplifiers.md) $A$.
+>>The simplest implementation of a [VCVS](#Controlled%20Voltage%20Sources) with $\mu \gt 0$ is a [non-inverting](./Amplifiers/Differential%20Voltage%20Amplifiers.md#Non-Inverting%20Differential%20Voltage%20Amplifier) [finite-gain op-amp](../Analog%20Circuits/Operational%20Amplifiers.md). In this case, $\mu$ is equal to the [voltage gain](./Amplifiers/Differential%20Voltage%20Amplifiers.md) $A$.
 >>
 >>$$
 >>\mu = A
 >>$$
 >>
->>If we implement this using the following [ideal op-amp](../Analog%20Circuits/Amplifiers/Operational%20Amplifiers.md) configuration, then we have $\mu = \frac{R_0}{R_1}$:
+>>If we implement this using the following [ideal op-amp](../Analog%20Circuits/Operational%20Amplifiers.md) configuration, then we have $\mu = \frac{R_0}{R_1}$:
 >>
 >>![Non-Inverting DVA via Op-Amp](../Analog%20Circuits/Amplifiers/res/Non-Inverting%20DVA%20via%20Op-Amp.svg)
 >>

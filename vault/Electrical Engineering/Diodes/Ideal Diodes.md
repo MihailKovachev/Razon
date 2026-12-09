@@ -27,23 +27,23 @@ Of course, [ideal diodes](#Ideal%20Diodes) do not exist in practice, but they ca
 
 >[!EXAMPLE]- Example: Ideal Diode via Op-Amp
 >
->An [ideal diode](#Ideal%20Diodes) can be constructed using an [ideal operational amplifier](../Analog%20Circuits/Amplifiers/Operational%20Amplifiers.md) and a [p-n diode](./Diodes.md):
+>An [ideal diode](#Ideal%20Diodes) can be constructed using an [ideal operational amplifier](../Analog%20Circuits/Operational%20Amplifiers.md) and a [p-n diode](./Diodes.md):
 >
 >![Ideal Diode via Op-Amp and pn-Diode](./res/Ideal%20Diode%20via%20Op-Amp%20and%20pn-Diode.svg)
 >
->As long as the [ideal op-amp](../Analog%20Circuits/Amplifiers/Operational%20Amplifiers.md) is operated in its [linear region](../Amplifiers/Differential%20Voltage%20Amplifiers.md), the above circuit behaves like a short circuit ($v=0$). When the op-amp saturates, the circuit behaves like an open circuit ($i=0$). This results in the characteristic behavior of an [ideal diode](#Ideal%20Diodes):
+>As long as the [ideal op-amp](../Analog%20Circuits/Operational%20Amplifiers.md) is operated in its [linear region](../Amplifiers/Differential%20Voltage%20Amplifiers.md), the above circuit behaves like a short circuit ($v=0$). When the op-amp saturates, the circuit behaves like an open circuit ($i=0$). This results in the characteristic behavior of an [ideal diode](#Ideal%20Diodes):
 >
 >$$
 >\left\vert\begin{aligned} v &= 0 \quad \text{for } i \le 0 \\ i &= 0 \quad \text{for } v \le 0 \end{aligned}\right.
 >$$
 >
->To ensure that the [ideal op-amp](../Analog%20Circuits/Amplifiers/Operational%20Amplifiers.md) is operated in its [linear region](../Analog%20Circuits/Amplifiers/Operational%20Amplifiers.md), the input current must be positive ($i > 0$), forcing the internal [diode](./Diodes.md) to conduct.
+>To ensure that the [ideal op-amp](../Analog%20Circuits/Operational%20Amplifiers.md) is operated in its [linear region](../Analog%20Circuits/Operational%20Amplifiers.md), the input current must be positive ($i > 0$), forcing the internal [diode](./Diodes.md) to conduct.
 >
 >We can see this by analyzing the [network](../Network%20Analysis/Lumped%20Elements.md).
 >
 >**Linear region (Conducting State):**
 >
->When the input current $i$ is positive ($i > 0$), the voltage at the inverting terminal $v_{-}$ tends to rise. The [ideal op-amp](../Analog%20Circuits/Amplifiers/Operational%20Amplifiers.md) reacts by driving its output voltage $v_{\text{out}}$ negative. This forward-biases the internal diode (Anode at $v_{-}$, Cathode at $v_{\text{out}}$), closing the feedback loop.
+>When the input current $i$ is positive ($i > 0$), the voltage at the inverting terminal $v_{-}$ tends to rise. The [ideal op-amp](../Analog%20Circuits/Operational%20Amplifiers.md) reacts by driving its output voltage $v_{\text{out}}$ negative. This forward-biases the internal diode (Anode at $v_{-}$, Cathode at $v_{\text{out}}$), closing the feedback loop.
 >
 >When the feedback loop is closed, the op-amp operates in its [linear region](../Amplifiers/Differential%20Voltage%20Amplifiers.md), ensuring $v_d = 0$, i.e., $v_{-} = v_{+}$.
 >
@@ -59,7 +59,7 @@ Of course, [ideal diodes](#Ideal%20Diodes) do not exist in practice, but they ca
 >
 >When the input voltage $v$ is negative ($v < 0$), the potential at the inverting terminal is lower than the non-inverting terminal ($v_{-} < v_{+}$).
 >
->The [ideal op-amp](../Analog%20Circuits/Amplifiers/Operational%20Amplifiers.md) amplifies this difference, driving the output voltage to its positive saturation limit ($v_{\text{out}} = +V_{\text{sat}}$).
+>The [ideal op-amp](../Analog%20Circuits/Operational%20Amplifiers.md) amplifies this difference, driving the output voltage to its positive saturation limit ($v_{\text{out}} = +V_{\text{sat}}$).
 >
 >We can analyze the voltage across the internal diode:
 >
@@ -75,7 +75,7 @@ Of course, [ideal diodes](#Ideal%20Diodes) do not exist in practice, but they ca
 >i = i_{-} + i_{\text{diode}}
 >$$
 >
->However, $i_{-}$ is zero for an [ideal operational amplifier](../Analog%20Circuits/Amplifiers/Operational%20Amplifiers.md), and $i_{\text{diode}}$ is zero because the diode is reverse-biased. Therefore:
+>However, $i_{-}$ is zero for an [ideal operational amplifier](../Analog%20Circuits/Operational%20Amplifiers.md), and $i_{\text{diode}}$ is zero because the diode is reverse-biased. Therefore:
 >
 >$$
 >i = 0

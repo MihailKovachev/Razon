@@ -52,28 +52,13 @@ Typical [dopant concentrations](../../Chemistry/Semiconductor%20Doping.md) for [
 >>
 >
 
->[!DEFINITION] Definition: Common-Emitter DC Current Gain
->
->The **common-emitter DC current gain** is the ratio of [collector](#Bipolar%20Junction%20Transistors) [current](../Current.md) to [base](#Bipolar%20Junction%20Transistors) [current](../Current.md):
->
->$$\frac{|I_{\text{C}}|}{|I_{\text{B}}|}$$
->
->>[!NOTATION]
->>
->>$$B$$
->>
->
+## Operation Modes
 
->[!DEFINITION] Definition: Common-Emitter AC Current Gain
->
->
->
-
-## Cutoff Operation
+### Cutoff Operation
 
 A [BJT](#Bipolar%20Junction%20Transistors) is in **cutoff operation** when both of its [P-N junctions](../../Chemistry/P-N%20Junctions.md) are in [reverse bias](../../Chemistry/P-N%20Junctions.md#Reverse%20Bias).
 
-## Forward-Active Operation
+### Forward Active Operation
 
 A [BJT](#Bipolar%20Junction%20Transistors) is in **forward-active operation** when its [base](#Bipolar%20Junction%20Transistors)-[emitter](#Bipolar%20Junction%20Transistors) [junction](../../Chemistry/P-N%20Junctions.md) is in [forward bias](../../Chemistry/P-N%20Junctions.md#Forward%20Bias), while its [base](#Bipolar%20Junction%20Transistors)-[collector](#Bipolar%20Junction%20Transistors) [junction](../../Chemistry/P-N%20Junctions.md) is in [reverse bias](../../Chemistry/P-N%20Junctions.md#Reverse%20Bias).
 
@@ -130,17 +115,20 @@ To derive formulas for the [currents](../Current.md) $I_{\text{E}}$, $I_{\text{B
 >>
 >
 
-By defining the **transfer saturation current**
+>[!DEFINITION] Definition: Transfer Saturation Current
+>
+>The **transfer saturation current** is defined as follows:
+>
+>$$I_{\text{S}} \overset{\text{def}}{=} e \cdot A_{\text{BC}} \cdot \begin{cases} \frac{D_{p \text{B}} \cdot p_{\text{B}0}}{W} & \text{(PNP)} \\ \frac{D_{n \text{B}} \cdot n_{\text{B}0}}{W} & \text{(NPN)} \end{cases}$$
+>
 
-$$I_{\text{S}} \overset{\text{def}}{=} \begin{cases} \frac{e \cdot A_{\text{BC}} \cdot D_{p \text{B}} \cdot p_{\text{B}0}}{W} & \text{(PNP)} \\ \frac{e \cdot A_{\text{BC}} \cdot D_{n \text{B}} \cdot n_{\text{B}0}}{W} & \text{(NPN)} \end{cases}$$
-
-we can express the [collector](#Bipolar%20Junction%20Transistors) [current](../Current.md) $I_{\text{C}}$ as follows:
+By using the transfer saturation current, we can express the [collector](#Bipolar%20Junction%20Transistors) [current](../Current.md) $I_{\text{C}}$ as follows:
 
 $$I_{\text{C}} = \begin{cases}- I_{\text{S}} \cdot \mathrm{e}^{\frac{-V_{\text{BE}}}{V_{\text{T}}}} & \text{(PNP)} \\ + I_{\text{S}} \cdot \mathrm{e}^{\frac{V_{\text{BE}}}{V_{\text{T}}}} & \text{(NPN)} \end{cases}$$
 
 >[!THEOREM] Theorem: Base Recombination Current
 >
->The [base recombination current](#Forward%20Active%20Operation) of a [BJT](./Bipolar%20Junction%20Transistors.md) in [forward active operation](#Forward%20Active%20Operation) is the following:
+>The [base recombination current](#Forward%20Active%20Operation) $I_{\text{BB}}$ of a [BJT](./Bipolar%20Junction%20Transistors.md) in [forward active operation](#Forward%20Active%20Operation) is the following:
 >
 >$$I_{\text{BB}} = \begin{cases} - \frac{e \cdot A_{\text{EB}} \cdot W \cdot p_{\text{B}0}}{2 \tau_{p\text{B}}} \left( \mathrm{e}^{\frac{-V_{\text{BE}}}{V_{\text{T}}}} - 2\right) & \text{(PNP)} \\ + \frac{e \cdot A_{\text{EB}} \cdot W \cdot n_{\text{B}0}}{2 \tau_{n\text{B}}} \left( \mathrm{e}^{\frac{V_{\text{BE}}}{V_{\text{T}}}} - 2\right) & \text{(NPN)}\end{cases}$$
 >
@@ -152,27 +140,94 @@ $$I_{\text{C}} = \begin{cases}- I_{\text{S}} \cdot \mathrm{e}^{\frac{-V_{\text{B
 >>
 >
 
-### Early Effect
+>[!THEOREM] Theorem: Base Current
+>
+>The [base current](#Forward%20Active%20Operation) $I_{\text{B}}$ of a [BJT](./Bipolar%20Junction%20Transistors.md) in [forward active operation](#Forward%20Active%20Operation) is the following:
+>
+>>[!PROOF]-
+>>
+>>TODO
+>>
+>
 
-## Forward-Saturation Operation
+#### Early Effect
+
+### Forward Saturation Operation
 
 A [BJT](#Bipolar%20Junction%20Transistors) is in **forward-saturation operation** when its [base](#Bipolar%20Junction%20Transistors)-[emitter](#Bipolar%20Junction%20Transistors) [junction](../../Chemistry/P-N%20Junctions.md) and its [base](#Bipolar%20Junction%20Transistors)-[collector](#Bipolar%20Junction%20Transistors) [junction](../../Chemistry/P-N%20Junctions.md) are both in [forward bias](../../Chemistry/P-N%20Junctions.md#Forward%20Bias).
 
-## Reverse-Active Operation
+### Reverse-Active Operation
 
-## Modeling
+## Common-Emitter DC Current Gain
 
-### Input Characteristic
+>[!DEFINITION] Definition: Common-Emitter DC Current Gain
+>
+>The **common-emitter DC current gain** is the ratio of [collector](#Bipolar%20Junction%20Transistors) [current](../Current.md) to [base](#Bipolar%20Junction%20Transistors) [current](../Current.md):
+>
+>$$\frac{|I_{\text{C}}|}{|I_{\text{B}}|}$$
+>
+>>[!NOTATION]
+>>
+>>$$B \qquad h_{\text{FE}}$$
+>>
+>
 
-The **input characteristic** of a [BJT](./Bipolar%20Junction%20Transistors.md) describes the relationship between the [base current](#Bipolar%20Junction%20Transistor) $I_{\text{B}}$ and the [base-emitter voltage](#Bipolar%20Junction%20Transistor) $V_{\text{BE}}$:
+|Formulation Basis|Expression for $B$|
+|:--:|:--:|
+|[Minority carrier density](../../Chemistry/Charge%20Carriers.md) and [minority carrier lifetimes](../../Chemistry/Charge%20Carrier%20Injection.md#Minority%20Carrier%20Injection)|$$\begin{cases} \displaystyle \left(\frac{n_{\text{E}0} \cdot W}{p_{\text{B}0} \cdot D_{p\text{B}}} \sqrt{\frac{D_{n\text{E}}}{\tau_{n\text{E}}}} + \frac{W^2}{2 \cdot D_{p\text{B}} \cdot \tau_{p\text{B}}}\right)^{-1}, & \text{PNP} \\ \displaystyle \left(\frac{p_{\text{E}0} \cdot W}{n_{\text{B}0} \cdot D_{n\text{B}}} \sqrt{\frac{D_{p\text{E}}}{\tau_{p\text{E}}}} + \frac{W^2}{2 \cdot D_{n\text{B}} \cdot \tau_{n\text{B}}}\right)^{-1}, & \text{NPN} \end{cases}$$|
+|[Minority carrier density](../../Chemistry/Charge%20Carriers.md) and [minority carrier diffusion length](../../Chemistry/Charge%20Carrier%20Injection.md#Minority%20Carrier%20Injection)|$$\begin{cases} \displaystyle \left(\frac{D_{n\text{E}} \cdot n_{\text{E}0} \cdot W}{D_{p\text{B}} \cdot p_{\text{B}0} \cdot L_{n\text{E}}} + \frac{W^2}{2 \cdot L_{p\text{B}}^2}\right)^{-1}, & \text{PNP} \\ \displaystyle \left(\frac{D_{p\text{E}} \cdot p_{\text{E}0} \cdot W}{D_{n\text{B}} \cdot n_{\text{B}0} \cdot L_{p\text{E}}} + \frac{W^2}{2 \cdot L_{n\text{B}}^2}\right)^{-1}, & \text{NPN} \end{cases}$$|
+|[Doping](../../Chemistry/Semiconductor%20Doping.md) and [minority carrier lifetimes](../../Chemistry/Charge%20Carrier%20Injection.md#Minority%20Carrier%20Injection)|$$\begin{cases} \displaystyle \left(\frac{N_{\text{DB}} \cdot W}{N_{\text{AE}} \cdot D_{p\text{B}}} \sqrt{\frac{D_{n\text{E}}}{\tau_{n\text{E}}}} + \frac{W^2}{2 \cdot D_{p\text{B}} \cdot \tau_{p\text{B}}}\right)^{-1}, & \text{PNP} \\ \displaystyle \left(\frac{N_{\text{AB}} \cdot W}{N_{\text{DE}} \cdot D_{n\text{B}}} \sqrt{\frac{D_{p\text{E}}}{\tau_{p\text{E}}}} + \frac{W^2}{2 \cdot D_{n\text{B}} \cdot \tau_{n\text{B}}}\right)^{-1}, & \text{NPN} \end{cases}$$|
+|[Doping](../../Chemistry/Semiconductor%20Doping.md) and [minority carrier diffusion length](../../Chemistry/Charge%20Carrier%20Injection.md#Minority%20Carrier%20Injection)|$$\begin{cases} \displaystyle \left(\frac{D_{n\text{E}} \cdot N_{\text{DB}} \cdot W}{D_{p\text{B}} \cdot N_{\text{AE}} \cdot L_{n\text{E}}} + \frac{W^2}{2 \cdot L_{p\text{B}}^2}\right)^{-1}, & \text{PNP} \\ \displaystyle \left(\frac{D_{p\text{E}} \cdot N_{\text{AB}} \cdot W}{D_{n\text{B}} \cdot N_{\text{DE}} \cdot L_{p\text{E}}} + \frac{W^2}{2 \cdot L_{n\text{B}}^2}\right)^{-1}, & \text{NPN} \end{cases}$$|
 
-$$I_{\text{B}} = \begin{cases}+ \frac{I_{\text{S}}}{B} \exp\left( \frac{V_{\text{BE}}}{V_{\text{T}}} \right), & \text{NPN} \\ - \frac{I_{\text{S}}}{B} \exp\left( \frac{V_{\text{BE}}}{V_{\text{T}}} \right), & \text{PNP}\end{cases}$$
+## Common-Emitter AC Current Gain
 
--  The **transfer saturation current** $I_{\text{S}}$ is strongly dependent on the [temperature](TODO). It increases roughly 8 % to 10 % per °C (doubling approximately every 8°C to 10°C). 
+>[!DEFINITION] Definition: Common-Emitter AC Current Gain
+>
+>The **common-emitter AC current gain** is the [partial derivative](../../Mathematics/Analysis/Real%20Analysis/Real-Valued%20Functions%20of%20Multiple%20Real%20Variables/Differentiation/Partial%20Differentiability%20(Real%20Scalar%20Fields).md) of the [collector](#Bipolar%20Junction%20Transistors) [current](../Current.md) with respect to [base](#Bipolar%20Junction%20Transistors) [current](../Current.md):
+>
+>$$\left\vert \frac{\partial I_{\text{C}}}{\partial I_{\text{B}}} \right\vert$$
+>
+>>[!NOTATION]
+>>
+>>$$\beta \qquad h_{\text{fe}}$$
+>>
+>
+
+The [common-emitter AC current gain](#Common-Emitter%20AC%20Current%20Gain) $\beta$ increases strongly with rising temperature, typically growing at roughly 0.5 % to 1.0 % per ℃ and typically more than doubles across a 100 ℃ range.
+
+Furthermore, $\beta$ depends on the magnitude $|I_{\text{C}}|$ of the [collector](#Bipolar%20Junction%20Transistors) [current](../Current.md). This dependence can be divided into three major regions:
+
+- In the first region, $|I_{\text{C}}|$ is relatively small (typically less than 10 μA for small-signal transistors) and $\beta \propto \sqrt{|I_{\text{C}}|}$.
+- In the second region, $\beta \approx \text{const}$.
+- In the third region, the [minority carrier injection](../../Chemistry/Charge%20Carrier%20Injection.md#Minority%20Carrier%20Injection) into the [base](#Bipolar%20Junction%20Transistors) becomes [high-level](../../Chemistry/Charge%20Carrier%20Injection.md#Minority%20Carrier%20Injection) and $\beta \approx \frac{1}{|I_{\text{C}}|}$.
+
+## Input Characteristic
+
+The **input characteristic** of a [BJT](./Bipolar%20Junction%20Transistors.md) describes the relationship between the [base current](#Bipolar%20Junction%20Transistors) $I_{\text{B}}$ and the [base-emitter voltage](#Bipolar%20Junction%20Transistors) $V_{\text{BE}}$ in [forward active operation](#Forward%20Active%20Operation) and [forward saturation operation](#Forward%20Saturation%20Operation):
+
+$$I_{\text{B}} = \begin{cases}- I_{\text{B}0} \exp\left( \frac{-V_{\text{BE}}}{V_{\text{T}}} \right), & \text{PNP} \\ + I_{\text{B}0} \exp\left( \frac{V_{\text{BE}}}{V_{\text{T}}} \right), & \text{NPN}\end{cases}$$
+
+- $I_{\text{B}0}$ is the [base saturation current](#Input%20Characteristic).
+- $V_{\text{T}}$ is the [thermal voltage](../../Chemistry/Thermal%20Voltage.md).
+
+The [base saturation current](#Input%20Characteristic) $I_{\text{B}0}$ can be expressed in any of the following equivalent ways:
+
+|Formulation Basis|Expression for $I_{\text{B}0}$|
+|:--:|:--:|
+|[Minority carrier density](../../Chemistry/Charge%20Carriers.md) and [minority carrier lifetimes](../../Chemistry/Charge%20Carrier%20Injection.md#Minority%20Carrier%20Injection)|$$e \cdot A_{\text{EB}} \cdot \begin{cases} \displaystyle \left(n_{\text{E}0} \sqrt{\frac{D_{n\text{E}}}{\tau_{n\text{E}}}} + \frac{p_{\text{B}0} \cdot W}{2 \cdot \tau_{p\text{B}}}\right), & \text{PNP} \\ \displaystyle \left(p_{\text{E}0} \sqrt{\frac{D_{p\text{E}}}{\tau_{p\text{E}}}} + \frac{n_{\text{B}0} \cdot W}{2 \cdot \tau_{n\text{B}}}\right), & \text{NPN} \end{cases}$$|
+|[Minority carrier density](../../Chemistry/Charge%20Carriers.md) and [minority carrier diffusion length](../../Chemistry/Charge%20Carrier%20Injection.md#Minority%20Carrier%20Injection)|$$e \cdot A_{\text{EB}} \cdot \begin{cases} \displaystyle \left(\frac{D_{n\text{E}} \cdot n_{\text{E}0}}{L_{n\text{E}}} + \frac{D_{p\text{B}} \cdot p_{\text{B}0} \cdot W}{2 \cdot L_{p\text{B}}^2}\right), & \text{PNP} \\ \displaystyle \left(\frac{D_{p\text{E}} \cdot p_{\text{E}0}}{L_{p\text{E}}} + \frac{D_{n\text{B}} \cdot n_{\text{B}0} \cdot W}{2 \cdot L_{n\text{B}}^2}\right), & \text{NPN} \end{cases}$$|
+|[Doping](../../Chemistry/Semiconductor%20Doping.md) and [minority carrier lifetimes](../../Chemistry/Charge%20Carrier%20Injection.md#Minority%20Carrier%20Injection)|$$e \cdot A_{\text{EB}} \cdot n_i^2 \cdot \begin{cases} \displaystyle \left(\frac{1}{N_{\text{AE}}} \sqrt{\frac{D_{n\text{E}}}{\tau_{n\text{E}}}} + \frac{W}{2 \cdot N_{\text{DB}} \cdot \tau_{p\text{B}}}\right), & \text{PNP} \\ \displaystyle \left(\frac{1}{N_{\text{DE}}} \sqrt{\frac{D_{p\text{E}}}{\tau_{p\text{E}}}} + \frac{W}{2 \cdot N_{\text{AB}} \cdot \tau_{n\text{B}}}\right), & \text{NPN} \end{cases}$$|
+|[Doping](../../Chemistry/Semiconductor%20Doping.md) and [minority carrier diffusion length](../../Chemistry/Charge%20Carrier%20Injection.md#Minority%20Carrier%20Injection)|$$e \cdot A_{\text{EB}} \cdot n_i^2 \cdot \begin{cases}\displaystyle \left( \frac{D_{n\text{E}}}{N_{\text{AE}} \cdot L_{n\text{E}}} + \frac{D_{p\text{B}} \cdot W}{2 \cdot N_{\text{DB}} \cdot L_{p\text{B}}^2}\right), & \text{PNP} \\ \displaystyle \left(\frac{D_{p\text{E}}}{N_{\text{DE}} \cdot L_{p\text{E}}} + \frac{D_{n\text{B}} \cdot W}{2 \cdot N_{\text{AB}} \cdot L_{n\text{B}}^2}\right), & \text{NPN} \end{cases}$$|
+
+- $e = 1.602 \, 176 \, 634 \times 10^{-19} \, \mathrm{C}$ is the [elementary electric charge](../../Physics/Classical%20Electromagnetism/Elementary%20Electric%20Charge.md).
+- $A_{\text{EB}}, [\mathrm{m}^{2}]$ is the cross-sectional area of the [base](#Bipolar%20Junction%20Transistors)-[emitter](#Bipolar%20Junction%20Transistors) [junction](../../Chemistry/P-N%20Junctions.md).
+- $W, [\mathrm{m}]$ is the width of the [base](#Bipolar%20Junction%20Transistors).
 
 ### Output Characteristic
 
 The **output characteristic** describes the relationship between the [collector current](#Bipolar%20Junction%20Transistor) $I_{\text{C}}$ and the [collector-emitter voltage](#Bipolar%20Junction%20Transistor) $V_{\text{CE}}$.
+
+$$I_{\text{C}} = \begin{cases} -I_{\text{S}} \exp\left(\frac{-V_{\text{BE}}}{V_{\text{T}}}\right)\left(1 - \frac{V_{\text{CE}}}{V_{\text{A}}}\right), & \text{PNP} \\ +I_{\text{S}} \exp\left(\frac{V_{\text{BE}}}{V_{\text{T}}}\right)\left(1 + \frac{V_{\text{CE}}}{V_{\text{A}}}\right), & \text{NPN}\end{cases}$$
 
 ### Current Transfer Characteristic
 

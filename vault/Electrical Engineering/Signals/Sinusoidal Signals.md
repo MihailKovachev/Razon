@@ -1,41 +1,34 @@
 ---
 tags:
-    - electrical-engineering
+    - signal-theory
 ---
 
 # Sinusoidal Signals
 
 >[!DEFINITION] Definition: Sinusoidal Signal
 >
->A **sinusoidal signal** is a [real function](../../Mathematics/Analysis/Real%20Analysis/Real%20Functions/Real%20Functions.md) $x: \mathcal{D} \subseteq \mathbb{R} \to \mathbb{R}$ which can be expressed as
+>A **sinusoidal signal** is a [signal](./Signals.md) $S(t)$ which can be expressed as
 >
->$$x(t) = X_{\text{max}} \cos(\omega t + \phi)$$
+>$$S(t) = A \sin (2\uppi f t + \varphi)$$
 >
->for some $X_$
+>for some **amplitude** $A \gt 0$, **frequency** $f \gt 0$ and **phase** $\varphi \in (-\uppi, \uppi]$.
 >
-
-## Phasors
-
->[!DEFINITION] Definition: Phasors
->
->The **phasor** of a [sinusoidal signal](./Sinusoidal%20Signals.md)
->
->$$x(t) = X_{\text{m}}\cos(\omega t + \phi)$$
->
->is the [complex number](../../Mathematics/Algebra/Fields/The%20Complex%20Numbers/Complex%20Numbers.md) given by the multiplication of the [amplitude](./Sinusoidal%20Signals.md) $X_{\text{m}}$ with the [complex exponential](../../Mathematics/Analysis/Complex%20Analysis/Complex%20Functions/Complex%20Exponential%20Function.md) $\mathrm{e}^{\mathrm{j}\phi}$:
->
->$$X \overset{\text{def}}{=} X_m \mathrm{e}^{\mathrm{j}\phi}$$
+>>[!DEFINITION] Definition: Angular Frequency
+>>
+>>The **angular frequency** is $2\uppi f$.
+>>
+>>>[!NOTATION]
+>>>
+>>>$$\omega$$
+>>>
+>>
 >
 
->[!THEOREM] Theorem: Signal from Phasor
+>[!THEOREM] Theorem: Periodicity of Sinusoidal Signals
 >
->A [sinusoidal signal](./Sinusoidal%20Signals.md)
+>Every [sinusoidal signal](#Sinusoidal%20Signals) $S(t) = A \sin (2\uppi f t + \varphi)$ is [periodic](./Periodic%20Signals.md) with the following [period](./Periodic%20Signals.md):
 >
->$$x(t) = X_{\text{m}}\cos(\omega t + \phi)$$
->
->is equal to the [real part](../../Mathematics/Analysis/Complex%20Analysis/Complex%20Functions/Complex%20Functions.md) of the multiplication of its [phasor](#Phasors) $X$ by $\mathrm{e}^{\mathrm{j}\omega t}$:
->
->$$x(t) = \operatorname{Re} (X \mathrm{e}^{\mathrm{j} \omega t})$$
+>$$T = \frac{1}{f} = \frac{2\uppi}{\omega}$$
 >
 >>[!PROOF]-
 >>
@@ -43,57 +36,11 @@ tags:
 >>
 >
 
->[!THEOREM] Theorem: Signal Equality $\iff$ Phasor Equality
+>[!THEOREM]  Theorem: RMS Value of Sinusoidal Signals
 >
->Two [sinusoidal signals](./Sinusoidal%20Signals.md) are identical if and only if their [phasors](#Phasors) are the same.
+>The [RMS value](./Root-Mean-Square%20Value.md) of a [sinusoidal signal](#Sinusoidal%20Signals) $S(t) = A \sin (2\uppi f t + \varphi)$ within any integer multiple $k \in \mathbb{Z}_{\ne 0}$ of its [period](./Periodic%20Signals.md) is $\frac{A}{\sqrt{2}}$:
 >
->>[!PROOF]-
->>
->>TODO
->>
->
-
->[!THEOREM] Theorem: Linearity of the Phasor Transform
->
->If a [sinusoidal signal](./Sinusoidal%20Signals.md) $x(t)$ can be expressed as a [linear combination](../../Mathematics/Algebra/Vector%20Spaces/Linear%20Combinations.md) 
->
->$$x(t) = \sum_{k=1}^n \lambda_k x_k(t)$$
->
->of [sinusoidal signals](./Sinusoidal%20Signals.md) $x_1(t), \dotsc, x_n(t)$ with the same [frequency](./Sinusoidal%20Signals.md), then its [phasor](#Phasors) can be expressed as a [linear combination](../../Mathematics/Algebra/Vector%20Spaces/Linear%20Combinations.md) of their [phasors](#Phasors) $X_1, \dotsc, X_n$ with the same coefficients:
->
->$$X = \sum_{k=1}^n \lambda_k X_k$$
->
->>[!PROOF]-
->>
->>TODO
->>
->
-
->[!THEOREM] Theorem: Differentiation and Phasors
->
->If a [sinusoidal signal](./Sinusoidal%20Signals.md)
->
->$$x(t) = X_{\text{m}} \cos(\omega t + \phi)$$
->
->has the [phasor](#Phasors) $X$, then its [derivative](../../Mathematics/Analysis/Real%20Analysis/Real%20Functions/Differentiability%20(Real%20Functions).md) has the following [phasor](#Phasors):
->
->$$\mathrm{j}\omega X$$
->
->>[!PROOF]-
->>
->>TODO
->>
->
-
->[!THEOREM] Theorem: Antidifferentiation and Phasors
->
->If a [sinusoidal signal](./Sinusoidal%20Signals.md)
->
->$$x(t) = X_{\text{m}} \cos(\omega t + \phi)$$
->
->has the [phasor](#Phasors) $X$, then its [antiderivative](../../Mathematics/Analysis/Real%20Analysis/Real%20Functions/Antidifferentiability%20(Real%20Functions).md) has the following [phasor](#Phasors):
->
->$$\frac{1}{\mathrm{j}\omega} X$$
+>$$\sqrt{\frac{1}{k \cdot T}\int_{t_0}^{t_0 + k \cdot T} |S(t)|^2 \,\mathrm{d}t} = \frac{A}{\sqrt{2}}$$
 >
 >>[!PROOF]-
 >>

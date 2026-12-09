@@ -69,7 +69,7 @@ When we perform [small-signal analysis](./Small-Signal%20Analysis.md) on a [circ
 >
 >![Small-Signal Analysis Example Bias Point](./res/Small-Signal%20Analysis%20Example%20Bias%20Point.svg)
 >
->The [series circuit](../One-Ports/One-Port%20Interconnections.md) of the [Ohmic resistor](../../Analog%20Circuits/Resistors.md) and the [ideal voltage source](../Sources.md) is equivalent to a [linear source](../Sources.md#Linear%20Sources) whose [I-V characteristic](../One-Ports/One-Ports.md) is
+>The [series circuit](../One-Ports/One-Port%20Interconnections.md) of the [Ohmic resistor](../../Resistors.md) and the [ideal voltage source](../Sources.md) is equivalent to a [linear source](../Sources.md#Linear%20Sources) whose [I-V characteristic](../One-Ports/One-Ports.md) is
 >
 >$$
 >V' = RI_Q' + V_Q,
