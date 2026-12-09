@@ -50,7 +50,7 @@ Some typical total thicknesses are 1.6 mm and 1.2 mm, although it is possible to
 **Stack-up** refers to the assignment of roles to the conductive layers in a given [PCB](./Printed%20Circuit%20Board.md):
 
 - **Signal layers** are used for electrical connections which are relevant to the functions of [components](../Electronic%20Components.md).
-- **Ground layers** are used as the common reference point for [voltages](TODO) in the [PCB](./Printed%20Circuit%20Board.md). Usually, they are completely filled with copper in order to provide low [resistance](TODO) and direct access to [ground](./Ground.md) through [vias](./Via.md). Apart from only the simplest designs, every [PCB](./Printed%20Circuit%20Board.md) has at least one such layer.
+- **Ground layers** are used as the common reference point for [voltages](TODO) in the [PCB](./Printed%20Circuit%20Board.md). Usually, they are completely filled with copper in order to provide low [resistance](TODO) and direct access to [ground](../Ground.md) through [vias](./Via.md). Apart from only the simplest designs, every [PCB](./Printed%20Circuit%20Board.md) has at least one such layer.
 - **Power layers** are used for providing direct access to power through [vias](./Via.md).
 - **Mixed layers** are used for any of the above. It is common to compartmentalize them in a way where each physical region of the layer serves a specific purpose.
 

@@ -1,7 +1,7 @@
 ---
 tags:
-    - printed-circuit-boards
+    - digital-circuits
     - electrical-engineering
 ---
 
-# Ground
+# Excitation Table

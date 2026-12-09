@@ -102,7 +102,7 @@ A [two-port](./Two-Ports.md) is [strictly linear](../Strictly%20Linear%20Multipo
 
 >[!THEOREM] Theorem: Reciprocity Based on Elements
 >
->If a [two-port](./Two-Ports.md) does not contain any elements other than [linear resistors](../../Analog%20Circuits/Resistors.md), [transformers](../../Analog%20Circuits/Immittance%20Converters/Transformers.md), [capacitors](TODO) and [inductors](TODO), then it is [reciprocal](../Strictly%20Linear%20Multiports.md#Reciprocity).
+>If a [two-port](./Two-Ports.md) does not contain any elements other than [linear resistors](../../Resistors.md), [transformers](../../Immittance%20Converters/Transformers.md), [capacitors](TODO) and [inductors](TODO), then it is [reciprocal](../Strictly%20Linear%20Multiports.md#Reciprocity).
 >
 >>[!PROOF]-
 >>

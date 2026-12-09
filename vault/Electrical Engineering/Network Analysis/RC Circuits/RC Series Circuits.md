@@ -201,7 +201,7 @@ For practical purposes, we can consider this value to be reached after a period 
 
 >[!EXAMPLE]-
 >
->Consider the following model for an [operational amplifier](../../Analog%20Circuits/Amplifiers/Operational%20Amplifiers.md) in its [amplification region](../../Analog%20Circuits/Amplifiers/Operational%20Amplifiers.md) using a [strictly linear resistive one-port](../One-Ports/Strictly%20Linear%20Resistive%20One-Ports.md), a [strictly linear capacitive one-port](../One-Ports/Strictly%20Linear%20Capacitive%20One-Ports.md) and a [VCVS](../Sources.md) such that $RC \gt 0$:
+>Consider the following model for an [operational amplifier](../../Analog%20Circuits/Operational%20Amplifiers.md) in its [amplification region](../../Analog%20Circuits/Operational%20Amplifiers.md) using a [strictly linear resistive one-port](../One-Ports/Strictly%20Linear%20Resistive%20One-Ports.md), a [strictly linear capacitive one-port](../One-Ports/Strictly%20Linear%20Capacitive%20One-Ports.md) and a [VCVS](../Sources.md) such that $RC \gt 0$:
 >
 >![Op-Amp Example Model](../res/Op-Amp%20Example%20Model.svg)
 >
@@ -264,7 +264,7 @@ $$V_{C, \text{start}} \gt V_{\text{in}} \implies \lim_{t \to \infty} v_C(t) = +\
 
 >[!EXAMPLE]- 
 >
->Consider the following model for an [operational amplifier](../../Analog%20Circuits/Amplifiers/Operational%20Amplifiers.md) in its [amplification region](../../Analog%20Circuits/Amplifiers/Operational%20Amplifiers.md) using a [strictly linear resistive one-port](../One-Ports/Strictly%20Linear%20Resistive%20One-Ports.md), a [strictly linear capacitive one-port](../One-Ports/Strictly%20Linear%20Capacitive%20One-Ports.md) and a [VCVS](../Sources.md) such that $RC \gt 0$:
+>Consider the following model for an [operational amplifier](../../Analog%20Circuits/Operational%20Amplifiers.md) in its [amplification region](../../Analog%20Circuits/Operational%20Amplifiers.md) using a [strictly linear resistive one-port](../One-Ports/Strictly%20Linear%20Resistive%20One-Ports.md), a [strictly linear capacitive one-port](../One-Ports/Strictly%20Linear%20Capacitive%20One-Ports.md) and a [VCVS](../Sources.md) such that $RC \gt 0$:
 >
 >![Op-Amp Example Model](../res/Op-Amp%20Example%20Model.svg)
 >

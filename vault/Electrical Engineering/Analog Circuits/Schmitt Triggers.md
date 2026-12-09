@@ -8,13 +8,13 @@ tags:
 
 A **Schmitt trigger** is a [comparator](TODO) with [hysterisis](TODO).
 
-## Op Amp Schmitt Triggers
+## Op-Amp Schmitt Triggers
 
-A common implementation of a [Schmitt trigger](./Schmitt%20Triggers.md) involves an [operational amplifier](./Amplifiers/Operational%20Amplifiers.md) in a [positive feedback](TODO) configuration.
+A common implementation of a [Schmitt trigger](./Schmitt%20Triggers.md) involves an [operational amplifier](./Operational%20Amplifiers.md) with [positive feedback](./Operational%20Amplifiers.md#Positive%20Feedback).
 
 ![Schmitt_Trigger_Op_Amp](./res/Schmitt%20Triggers/Schmitt_Trigger_Op_Amp.svg)
 
-The [resistor](./Resistors.md) $R_2$
+The [resistor](../Resistors.md) $R_2$
 
 ## Non-Inverting Schmitt Trigger
 

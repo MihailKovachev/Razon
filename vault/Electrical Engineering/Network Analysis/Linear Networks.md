@@ -41,7 +41,7 @@ The [superposition principle](#Superposition%20Principle) is powerful because it
 
 >[!THEOREM] Theorem: Hemholtz-Thévenin Equivalent
 >
->Every [linear](./Linear%20Networks.md) [resistive](./Linear%20Networks.md) [network](./Linear%20Networks.md) with only two accessible [terminals](./Linear%20Networks.md) which form a [port](./Ports.md) is equivalent to an [ideal voltage source](./Sources.md#Ideal%20Voltage%20Sources) and a [linear resistor](../Analog%20Circuits/Resistors.md) [in series](./One-Ports/One-Port%20Interconnections.md#One-Ports%20in%20Series).
+>Every [linear](./Linear%20Networks.md) [resistive](./Linear%20Networks.md) [network](./Linear%20Networks.md) with only two accessible [terminals](./Linear%20Networks.md) which form a [port](./Ports.md) is equivalent to an [ideal voltage source](./Sources.md#Ideal%20Voltage%20Sources) and a [linear resistor](../Resistors.md) [in series](./One-Ports/One-Port%20Interconnections.md#One-Ports%20in%20Series).
 >
 >![Hemholtz-Thévenin Equivalent](./res/Hemholtz-Thévenin%20Equivalent.svg)
 >
@@ -58,7 +58,7 @@ The [superposition principle](#Superposition%20Principle) is powerful because it
 
 >[!THEOREM] Theorem: Mayer-Norton Equivalent
 >
->Every [linear](./Linear%20Networks.md) [resistive](./Linear%20Networks.md) [network](./Linear%20Networks.md) with only two accessible [terminals](./Linear%20Networks.md) which form a [port](./Ports.md) is equivalent to an [ideal current source](./Sources.md#Ideal%20Current%20Sources) and a [linear resistor](../Analog%20Circuits/Resistors.md) [in parallel](./One-Ports/One-Port%20Interconnections.md#One-Ports%20in%20Series).
+>Every [linear](./Linear%20Networks.md) [resistive](./Linear%20Networks.md) [network](./Linear%20Networks.md) with only two accessible [terminals](./Linear%20Networks.md) which form a [port](./Ports.md) is equivalent to an [ideal current source](./Sources.md#Ideal%20Current%20Sources) and a [linear resistor](../Resistors.md) [in parallel](./One-Ports/One-Port%20Interconnections.md#One-Ports%20in%20Series).
 >
 >![Mayer-Norton Equivalent](./res/Mayer-Norton%20Equivalent.svg)
 >

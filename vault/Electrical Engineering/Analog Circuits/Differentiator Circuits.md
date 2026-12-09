@@ -12,7 +12,7 @@ tags:
 
 >[!THEOREM] Theorem: Op-Amp Capacitor Differentiator
 >
->Under the [ideal op-amp model](./Amplifiers/Operational%20Amplifiers.md#Ideal%20Op-Amp%20Model), the output of the [op-amp capacitor integrator](#Op-Amp%20Capacitor%20Differentiator) is the following:
+>Under the [ideal op-amp model](./Operational%20Amplifiers.md#Ideal%20Op-Amp%20Model), the output of the [op-amp capacitor differentiator](#Op-Amp%20Capacitor%20Differentiator) is the following:
 >
 >$$v_{\text{out}}(t) = -RC\frac{\mathrm{d}v_{\text{in}}(t)}{\mathrm{d}t}$$
 >
@@ -28,7 +28,7 @@ tags:
 
 >[!THEOREM] Theorem: Op-Amp Capacitor Differentiator
 >
->Under the [ideal op-amp model](./Amplifiers/Operational%20Amplifiers.md#Ideal%20Op-Amp%20Model), the output of the [op-amp inductor differentiator](#Op-Amp%20Inductor%20Differentiator) is the following:
+>Under the [ideal op-amp model](./Operational%20Amplifiers.md#Ideal%20Op-Amp%20Model), the output of the [op-amp inductor differentiator](#Op-Amp%20Inductor%20Differentiator) is the following:
 >
 >$$v_{\text{out}}(t) = -GL\frac{\mathrm{d}v_{\text{in}}(t)}{\mathrm{d}t}$$
 >
