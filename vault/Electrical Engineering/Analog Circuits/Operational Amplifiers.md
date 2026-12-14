@@ -12,7 +12,7 @@ An **operational amplifier** (**op-amp**) is a specific type of [differential am
 >![Op_Amp_Symbol](./res/Op_Amp_Symbol.svg)
 >
 
-Even though [op-amps](./Operational%20Amplifiers.md) amplify a [differential-mode signal](../Signals/Differential-Mode%20Signal.md), each individual input must still remain within a particular range, lest the [op-amp](#Operational%20Amplifiers) is driven into [saturation](./Operational%20Amplifiers.md).
+Even though [op-amps](./Operational%20Amplifiers.md) amplify a [differential-mode signal](../../Systems%20Theory/Signals/Differential-Mode%20Signal.md), each individual input must still remain within a particular range, lest the [op-amp](#Operational%20Amplifiers) is driven into [saturation](./Operational%20Amplifiers.md).
 
 ## Power Supply
 
@@ -28,28 +28,6 @@ In a **unipolar supply configuration**, one supply rail of the [operational ampl
 ![Op_Amp_Unipolar_Supply_Configuration](./res/Op_Amp_Unipolar_Supply_Configuration.svg)
 
 In a **bipolar supply configuration** (**rail-to-rail I/O** (**RRIO**)), the two supply rails of the [operational amplifier](./Operational%20Amplifiers.md) are tied to two [voltage sources](../Voltage%20Source.md) with 
-
-## Modelling
-
-### Ideal Op-Amp Model
-
-The **ideal op-amp model** treats an [operational amplifier](./Operational%20Amplifiers.md) as a [two-port](../Network%20Analysis/Two-Ports/Two-Ports.md) consisting of a [nullator](../Network%20Analysis/Nullators.md) and a [norator](../Network%20Analysis/Norators.md).
-
->[!NOTATION]
->
->![Ideal_Op_Amp_Symbols](./res/Ideal_Op_Amp_Symbols.svg)
->
-
->[!ALGORITHM] Algorithm: Golden Rules of the Ideal Op-Amp Model
->
->The following algorithm is very useful when analysing a [circuits](../Electronic%20Circuits.md) using the [ideal op-amp model](#Ideal%20Op-Amp%20Model):
->
->1. Set $i_{+} = 0$ and and $i_{-} = 0$. Determine the consequences.
->2. Find an expression for the [potential](../../Physics/Classical%20Electromagnetism/Electric%20Potential.md) $\varphi_{+}$ at the non-inverting input.
->3. The output $V_{\text{out}}$ is always such that the differential input $V_{\text{d}}$ is zero.
->
-
-### Linear Resistive Model
 
 ## Feedback
 
@@ -72,3 +50,30 @@ In a **negative feedback** configuration, the output of an [operational amplifie
 In a **positive feedback** configuration, the output of an [operational amplifier](./Operational%20Amplifiers.md) is somehow connected to its [non-inverting input](./Operational%20Amplifiers.md).
 
 ![Op_Amp_Positive_Feedback](./Amplifiers/res/Op_Amp_Positive_Feedback.svg)
+
+## Modelling
+
+### Ideal Op-Amp Model
+
+The **ideal op-amp model** is a very simple but powerful model for analyzing [electronic circuits](../Electronic%20Circuits.md) with [operational amplifiers](./Operational%20Amplifiers.md) in [negative feedback](#Negative%20Feedback). It is characterized by the following set of "golden rules":
+
+- There is zero [current](../Current.md) entering both the [non-inverting terminal](./Operational%20Amplifiers.md) and the [inverting terminal](./Operational%20Amplifiers.md).
+- The [potential](../../Physics/Classical%20Electromagnetism/Electric%20Potential.md) at the [non-inverting terminal](./Operational%20Amplifiers.md) and the [inverting terminal](./Operational%20Amplifiers.md) are equal (known as a **virtual short**).
+
+![Ideal_Op_Amp_Model](./res/Ideal_Op_Amp_Model.svg)
+
+The first "golden rule" models the extremely high [input impedance](../Input%20Impedance.md) of the [operational amplifier](./Operational%20Amplifiers.md). The second rule is a bit more subtle and stems from the fact that the [ideal op-amp model](#Ideal%20Op-Amp%20Model) assumes that the amplification of the [op amp](./Operational%20Amplifiers.md) is infinite. 
+
+>[!NOTATION]
+>
+>The following symbol is often used to indicate the usage of the [ideal op-amp model](#Ideal%20Op-Amp%20Model):
+>
+>![Ideal_Op_Amp_Symbol](./res/Ideal_Op_Amp_Symbol.svg)
+>
+
+In [network analysis](../Network%20Analysis/Network%20Analysis.md), the [ideal op-amp model](#Ideal%20Op-Amp%20Model) is represented by a [nullor](../Network%20Analysis/Two-Ports/Nullors.md):
+
+![Ideal_Op_Amp_Nullor](./res/Ideal_Op_Amp_Nullor.svg)
+
+### Finite Gain Ideal Op-Amp Model
+
