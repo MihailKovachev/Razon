@@ -8,7 +8,7 @@ tags:
 
 >[!DEFINITION] Definition: Lumped Element
 >
->An $n$**-terminal lumped element** is a [dynamical system with latent variables](../../Mathematics/Systems%20Theory/Dynamical%20Systems.md) $(\mathbb{T}, \mathbb{W})$
+>An $n$**-terminal lumped element** is a [dynamical system with latent variables](../../Systems%20Theory/Dynamical%20Systems.md) $(\mathbb{T}, \mathbb{W})$
 >
 
 >[!DEFINITION] Definition: Electrical Element

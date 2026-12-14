@@ -6,7 +6,7 @@ tags:
 
 # Rectifiers
 
-**Rectifiers** are [analog circuits](./Analog%20Circuits.md) which prevent [signals](../Signals/Signals.md) from reversing polarity.
+**Rectifiers** are [analog circuits](./Analog%20Circuits.md) which prevent [signals](../../Systems%20Theory/Signals/Continuous-Time%20Signals.md) from reversing polarity.
 
 ## Non-Inverting Half-Wave Op-Amp Rectifier
 
