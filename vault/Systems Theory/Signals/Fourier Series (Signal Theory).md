@@ -5,7 +5,7 @@ tags:
 
 # Fourier Series (Signal Theory)
 
-Most [periodic signals](./Periodic%20Signals.md) $S(t)$ can be decomposed into an infinite sum of [sinusoidal signals](./Sinusoidal%20Signals.md), whose [frequencies](./Periodic%20Signals.md) are positive integer multiples of the [fundamental frequency](./Periodic%20Signals.md) of $S(t)$. These frequencies are known as the **harmonics** of $S(t)$.
+Most [periodic signals](./Periodicity%20(Signal%20Theory).md) $S(t)$ can be decomposed into an infinite sum of [sinusoidal signals](./Sinusoidal%20Signals.md), whose [frequencies](./Periodicity%20(Signal%20Theory).md) are positive integer multiples of the [fundamental frequency](./Periodicity%20(Signal%20Theory).md) of $S(t)$. These frequencies are known as the **harmonics** of $S(t)$.
 
 ## Cosine-Sine Form
 
@@ -19,9 +19,9 @@ $$\begin{aligned} S(t) & = a_0 + \sum_{n = 1}^{\infty} a_n \cos \left(2\uppi f n
 
 >[!THEOREM] Theorem: Signal Parity and Cosine-Sine Form
 >
->Let $S(t)$ be a [periodic signal](./Periodic%20Signals.md) with a [Fourier series decomposition](./Fourier%20Series%20(Signal%20Theory).md).
+>Let $S(t)$ be a [periodic signal](./Periodicity%20(Signal%20Theory).md) with a [Fourier series decomposition](./Fourier%20Series%20(Signal%20Theory).md).
 >
->If $S(t)$ is [even](../../Mathematics/Analysis/Real%20Analysis/Real%20Functions/Parity.md), then $S(t)$ has only [cosine](../../Mathematics/Analysis/Real%20Analysis/Real%20Functions/Real%20Trigonometric%20Functions/Real%20Cosine%20Function.md) components ($b_n = 0$ for all $n \ge 1$) and the coefficients $a_n$ can be obtained by integrating over half the [period](./Periodic%20Signals.md) and doubling the result:
+>If $S(t)$ is [even](../../Mathematics/Analysis/Real%20Analysis/Real%20Functions/Parity.md), then $S(t)$ has only [cosine](../../Mathematics/Analysis/Real%20Analysis/Real%20Functions/Real%20Trigonometric%20Functions/Real%20Cosine%20Function.md) components ($b_n = 0$ for all $n \ge 1$) and the coefficients $a_n$ can be obtained by integrating over half the [period](./Periodicity%20(Signal%20Theory).md) and doubling the result:
 >
 >|Coefficient|Period|Frequency|Angular Frequency|
 >|:--:|:--:|:--:|:--:|
@@ -29,7 +29,7 @@ $$\begin{aligned} S(t) & = a_0 + \sum_{n = 1}^{\infty} a_n \cos \left(2\uppi f n
 >|$a_n$ ($n \ge 1$)|$$\frac{4}{T} \int_{0}^{T/2} S(t) \cos\left(\frac{2\pi}{T} n t\right)\,\mathrm{d}t$$|$$4f \int_{0}^{1/(2f)} S(t) \cos(2\pi f n t)\,\mathrm{d}t$$|$$\frac{2\omega}{\pi} \int_{0}^{\pi/\omega} S(t) \cos(n \omega t)\,\mathrm{d}t$$|
 >|$b_n$ ($n \ge 1$)|$$0$$|$$0$$|$$0$$|
 >
->If $S(t)$ is [odd](../../Mathematics/Analysis/Real%20Analysis/Real%20Functions/Parity.md), then $S(t)$ has only [sine](../../Mathematics/Analysis/Real%20Analysis/Real%20Functions/Real%20Trigonometric%20Functions/Real%20Sine%20Function.md) components and a zero [DC component](./DC-AC%20Decomposition.md) ($a_n = 0$ for all $n \ge 0$) and the components $b_n$ can be obtained by integrating over half the [period](./Periodic%20Signals.md) and doubling the result:
+>If $S(t)$ is [odd](../../Mathematics/Analysis/Real%20Analysis/Real%20Functions/Parity.md), then $S(t)$ has only [sine](../../Mathematics/Analysis/Real%20Analysis/Real%20Functions/Real%20Trigonometric%20Functions/Real%20Sine%20Function.md) components and a zero [DC component](./DC-AC%20Decomposition.md) ($a_n = 0$ for all $n \ge 0$) and the components $b_n$ can be obtained by integrating over half the [period](./Periodicity%20(Signal%20Theory).md) and doubling the result:
 >
 >|Coefficient|Period|Frequency|Angular Frequency|
 >|:--:|:--:|:--:|:--:|
@@ -45,9 +45,9 @@ $$\begin{aligned} S(t) & = a_0 + \sum_{n = 1}^{\infty} a_n \cos \left(2\uppi f n
 
 >[!THEOREM] Theorem: Half-Wave Symmetry and Cosine-Sine Form
 >
->Let $S(t)$ be a [periodic signal](./Periodic%20Signals.md) with a [Fourier series decomposition](./Fourier%20Series%20(Signal%20Theory).md).
+>Let $S(t)$ be a [periodic signal](./Periodicity%20(Signal%20Theory).md) with a [Fourier series decomposition](./Fourier%20Series%20(Signal%20Theory).md).
 >
->If $S(t)$ is [half-wave symmetric](./Half-Wave%20Symmetry.md), then $S(t)$ has no [DC component](./DC-AC%20Decomposition.md) and no even-indexed components ($a_0 = 0$ and $a_n = b_n = 0$ for $n = 2, 4, 6, \dotsc$) and the rest of the coefficients can be obtained by integrating over half the [period](./Periodic%20Signals.md) and doubling the result:
+>If $S(t)$ is [half-wave symmetric](./Half-Wave%20Symmetry.md), then $S(t)$ has no [DC component](./DC-AC%20Decomposition.md) and no even-indexed components ($a_0 = 0$ and $a_n = b_n = 0$ for $n = 2, 4, 6, \dotsc$) and the rest of the coefficients can be obtained by integrating over half the [period](./Periodicity%20(Signal%20Theory).md) and doubling the result:
 >
 >|Coefficient|Period|Frequency|Angular Frequency|
 >|:--:|:--:|:--:|:--:|
@@ -65,9 +65,9 @@ $$\begin{aligned} S(t) & = a_0 + \sum_{n = 1}^{\infty} a_n \cos \left(2\uppi f n
 
 >[!THEOREM] Theorem: Quarter-Wave Symmetry and Cosine-Sine Form
 >
->Let $S(t)$ be a [periodic signal](./Periodic%20Signals.md) with a [Fourier series decomposition](./Fourier%20Series%20(Signal%20Theory).md).
+>Let $S(t)$ be a [periodic signal](./Periodicity%20(Signal%20Theory).md) with a [Fourier series decomposition](./Fourier%20Series%20(Signal%20Theory).md).
 >
->If $S(t)$ [quarter-wave symmetric](./Quarter-Wave%20Symmetry.md) with [even parity](../../Mathematics/Analysis/Real%20Analysis/Real%20Functions/Parity.md), the existing coefficients can be obtained by integrating over a quarter of the [period](./Periodic%20Signals.md) and quadrupling the result:
+>If $S(t)$ [quarter-wave symmetric](./Quarter-Wave%20Symmetry.md) with [even parity](../../Mathematics/Analysis/Real%20Analysis/Real%20Functions/Parity.md), the existing coefficients can be obtained by integrating over a quarter of the [period](./Periodicity%20(Signal%20Theory).md) and quadrupling the result:
 >
 >|Coefficient|Period|Frequency|Angular Frequency|
 >|:--:|:--:|:--:|:--:|
@@ -76,7 +76,7 @@ $$\begin{aligned} S(t) & = a_0 + \sum_{n = 1}^{\infty} a_n \cos \left(2\uppi f n
 >|$a_n$ ($n$ odd)|$$\frac{8}{T} \int_{0}^{T/4} S(t) \cos\left(\frac{2\pi}{T} n t\right)\,\mathrm{d}t$$|$$8f \int_{0}^{1/(4f)} S(t) \cos(2\pi f n t)\,\mathrm{d}t$$|$$\frac{4\omega}{\pi} \int_{0}^{\pi/(2\omega)} S(t) \cos(n \omega t)\,\mathrm{d}t$$|
 >|$b_n$ ($n \ge 1$)|$$0$$|$$0$$|$$0$$|
 >
->If $S(t)$ [quarter-wave symmetric](./Quarter-Wave%20Symmetry.md) with [odd parity](../../Mathematics/Analysis/Real%20Analysis/Real%20Functions/Parity.md), the existing coefficients can be obtained by integrating over a quarter of the [period](./Periodic%20Signals.md) and quadrupling the result:
+>If $S(t)$ [quarter-wave symmetric](./Quarter-Wave%20Symmetry.md) with [odd parity](../../Mathematics/Analysis/Real%20Analysis/Real%20Functions/Parity.md), the existing coefficients can be obtained by integrating over a quarter of the [period](./Periodicity%20(Signal%20Theory).md) and quadrupling the result:
 >
 >|Coefficient|Period|Frequency|Angular Frequency|
 >|:--:|:--:|:--:|:--:|
@@ -115,7 +115,7 @@ $$\begin{aligned} S(t) & = a_0 + \sum_{n = 1}^{\infty} a_n \cos \left(2\uppi f n
 
 $$\begin{aligned} S(t) & = A_0 + \sum_{n = 1}^{\infty} A_n \sin \left(2\uppi f n t + \varphi_n\right) \\ & = A_0 + \sum_{n = 1}^{\infty} A_n \sin \left(n \omega t + \varphi_n\right) \\ & = A_0 + \sum_{n = 1}^{\infty} A_n \sin \left(\frac{2\uppi}{T} n t + \varphi_n\right) \end{aligned}$$
 
-For most [periodic](./Periodic%20Signals.md) [continuous-time signals](./Continuous-Time%20Signals.md) $S(t)$, the amplitudes $A_n$ can be shown to be bounded in a way which depends on the form of $S(t)$:
+For most [periodic](./Periodicity%20(Signal%20Theory).md) [continuous-time signals](./Continuous-Time%20Signals.md) $S(t)$, the amplitudes $A_n$ can be shown to be bounded in a way which depends on the form of $S(t)$:
 
 - Usually, if $S(t)$ has [jump discontinuities](../../Mathematics/Analysis/Continuity/Continuity.md), then the amplitudes $A_n$ are [big O](../../Mathematics/Analysis/Real%20Analysis/Asymptotic%20Analysis/Big%20O%20Notation.md) of $\frac{1}{n}$.
 - Usually, if $S(t)$ has [non-differentiabilities](../../Mathematics/Analysis/Real%20Analysis/Real%20Functions/Differentiability%20(Real%20Functions).md), then the amplitudes $A_n$ are [big O](../../Mathematics/Analysis/Real%20Analysis/Asymptotic%20Analysis/Big%20O%20Notation.md) of $\frac{1}{n^2}$.

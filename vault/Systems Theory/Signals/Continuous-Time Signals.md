@@ -1,6 +1,6 @@
 ---
 tags:
-    - electrical-engineering
+    - signal-theory
 ---
 
-# Signals
+# Continuous-Time Signals

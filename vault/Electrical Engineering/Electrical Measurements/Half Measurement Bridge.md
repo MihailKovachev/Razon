@@ -24,8 +24,8 @@ The $\pm$ sign depends on whether the [sensors](./Sensors.md) are on the left or
 
 ||**Upper Sensor** $+\Delta Z_{\text{M}}$|**Lower Sensor** $+\Delta Z_{\text{M}}$|
 |:--:|:--:|:--:|
-|**Left Branch**|$$-$$|$$+$$|
-|**Right Branch**|$$+$$|$$-$$|
+|**Left Branch**|$-$|$+$|
+|**Right Branch**|$+$|$-$|
 
 The [half measurement bridge](./Half%20Measurement%20Bridge.md) provides several advantages over the [quarter measurement bridge](./Quarter%20Measurement%20Bridge.md) such as a completely linear measurement and a higher sensitivity. Furthermore, it suppresses temperature drifts. Specifically, the [impedance](../Impedance.md) of one [sensor](./Sensors.md) can be expressed as $Z + \Delta Z_{\text{M}} + \Delta Z_{\text{T}}$, while the [impedance](../Impedance.md) of the other is $Z - \Delta Z_{\text{M}} + \Delta Z_{\text{T}}$. The measured phenomenon produces deviations $\pm \Delta Z_{\text{M}}$ with different signs in the two [sensors](./Sensors.md), but temperature changes produce the deviation $+\Delta Z_{\text{T}}$ in the same direction for both [sensors](./Sensors.md). Plugging these into the formula for $V_{\text{b}}$ and assuming that the two passive [components](../Electronic%20Components.md) are isolated from temperature changes, we get the following:
 

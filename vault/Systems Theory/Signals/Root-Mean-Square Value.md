@@ -48,7 +48,7 @@ tags:
 
 >[!THEOREM] Theorem: RMS Value from Mean Value and Fourier Series
 >
->Let $S(t)$ be a [periodic](./Periodic%20Signals.md) [signal](./Continuous-Time%20Signals.md) with an [amplitude-phase Fourier series](./Fourier%20Series%20(Signal%20Theory).md#Amplitude-Phase%20Form).
+>Let $S(t)$ be a [periodic](./Periodicity%20(Signal%20Theory).md) [signal](./Continuous-Time%20Signals.md) with an [amplitude-phase Fourier series](./Fourier%20Series%20(Signal%20Theory).md#Amplitude-Phase%20Form).
 >
 >The [RMS value](./Root-Mean-Square%20Value.md) of $S(t)$ for any integer multiple of its period can be expressed using its [DC component](./DC-AC%20Decomposition.md) $A_0$ and the [RMS values](./Root-Mean-Square%20Value.md) $S_{\text{RMS},n}$ of its [amplitude-phase harmonics](./Fourier%20Series%20(Signal%20Theory).md#Amplitude-Phase%20Form) as follows:
 >

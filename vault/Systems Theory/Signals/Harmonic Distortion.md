@@ -5,7 +5,7 @@ tags:
 
 # Harmonic Distortion
 
-**Harmonic distortion** is a measure of how much [overtones](./Fourier%20Series%20(Signal%20Theory).md) are present in a [periodic](./Periodic%20Signals.md) [continuous-time signal](./Continuous-Time%20Signals.md).
+**Harmonic distortion** is a measure of how much [overtones](./Fourier%20Series%20(Signal%20Theory).md) are present in a [periodic](./Periodicity%20(Signal%20Theory).md) [continuous-time signal](./Continuous-Time%20Signals.md).
 
 ## Total Harmonic Distortion
 
