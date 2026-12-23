@@ -6,37 +6,43 @@ tags:
 
 # Enhancement-Mode Metal-Oxide-Semiconductor Field-Effect Transistor
 
-An **enhancement-mode metal-oxide-semiconductor field-effect transistor** (**eMOSFET**) is a [semiconductor](../../Chemistry/Semiconductors.md) [electronic component](../Electronic%20Components.md). It consists of two [P-type regions](../../Chemistry/P-Type%20Semiconductors.md) embedded into an [N-type region](../../Chemistry/N-Type%20Semiconductors.md) (**P-channel MOSFET** or **PMOS**) or two [N-type regions](../../Chemistry/N-Type%20Semiconductors.md) embedded into a [P-type region](../../Chemistry/P-Type%20Semiconductors.md) (**N-channel MOSFET** or **NMOS**). An insulating layer lies on top of them and an additional conducting layer lies on top of this insulating layer, over the separation between the two regions.
+An **enhancement-mode metal-oxide-semiconductor field-effect transistor** (**eMOSFET**) is a [semiconductor](../../Chemistry/Semiconductors.md) [electronic component](../Electronic%20Components.md) consisting of two [P-type regions](../../Chemistry/P-Type%20Semiconductors.md) embedded into an [N-type region](../../Chemistry/N-Type%20Semiconductors.md) (**P-channel MOSFET** or **PMOS**) or two [N-type regions](../../Chemistry/N-Type%20Semiconductors.md) embedded into a [P-type region](../../Chemistry/P-Type%20Semiconductors.md) (**N-channel MOSFET** or **NMOS**). An insulating layer lies on top of them and an additional conducting layer lies on top of this insulating layer, over the separation between the two regions:
 
-![Enh_MOSFET_Cross_Section_Structure](./res/Enh_MOSFET_Cross_Section_Structure.svg)
+![Enh_MOSFET_Cross_Section](./res/Enh_MOSFET_Cross_Section.svg)
 
-![Enh_MOSFET_3D_Structure](./res/Enh_MOSFET_3D_Structure.svg)
+![Enh_MOSFET_3D_Dimensions](./res/Enh_MOSFET_3D_Dimensions.svg)
 
-The underlying region ([N-type](../../Chemistry/N-Type%20Semiconductors.md) for PMOS and [P-type](../../Chemistry/P-Type%20Semiconductors.md) for NMOS) is called the **substrate**, **body** or **bulk**. The two separated regions of the opposite type ([P-type](../../Chemistry/P-Type%20Semiconductors.md) for PMOS and [N-type](../../Chemistry/N-Type%20Semiconductors.md) for NMOS) are known as the **source** and the **drain**, while the top-most conducting layer is called the **gate**.
+Each of the four regions is accessible via an electrical connection. The terminal connected to the conductive layer is known as the **gate** (G), while the underlying region ([N-type](../../Chemistry/N-Type%20Semiconductors.md) for PMOS and [P-type](../../Chemistry/P-Type%20Semiconductors.md) for NMOS) is called the **substrate**, **body** or **bulk**. The two separated regions of the opposite type ([P-type](../../Chemistry/P-Type%20Semiconductors.md) for PMOS and [N-type](../../Chemistry/N-Type%20Semiconductors.md) for NMOS) are known as the **source** and the **drain**, while the top-most conducting layer is called the **gate**.
 
 In discrete [electronic components](../Electronic%20Components.md), the [source](#Enhancement-Mode%20Metal-Oxide-Semiconductor%20Field-Effect%20Transistor) and [bulk](#Enhancement-Mode%20Metal-Oxide-Semiconductor%20Field-Effect%20Transistor) are often tied together internally but this is not the case in [integrated circuits](../Integrated%20Circuits.md).
 
 >[!NOTATION]
 >
->The following symbols are used to explicitly indicate that the [bulk](#Enhancement-Mode%20Metal-Oxide-Semiconductor%20Field-Effect%20Transistor) and [source](#Enhancement-Mode%20Metal-Oxide-Semiconductor%20Field-Effect%20Transistor) are connected:
+>The following symbols are used for [enhancement-mode MOSFETs](./Enhancement-Mode%20Metal-Oxide-Semiconductor%20Field-Effect%20Transistor.md) with four terminals:
 >
->|NMOS|PMOS|
->|:--:|:--:|
->|![Enh NMOS Symbol Bulk to Source](./res/Enh%20NMOS%20Symbol%20Bulk%20to%20Source.svg)|![Enh PMOS Symbol Bulk to Source](./res/Enh%20PMOS%20Symbol%20Bulk%20to%20Source.svg)|
+>![Enh_MOSFET_4_Terminal_Symbols](./res/Enh_MOSFET_4_Terminal_Symbols.svg)
 >
->The following symbols are used to explicitly indicate that the [bulk](#Enhancement-Mode%20Metal-Oxide-Semiconductor%20Field-Effect%20Transistor) and [source](#Enhancement-Mode%20Metal-Oxide-Semiconductor%20Field-Effect%20Transistor) are connected:
+>The symbols can be reflected or rotated arbitrarily. The [gate](#Enhancement-Mode%20Metal-Oxide-Semiconductor%20Field-Effect%20Transistor) and [bulk](#Enhancement-Mode%20Metal-Oxide-Semiconductor%20Field-Effect%20Transistor) always remain as they are. The diode arrow always points away from the [gate](#Enhancement-Mode%20Metal-Oxide-Semiconductor%20Field-Effect%20Transistor) in a [PMOS](#Enhancement-Mode%20Metal-Oxide-Semiconductor%20Field-Effect%20Transistor) and towards the [gate](#Enhancement-Mode%20Metal-Oxide-Semiconductor%20Field-Effect%20Transistor) in an [NMOS](#Enhancement-Mode%20Metal-Oxide-Semiconductor%20Field-Effect%20Transistor). Since the [drain](#Enhancement-Mode%20Metal-Oxide-Semiconductor%20Field-Effect%20Transistor) and the [source](#Enhancement-Mode%20Metal-Oxide-Semiconductor%20Field-Effect%20Transistor) are physically indistinguishable, their labels are arbitrary and switch places during use:
 >
->|NMOS|PMOS|
->|:--:|:--:|
->|![Enh NMOS Symbol Bulk Open](./res/Enh%20NMOS%20Symbol%20Bulk%20Open.svg)|![Enh PMOS Bulk Open](./res/Enh%20PMOS%20Bulk%20Open.svg)|
+>    - The [source](#Enhancement-Mode%20Metal-Oxide-Semiconductor%20Field-Effect%20Transistor) is always at the higher [potential](../../Physics/Classical%20Electromagnetism/Electric%20Potential.md) in a [PMOS](#Enhancement-Mode%20Metal-Oxide-Semiconductor%20Field-Effect%20Transistor) and at the lower [potential](../../Physics/Classical%20Electromagnetism/Electric%20Potential.md) in an [NMOS](#Enhancement-Mode%20Metal-Oxide-Semiconductor%20Field-Effect%20Transistor).
+>    - The [drain](#Enhancement-Mode%20Metal-Oxide-Semiconductor%20Field-Effect%20Transistor) is always at the lower [potential](../../Physics/Classical%20Electromagnetism/Electric%20Potential.md) in a [PMOS](#Enhancement-Mode%20Metal-Oxide-Semiconductor%20Field-Effect%20Transistor) and at the higher [potential](../../Physics/Classical%20Electromagnetism/Electric%20Potential.md) in an [NMOS](#Enhancement-Mode%20Metal-Oxide-Semiconductor%20Field-Effect%20Transistor). 
 >
->The following symbols are also commonly used but give no information as to whether the [bulk](#Enhancement-Mode%20Metal-Oxide-Semiconductor%20Field-Effect%20Transistor) and [source](#Enhancement-Mode%20Metal-Oxide-Semiconductor%20Field-Effect%20Transistor) are connected or not:
+>The following symbols are used for [enhancement-mode MOSFETs](./Enhancement-Mode%20Metal-Oxide-Semiconductor%20Field-Effect%20Transistor.md) with three terminals:
 >
->|NMOS|PMOS|
->|:--:|:--:|
->|![Enh NMOS No Bulk Symbol 1](./res/Enh%20NMOS%20No%20Bulk%20Symbol%201.svg)|![Enh PMOS No Bulk Symbol 1](./res/Enh%20PMOS%20No%20Bulk%20Symbol%201.svg)|
->|![Enh NMOS No Bulk Symbol 2](./res/Enh%20NMOS%20No%20Bulk%20Symbol%202.svg)|![Enh PMOS No Bulk Symbol 2](./res/Enh%20PMOS%20No%20Bulk%20Symbol%202.svg)|
+>![Enh_MOSFET_3_Terminal_Symbols](./res/Enh_MOSFET_3_Terminal_Symbols.svg)
 >
+>The symbols can be reflected or rotated arbitrarily. The [gate](#Enhancement-Mode%20Metal-Oxide-Semiconductor%20Field-Effect%20Transistor) always remains as it is. The diode arrow always points away from the [gate](#Enhancement-Mode%20Metal-Oxide-Semiconductor%20Field-Effect%20Transistor) in a [PMOS](#Enhancement-Mode%20Metal-Oxide-Semiconductor%20Field-Effect%20Transistor) and towards the [gate](#Enhancement-Mode%20Metal-Oxide-Semiconductor%20Field-Effect%20Transistor) in an [NMOS](#Enhancement-Mode%20Metal-Oxide-Semiconductor%20Field-Effect%20Transistor). The [source](#Enhancement-Mode%20Metal-Oxide-Semiconductor%20Field-Effect%20Transistor) is always connected to the arrow and the [drain](#Enhancement-Mode%20Metal-Oxide-Semiconductor%20Field-Effect%20Transistor) is the left-over terminal.
+>
+>The following symbols are also commonly used but give no information as to whether the [bulk](#Enhancement-Mode%20Metal-Oxide-Semiconductor%20Field-Effect%20Transistor) and [source](#Enhancement-Mode%20Metal-Oxide-Semiconductor%20Field-Effect%20Transistor) are connected or not and this has to be inferred from context:
+>
+>![Enh_MOSFET_No_Bulk_Symbols](./res/Enh_MOSFET_No_Bulk_Symbols.svg)
+>
+>In the first row, the arrow is always connected to the [source](#Enhancement-Mode%20Metal-Oxide-Semiconductor%20Field-Effect%20Transistor) and always points towards the [gate](#Enhancement-Mode%20Metal-Oxide-Semiconductor%20Field-Effect%20Transistor) in a [PMOS](#Enhancement-Mode%20Metal-Oxide-Semiconductor%20Field-Effect%20Transistor) and away from the [gate](#Enhancement-Mode%20Metal-Oxide-Semiconductor%20Field-Effect%20Transistor) in an [NMOS](#Enhancement-Mode%20Metal-Oxide-Semiconductor%20Field-Effect%20Transistor) (the exact opposite direction of the previous symbols).
+>
+>In the second row, a circle at the [gate](#Enhancement-Mode%20Metal-Oxide-Semiconductor%20Field-Effect%20Transistor) indicates a [PMOS](#Enhancement-Mode%20Metal-Oxide-Semiconductor%20Field-Effect%20Transistor) and a lack thereof indicates an [NMOS](#Enhancement-Mode%20Metal-Oxide-Semiconductor%20Field-Effect%20Transistor). The labeling of the [drain](#Enhancement-Mode%20Metal-Oxide-Semiconductor%20Field-Effect%20Transistor) and [source](#Enhancement-Mode%20Metal-Oxide-Semiconductor%20Field-Effect%20Transistor) has to be determined from context.
+>
+
+![Enh_MOSFET_V_I](./res/Enh_MOSFET_V_I.svg)
 
 ## Operation
 

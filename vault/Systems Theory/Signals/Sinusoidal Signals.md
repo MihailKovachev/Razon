@@ -26,7 +26,7 @@ tags:
 
 >[!THEOREM] Theorem: Periodicity of Sinusoidal Signals
 >
->Every [sinusoidal signal](#Sinusoidal%20Signals) $S(t) = A \sin (2\uppi f t + \varphi)$ is [periodic](./Periodic%20Signals.md) with the following [period](./Periodic%20Signals.md):
+>Every [sinusoidal signal](#Sinusoidal%20Signals) $S(t) = A \sin (2\uppi f t + \varphi)$ is [periodic](./Periodicity%20(Signal%20Theory).md) with the following [period](./Periodicity%20(Signal%20Theory).md):
 >
 >$$T = \frac{1}{f} = \frac{2\uppi}{\omega}$$
 >
@@ -38,7 +38,7 @@ tags:
 
 >[!THEOREM]  Theorem: RMS Value of Sinusoidal Signals
 >
->The [RMS value](./Root-Mean-Square%20Value.md) of a [sinusoidal signal](#Sinusoidal%20Signals) $S(t) = A \sin (2\uppi f t + \varphi)$ within any integer multiple $k \in \mathbb{Z}_{\ne 0}$ of its [period](./Periodic%20Signals.md) is $\frac{A}{\sqrt{2}}$:
+>The [RMS value](./Root-Mean-Square%20Value.md) of a [sinusoidal signal](#Sinusoidal%20Signals) $S(t) = A \sin (2\uppi f t + \varphi)$ within any integer multiple $k \in \mathbb{Z}_{\ne 0}$ of its [period](./Periodicity%20(Signal%20Theory).md) is $\frac{A}{\sqrt{2}}$:
 >
 >$$\sqrt{\frac{1}{k \cdot T}\int_{t_0}^{t_0 + k \cdot T} |S(t)|^2 \,\mathrm{d}t} = \frac{A}{\sqrt{2}}$$
 >
