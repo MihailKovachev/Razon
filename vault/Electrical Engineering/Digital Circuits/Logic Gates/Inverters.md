@@ -28,7 +28,7 @@ Here is the [truth table](../../../Mathematics/Algebra/Boolean%20Algebra/Truth%2
 
 ## CMOS Inverter
 
-An [inverter](./Inverters.md) can be implemented using [CMOS](../CMOS.md) in the following way:
+An [inverter](./Inverters.md) can be implemented using [Complementary Metal-Oxide-Semiconductor (CMOS)](../Complementary%20Metal-Oxide-Semiconductor%20(CMOS).md) in the following way:
 
 ![CMOS Inverter](./res/CMOS%20Inverter.svg)
 

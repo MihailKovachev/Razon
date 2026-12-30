@@ -4,11 +4,11 @@ tags:
     - electrical-engineering
 ---
 
-# CMOS
+# Complementary Metal-Oxide-Semiconductor (CMOS)
 
 **Complementary MOS** (**CMOS**) refers to the use of both [PMOS](../Transistors/Enhancement-Mode%20Metal-Oxide-Semiconductor%20Field-Effect%20Transistor.md#Enhancement-Mode%20MOSFET) and [NMOS](../Transistors/Enhancement-Mode%20Metal-Oxide-Semiconductor%20Field-Effect%20Transistor.md#Enhancement-Mode%20MOSFET) to build [digital circuits](./Digital%20Circuits.md).
 
-There are many reasons why [CMOS](./CMOS.md) dominates [digital circuits](./Digital%20Circuits.md) in today's world.
+There are many reasons why [Complementary Metal-Oxide-Semiconductor (CMOS)](./Complementary%20Metal-Oxide-Semiconductor%20(CMOS).md) dominates [digital circuits](./Digital%20Circuits.md) in today's world.
 
 Technical reasons:
 
@@ -20,17 +20,17 @@ Technical reasons:
 
 Economic reasons:
 
-- Simple design: Circuits are relatively easy to design using [CMOS](./CMOS.md).
+- Simple design: Circuits are relatively easy to design using [Complementary Metal-Oxide-Semiconductor (CMOS)](./Complementary%20Metal-Oxide-Semiconductor%20(CMOS).md).
 - Mature manufacturing: The production process has been well-understood and mastered.
 - High integration: It allows for a very high density of transistors, making it suitable for complex integrated circuits (chips).
 
 ## CMOS Design
 
-Every [Boolean function](../../Mathematics/Algebra/Boolean%20Algebra/Boolean%20Functions.md) $f: \{0,1\}^n \to \{0,1\}$ can be implemented via [CMOS](./CMOS.md).
+Every [Boolean function](../../Mathematics/Algebra/Boolean%20Algebra/Boolean%20Functions.md) $f: \{0,1\}^n \to \{0,1\}$ can be implemented via [Complementary Metal-Oxide-Semiconductor (CMOS)](./Complementary%20Metal-Oxide-Semiconductor%20(CMOS).md).
 
 >[!ALGORITHM] Algorithm: CMOS Design from Boolean Expression
 >
->We are given an arbitrary [Boolean expression](../../Mathematics/Algebra/Boolean%20Algebra/Boolean%20Expressions.md) of a [Boolean function](../../Mathematics/Algebra/Boolean%20Algebra/Boolean%20Functions.md) $f: \{0,1\}^n \to \{0,1\}$ and want to implement $f$ via [CMOS](./CMOS.md):
+>We are given an arbitrary [Boolean expression](../../Mathematics/Algebra/Boolean%20Algebra/Boolean%20Expressions.md) of a [Boolean function](../../Mathematics/Algebra/Boolean%20Algebra/Boolean%20Functions.md) $f: \{0,1\}^n \to \{0,1\}$ and want to implement $f$ via [Complementary Metal-Oxide-Semiconductor (CMOS)](./Complementary%20Metal-Oxide-Semiconductor%20(CMOS).md):
 >
 >1. Create a **pull-up network** (**PUN**) from [PMOS transistors](../Transistors/Enhancement-Mode%20Metal-Oxide-Semiconductor%20Field-Effect%20Transistor.md#Enhancement-Mode%20MOSFET) by traversing the expression recursively.
 >

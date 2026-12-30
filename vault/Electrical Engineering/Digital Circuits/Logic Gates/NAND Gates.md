@@ -31,11 +31,11 @@ Here is the [truth table](../../../Mathematics/Algebra/Boolean%20Algebra/Truth%2
 
 ## CMOS Implementation
 
-A [NAND gate](./NAND%20Gates.md) can be implemented using [CMOS](../CMOS.md) in the following way:
+A [NAND gate](./NAND%20Gates.md) can be implemented using [Complementary Metal-Oxide-Semiconductor (CMOS)](../Complementary%20Metal-Oxide-Semiconductor%20(CMOS).md) in the following way:
 
 >[!ALGORITHM] Algorithm: NAND Gate via CMOS
 >
->A [NAND gate](#And%20Gates) with $n$ inputs is implemented via [CMOS](../CMOS.md) as follows:
+>A [NAND gate](#And%20Gates) with $n$ inputs is implemented via [Complementary Metal-Oxide-Semiconductor (CMOS)](../Complementary%20Metal-Oxide-Semiconductor%20(CMOS).md) as follows:
 >
 >1. Create a top layer of $n$ [PMOS transistors](../../Transistors/Enhancement-Mode%20Metal-Oxide-Semiconductor%20Field-Effect%20Transistor.md#Enhancement-Mode%20MOSFET) in parallel.
 >

@@ -1,7 +1,7 @@
 ---
 tags:
-    - digital-circuits
     - electrical-engineering
 ---
 
-# Memory
+# Zener Diode
+

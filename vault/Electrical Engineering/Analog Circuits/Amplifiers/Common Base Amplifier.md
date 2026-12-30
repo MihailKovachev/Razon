@@ -4,7 +4,9 @@ tags:
     - electrical-engineering
 ---
 
-# Common Base Amplifiers
+# Common Base Amplifier
+
+A **common base amplifier** is 
 
 ![Common_Base_Amplifier](./res/Common_Base_Amplifier.svg)
 

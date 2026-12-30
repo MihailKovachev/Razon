@@ -60,6 +60,10 @@ Through each of the two input terminals of a real [operational amplifier](./Oper
 - The **non-inverting input bias current** $I_{\text{B}+}$ flows through the [non-inverting input](./Operational%20Amplifiers.md).
 - The **inverting input bias current** $I_{\text{B}-}$ flows through the [inverting input](./Operational%20Amplifiers.md).
 
+The directions and the magnitudes of $I_{\text{B}+}$ and $I_{\text{B}-}$ depend on the internal structure of the [operational amplifier](./Operational%20Amplifiers.md) and are not necessarily the same.
+
+In practice, the two [input bias currents](#Input%20Bias%20Currents) are quantified in datasheets by their average and their difference:
+
 >[!DEFINITION] Definition: Input Bias Current
 >
 >The **input bias current** is the average of the [non-inverting input bias current](#Input%20Bias%20Currents) $I_{\text{B}+}$ and the [inverting input bias current](#Input%20Bias%20Currents) $I_{\text{B}-}$:
@@ -84,11 +88,24 @@ Through each of the two input terminals of a real [operational amplifier](./Oper
 >>
 >
 
+The [input bias current](#Input%20Bias%20Currents) $I_{\text{B}}$ can range from a few µA down to less than 1 fA depending on the technology used.
+
+The [input bias currents](#Input%20Bias%20Currents) are typically modeled by connecting [ideal current sources](../Network%20Analysis/Ideal%20Current%20Source.md) between each input and [ground](../Ground.md):
+
 ![Input_Bias_Currents_Modeling](./res/Input_Bias_Currents_Modeling.svg)
 
 ## Slew Rate
 
 The output of a real [operational amplifier](./Operational%20Amplifiers.md) cannot change infinitely fast.
+
+>[!DEFINITION] Definition: Slew Rate
+>
+>The **slew rate** of an [operational amplifier](./Operational%20Amplifiers.md) is the maximum of the magnitude of the rate of change of its output:
+>
+>$$\max \left\vert \frac{\mathrm{d}V_{\text{out}}}{\mathrm{d}t}\right\vert$$
+>
+
+Datasheets typically specify the [slew rate](#Slew%20Rate) in volts per microsecond (V/µs). It is a limiting factor for fast changing [signals](../../Systems%20Theory/Signals/Signals.md) because it distorts steeply rising and steeply falling curves into slanted straight lines. This is especially undesired in [comparators](../Digital%20Circuits/Comparators.md) such as the [Schmitt trigger](./Schmitt%20Triggers.md).
 
 ## Feedback
 
@@ -121,8 +138,6 @@ The **ideal op-amp model** is a very simple but powerful model for analyzing [el
 - There is zero [current](../Current.md) entering both the [non-inverting terminal](./Operational%20Amplifiers.md) and the [inverting terminal](./Operational%20Amplifiers.md).
 - The [potential](../../Physics/Classical%20Electromagnetism/Electric%20Potential.md) at the [non-inverting terminal](./Operational%20Amplifiers.md) and the [inverting terminal](./Operational%20Amplifiers.md) are equal (known as a **virtual short**).
 
-![Ideal_Op_Amp_Model](./res/Ideal_Op_Amp_Model.svg)
-
 The first "golden rule" models the extremely high [input impedance](../Input%20Impedance.md) of the [operational amplifier](./Operational%20Amplifiers.md). The second rule is a bit more subtle and stems from the fact that the [ideal op-amp model](#Ideal%20Op-Amp%20Model) assumes that the amplification of the [op amp](./Operational%20Amplifiers.md) is infinite. 
 
 >[!NOTATION]
@@ -132,7 +147,11 @@ The first "golden rule" models the extremely high [input impedance](../Input%20I
 >![Ideal_Op_Amp_Symbol](./res/Ideal_Op_Amp_Symbol.svg)
 >
 
-In [network analysis](../Network%20Analysis/Network%20Analysis.md), the [ideal op-amp model](#Ideal%20Op-Amp%20Model) is represented by a [nullor](../Network%20Analysis/Two-Ports/Nullors.md):
+### Nullor Model
+
+![Ideal_Op_Amp_Model](./res/Ideal_Op_Amp_Model.svg)
+
+In [network analysis](../Network%20Analysis/Network%20Analysis.md), it is represented by a [nullor](../Network%20Analysis/Two-Ports/Nullors.md):
 
 ![Ideal_Op_Amp_Nullor](./res/Ideal_Op_Amp_Nullor.svg)
 
