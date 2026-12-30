@@ -1,0 +1,7 @@
+---
+tags:
+    - game-theory
+---
+
+# Chess
+

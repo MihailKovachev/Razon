@@ -31,7 +31,7 @@ Here is the [truth table](../../../Mathematics/Algebra/Boolean%20Algebra/Truth%2
 
 >[!ALGORITHM] Algorithm: AND Gate via CMOS
 >
->An [AND gate](#And%20Gates) with $n$ inputs is implemented via [CMOS](../CMOS.md) as follows:
+>An [AND gate](#And%20Gates) with $n$ inputs is implemented via [Complementary Metal-Oxide-Semiconductor (CMOS)](../Complementary%20Metal-Oxide-Semiconductor%20(CMOS).md) as follows:
 >
 >1. Create a top layer of $n$ [PMOS transistors](../../Transistors/Enhancement-Mode%20Metal-Oxide-Semiconductor%20Field-Effect%20Transistor.md#Enhancement-Mode%20MOSFET) in parallel.
 >

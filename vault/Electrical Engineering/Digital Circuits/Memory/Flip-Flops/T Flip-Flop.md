@@ -6,7 +6,7 @@ tags:
 
 # T Flip-Flop
 
- A **T flip-flop** is a [flip-flop](./Flip-Flops.md) with the following [excitation table](../Excitation%20Table.md):
+ A **T flip-flop** is a [flip-flop](./Flip-Flops.md) with the following [excitation table](../../Excitation%20Table.md):
 
 <table>
 <caption>T Flip-Flop Excitation Table</caption>

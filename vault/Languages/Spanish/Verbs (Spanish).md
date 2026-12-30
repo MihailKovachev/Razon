@@ -2368,7 +2368,7 @@ The **imperfect subjunctive forms** are constructed by attaching an appropriate 
 </tr>
 </table>
 
-The ⟨r⟩ and ⟨s⟩ endings are equivalent.
+For the most part, the ⟨r⟩ and ⟨s⟩ endings are gramatically equivalent, but the ⟨r⟩ ones are used much more often and are also the only option in some rare situations.
 
 The [imperfect subjunctive stem](#Imperfect%20Subjunctive%20Forms) is obtained by dropping the *-ron* ending of the third-person plural [preterite](#Preterite%20Forms).
 
@@ -3571,7 +3571,35 @@ The **conditional forms** are constructed by appending an appropriate ending to 
 
 ## Imperative Forms
 
-[Verbs](./Verbs%20(Spanish).md) have special **imperative forms** for the second person. In the singular, this form is obtained by dropping *-r* from the [infinitive](#Infinitives), while the plural is formed by replacing *-r* with *-d*.
+[Verbs](./Verbs%20(Spanish).md) have special **imperative forms** for the second person. They are constructed by appending an appropriate ending to the [infinitive stem](#Infinitives):
+
+<table>
+<caption>Second-Person Imperative Endings</caption>
+<thead>
+<tr>
+<th style="text-align:center;vertical-align:middle"></th>
+<th style="text-align:center;vertical-align:middle">Singular</th>
+<th style="text-align:center;vertical-align:middle">Plural</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<th style="text-align:center;vertical-align:middle"><i>-ar</i> Conjugation</th>
+<td style="text-align:center;vertical-align:middle"><i>-a</i></td>
+<td style="text-align:center;vertical-align:middle"><i>-ad</i></td>
+</tr>
+<tr>
+<th style="text-align:center;vertical-align:middle"><i>-er</i> Conjugation</th>
+<td style="text-align:center;vertical-align:middle"><i>-e</i></td>
+<td style="text-align:center;vertical-align:middle"><i>-ed</i></td>
+</tr>
+<tr>
+<th style="text-align:center;vertical-align:middle"><i>-ir</i> Conjugation</th>
+<td style="text-align:center;vertical-align:middle"><i>-e</i></td>
+<td style="text-align:center;vertical-align:middle"><i>-id</i></td>
+</tr>
+</tbody>
+</table>
 
 >[!EXAMPLE]- Example: Imperative Forms
 >
@@ -3579,8 +3607,7 @@ The **conditional forms** are constructed by appending an appropriate ending to 
 >|:--:|:--:|:--:|
 >|aprender ('to learn')|aprende|aprended|
 >|bailar ('to dance')|baila|bailad|
->|dormir ('to sleep')|dormi|dormid|
->
+>|dormir ('to sleep')|duerme|dormid|
 >
 
 A few [verbs](./Verbs%20(Spanish).md) have irregular [imperative forms](#Imperative%20Forms) for the second-person singular.
